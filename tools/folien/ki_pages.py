@@ -115,7 +115,8 @@ PRAXIS = dict(file='ki-fuer-arztpraxen-berlin.html', crumb='KI für Arztpraxen',
  services=LEISTUNGEN('Patienten'),
  preis_h2='Was kostet <em>ein Praxis-Assistent?</em>',
  preis_html='''<p>Das hängt davon ab, welche Anliegen der Assistent übernehmen soll, über welche Wege (Website, WhatsApp, Online-Termine) und ob er an Ihre vorhandene Software angebunden wird. Deshalb nennen wir keinen Pauschalpreis.</p>
-<p>Wir beginnen mit einem <strong>kostenlosen Erstgespräch</strong> und dem einen Anliegen, das bei Ihnen am häufigsten kommt. Danach bekommen Sie ein <strong>Festpreis-Angebot</strong> für Einrichtung und Betreuung.</p>''',
+<p>Wir beginnen mit einem <strong>kostenlosen Erstgespräch</strong> und dem einen Anliegen, das bei Ihnen am häufigsten kommt. Danach bekommen Sie ein <strong>Festpreis-Angebot</strong> für Einrichtung und Betreuung.</p>
+<p>Lieber gleich zeigen lassen? <a href="/termin.html?thema=Demo%20digitaler%20Assistent" data-termin-link style="font-weight:700">Demo-Termin buchen</a> – per Telefon oder Video, kostenlos.</p>''',
  recht_ey='Datenschutz &amp; Schweigepflicht', recht_h2='Patientendaten sind <em>keine Nebensache</em>', recht_sub=None,
  recht_html=RECHT.replace('{bereit}', ', außerhalb der Sprechzeiten an den ärztlichen Bereitschaftsdienst 116&nbsp;117').replace('{software}', 'Praxissoftware'),
  ablauf=[
@@ -133,7 +134,7 @@ PRAXIS = dict(file='ki-fuer-arztpraxen-berlin.html', crumb='KI für Arztpraxen',
   ('Ersetzt das unsere Praxissoftware?', 'Nein. Der Assistent ergänzt sie. Wo eine Schnittstelle vorhanden ist, prüfen wir die Anbindung – sonst landen die Anliegen sortiert in einer Liste für Ihr Team.'),
   ('Wie fangen wir an?', 'Mit einem kostenlosen Gespräch und einem einzigen Anliegen. Sie sehen eine Vorschau mit Ihren Texten, bevor etwas live geht.'),
  ],
- links=[('/ki-loesungen/', 'KI-Lösungen'), ('/ki-fuer-pflegedienste-berlin.html', 'KI für Pflegedienste'), ('/ki-fuer-handwerker-berlin.html', 'KI für Handwerker'), ('/blog/ki-arztpraxis-datenschutz.html', 'Ratgeber: KI in der Arztpraxis'), ('/blog/online-terminbuchung-arztpraxis.html', 'Online-Terminbuchung'), ('/blog/whatsapp-arztpraxis-datenschutz.html', 'WhatsApp in der Praxis'), ('/blog/mehrsprachige-patienten-praxis.html', 'Mehrsprachige Patienten'), ('/blog/ki-verordnung-praxis-pflege.html', 'KI-Verordnung'),
+ links=[('/ki-loesungen/', 'KI-Lösungen'), ('/ki-fuer-pflegedienste-berlin.html', 'KI für Pflegedienste'), ('/ki-fuer-handwerker-berlin.html', 'KI für Handwerker'), ('/blog/praxis-telefon-entlasten.html', 'Ratgeber: Praxistelefon entlasten'), ('/blog/ki-arztpraxis-datenschutz.html', 'Ratgeber: KI in der Arztpraxis'), ('/blog/online-terminbuchung-arztpraxis.html', 'Online-Terminbuchung'), ('/blog/whatsapp-arztpraxis-datenschutz.html', 'WhatsApp in der Praxis'), ('/blog/mehrsprachige-patienten-praxis.html', 'Mehrsprachige Patienten'), ('/blog/ki-verordnung-praxis-pflege.html', 'KI-Verordnung'),
         ('/praxisbeschilderung-berlin.html', 'Praxisschild'), ('/webdesign-berlin.html', 'Webdesign')],
  form_opts=['Termine verschieben/absagen', 'Folgerezepte & Überweisungen', 'Fragen zu Öffnungszeiten', 'Mehrsprachige Patienten', 'E-Mails & Kontaktformular', 'Online-Terminbuchung'],
  form_labels=('Welches Anliegen kommt am häufigsten?', 'Ihre Praxis &amp; Ihr Wunsch', 'Datei (optional)', 'Zum Beispiel Ihre aktuellen Öffnungszeiten oder ein Aushang – bitte keine Patientendaten.'),
@@ -246,7 +247,8 @@ HANDWERK.update(file='ki-fuer-handwerker-berlin.html', crumb='KI für Handwerker
  ],
  preis_h2='Was kostet <em>ein Anfrage-Assistent?</em>',
  preis_html='''<p>Das hängt davon ab, welche Anfragen der Assistent aufnehmen soll, über welche Wege (Website, WhatsApp, Online-Termine) und ob Ihre vorhandene Website weiter genutzt wird. Deshalb nennen wir keinen Pauschalpreis.</p>
-<p>Wir beginnen mit einem <strong>kostenlosen Erstgespräch</strong> und der einen Anfrage, die bei Ihnen am häufigsten kommt. Danach bekommen Sie ein <strong>Festpreis-Angebot</strong> für Einrichtung und Betreuung.</p>''',
+<p>Wir beginnen mit einem <strong>kostenlosen Erstgespräch</strong> und der einen Anfrage, die bei Ihnen am häufigsten kommt. Danach bekommen Sie ein <strong>Festpreis-Angebot</strong> für Einrichtung und Betreuung.</p>
+<p>Lieber gleich zeigen lassen? <a href="/termin.html?thema=Demo%20digitaler%20Assistent" data-termin-link style="font-weight:700">Demo-Termin buchen</a> – per Telefon oder Video, kostenlos.</p>''',
  recht_ey='Datenschutz &amp; KI-Hinweis', recht_h2='Kundendaten <em>bleiben in der EU</em>', recht_sub=None,
  recht_html=RECHT_FIRMA,
  ablauf=[

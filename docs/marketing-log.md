@@ -8,3 +8,10 @@
 
 ## 28.11.2026 (Marketing-Runde)
 - `schaufenster-weihnachten-black-friday.html`: nach dem Black Friday aktualisiert – Hinweis im Kopf („1. Advent 29.11.2026 · Januar-Sale ab Januar 2027“), Terminkarten ohne die abgelaufene Black Week 2026 und mit Ausblick „Black Week 2027“ (22.–28.11.2027, Black Friday 26.11.2027, per Kalender geprüft), Faustregel und FAQ „Bis wann muss ich für Weihnachten oder den Januar-Sale bestellen?“ (sichtbar und im FAQPage-JSON-LD). Keine Preise, keine Lieferzeit-Zusagen, Titel/H1/URL unverändert. Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+
+## 29.11.2026 (Ausbau KI für Arztpraxen, Auftrag des Inhabers)
+- Neuer Ratgeber `blog/praxis-telefon-entlasten.html`: „Praxistelefon ständig besetzt? 8 Wege zur Entlastung“ – je Punkt Problem und Lösung, allgemeine Hinweise, keine Studienzahlen; einzige Quelle 116117.de für den Bereitschaftsdienst.
+- Startseite: Abschnitt „Digitale Assistenten“ (`#assistenten`) mit drei Karten Problem/Lösung und Links zu den drei KI-Seiten.
+- KI-Seiten: Link „Demo-Termin buchen“ im Preisabschnitt; Praxis-Seite verlinkt den neuen Ratgeber; Kontextlink von der Praxisschild-Seite.
+- Kurzfilm (23 s) auf `ki-fuer-arztpraxen-berlin.html` – Website-Fassung ohne Umfragezahl.
+- Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.

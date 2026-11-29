@@ -271,6 +271,62 @@ NEU = [
 ARTIKEL += NEU
 
 
+# 29.11.2026 (Inhaber: „Probleme und Lösungen nennen, allgemeine Hinweise und Tipps, keine Zahlen aus Studien“)
+NEU2 = [
+ dict(file='praxis-telefon-entlasten.html', crumb='Praxistelefon entlasten', datum='2026-11-29',
+  title='Praxistelefon ständig besetzt? 8 Wege zur Entlastung',
+  desc='Telefon klingelt, am Tresen wartet jemand: acht Wege, wie Arztpraxen Anrufe ordnen, Rezepte und Termine schriftlich aufnehmen und das Team entlasten.',
+  tag='Ratgeber · KI &amp; Praxis', h1='Praxistelefon ständig besetzt?<br><em>Acht Wege zur Entlastung.</em>', minuten=6, bild=BILD_P,
+  intro='<p>Morgens um acht klingelt das Telefon, am Tresen steht schon jemand, und die Kollegin sucht einen Befund. Viele Praxen kennen das. Das Problem ist selten ein einzelner Anruf – es ist die ständige Unterbrechung. Dieser Ratgeber zeigt typische Ursachen und acht Wege, die sich Schritt für Schritt umsetzen lassen. Nicht jeder passt zu jeder Praxis; schon zwei oder drei davon machen den Vormittag ruhiger.</p>',
+  body='''
+    <h2>Das Problem: Alles kommt über einen Kanal</h2>
+    <p>Terminwünsche, Folgerezepte, Fragen zu Öffnungszeiten, Rückrufbitten, Befundfragen und echte Notfälle landen in derselben Leitung – zur selben Zeit. Wer anruft, kommt nicht durch und ruft noch einmal an. Wer am Tresen steht, wartet. Und Ihr Team wechselt alle paar Minuten die Aufgabe.</p>
+    <p>Die Lösung ist fast nie „mehr Telefon“. Sie liegt darin, die Anliegen zu trennen: Was braucht wirklich ein Gespräch – und was nur eine Antwort oder eine vollständige Anfrage?</p>
+
+    <h2>1. Anrufgründe eine Woche lang mitzählen</h2>
+    <p><strong>Problem:</strong> Man weiß, dass es viel ist, aber nicht, was genau.<br><strong>Lösung:</strong> Eine Strichliste am Telefon mit fünf Spalten – Termin, Rezept, Auskunft, Rückruf, Sonstiges. Nach einer Woche sehen Sie, welches Anliegen am häufigsten kommt. Dort fangen Sie an.</p>
+
+    <h2>2. Die häufigsten Fragen sichtbar beantworten</h2>
+    <p><strong>Problem:</strong> Viele rufen an, um zu fragen, wann geöffnet ist, ob die Praxis im Urlaub ist oder wie man hinkommt.<br><strong>Lösung:</strong> Sprechzeiten, Urlaub mit Vertretung, Anfahrt und der Weg zum Folgerezept gehören gut sichtbar auf die Website, ins Unternehmensprofil bei Google und an die Praxistür. Was dort steht, muss niemand erfragen.</p>
+
+    <h2>3. Folgerezepte schriftlich aufnehmen</h2>
+    <p><strong>Problem:</strong> Rezeptwünsche kommen einzeln per Telefon, oft unvollständig, und führen zu Rückrufen.<br><strong>Lösung:</strong> Ein fester schriftlicher Weg – ein Formular oder ein digitaler Assistent, der Name, Medikament und Abholung oder E-Rezept abfragt. Die Anfrage kommt vollständig an, die ärztliche Prüfung bleibt in der Praxis. Nach Beschwerden wird dabei nicht gefragt.</p>
+
+    <h2>4. Planbare Termine online anbieten</h2>
+    <p><strong>Problem:</strong> Kontrolltermine, Impfungen und Vorsorge werden telefonisch vereinbart, obwohl nichts zu entscheiden ist.<br><strong>Lösung:</strong> Genau diese Terminarten online freigeben, mit festem Kontingent pro Tag. Akute Anliegen bleiben bei Telefon und Tresen. Mehr dazu im Ratgeber <a href="/blog/online-terminbuchung-arztpraxis.html">Online-Terminbuchung für die Praxis</a>.</p>
+
+    <h2>5. Erinnern – und die Absage leicht machen</h2>
+    <p><strong>Problem:</strong> Vergessene Termine kosten Zeit, und wer absagen will, kommt telefonisch nicht durch.<br><strong>Lösung:</strong> Eine Erinnerung vor dem Termin, mit der sich auch absagen lässt. So wird der Platz wieder frei, ohne dass jemand anruft. Die Nachricht nennt nur Tag und Uhrzeit.</p>
+
+    <h2>6. Feste Zeiten für Rückrufe</h2>
+    <p><strong>Problem:</strong> Rückrufe werden zwischendurch erledigt und unterbrechen wieder.<br><strong>Lösung:</strong> Rückrufwünsche mit Erreichbarkeit aufnehmen und in einem festen Zeitfenster abarbeiten, zum Beispiel am frühen Nachmittag. Patienten wissen, wann sie mit dem Anruf rechnen können.</p>
+
+    <h2>7. Eine Ansage, die weiterhilft</h2>
+    <p><strong>Problem:</strong> Die Bandansage nennt nur „Bitte versuchen Sie es später“.<br><strong>Lösung:</strong> Die Ansage nennt Sprechzeiten, den schriftlichen Weg für Rezepte und Termine – und klar die Nummern für Notfälle: <strong>112</strong> und außerhalb der Sprechzeiten den ärztlichen Bereitschaftsdienst <strong>116&nbsp;117</strong>.</p>
+
+    <h2>8. In der Sprache der Patienten</h2>
+    <p><strong>Problem:</strong> Wenn Deutsch nicht die Muttersprache ist, dauern Telefonate länger und Missverständnisse häufen sich.<br><strong>Lösung:</strong> Schriftliche Wege lassen sich mehrsprachig anbieten; das Anliegen kommt beim Team auf Deutsch an. Dazu: <a href="/blog/mehrsprachige-patienten-praxis.html">Mehrsprachige Patienten in der Praxis</a>.</p>
+
+    <h2>Was ein digitaler Assistent dabei übernimmt – und was nicht</h2>
+    <p>Ein digitaler Assistent auf der Website bündelt mehrere dieser Wege: Er beantwortet die immer gleichen Fragen, nimmt Termin- und Rezeptwünsche vollständig auf und gibt sie sortiert an Ihr Team. Er sagt zu Beginn, dass er ein digitaler Assistent ist, gibt keine medizinische Auskunft und verweist im Notfall sofort an 112. Entscheiden tut weiterhin die Praxis. Das Telefon bleibt – es klingelt nur seltener für Dinge, die sich schreiben lassen.</p>
+
+    <h2>Kurz zusammengefasst</h2>
+    <ol>
+      <li>Zählen, was am häufigsten kommt.</li>
+      <li>Standardfragen sichtbar beantworten.</li>
+      <li>Rezepte und planbare Termine schriftlich oder online.</li>
+      <li>Erinnern, Absage leicht machen.</li>
+      <li>Rückrufe bündeln, Ansage verbessern.</li>
+      <li>Mit einem Anliegen beginnen und erst dann erweitern.</li>
+    </ol>''',
+  cta=PRAXIS_CTA, weiter=W_P, quellen=[Q_116],
+  related=[('/blog/online-terminbuchung-arztpraxis.html', 'Online-Terminbuchung für die Praxis', 'Welche Termine online sinnvoll sind – mit Checkliste.'),
+           ('/blog/mehrsprachige-patienten-praxis.html', 'Mehrsprachige Patienten', 'Anliegen in der Sprache der Patienten aufnehmen.'),
+           ('/blog/ki-arztpraxis-datenschutz.html', 'KI in der Arztpraxis', 'Datenschutz, Schweigepflicht und KI-Hinweis.')]),
+]
+ARTIKEL += NEU2
+
+
 def bauen(a):
     s = VORLAGE
     url = BASE + 'blog/' + a['file']
@@ -286,7 +342,8 @@ def bauen(a):
     s = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1) + a['bild'][1], s, count=1)
     s = re.sub(r'"headline": "[^"]*"', '"headline": ' + json.dumps(a['title'], ensure_ascii=False), s, count=1)
     s = re.sub(r'"description": "[^"]*"', '"description": ' + json.dumps(a['desc'], ensure_ascii=False), s, count=1)
-    s = s.replace('"datePublished": "2026-11-01"', '"datePublished": "2026-11-03"').replace('"dateModified": "2026-11-01"', '"dateModified": "2026-11-03"')
+    dt = a.get('datum', '2026-11-03')
+    s = s.replace('"datePublished": "2026-11-01"', f'"datePublished": "{dt}"').replace('"dateModified": "2026-11-01"', f'"dateModified": "{dt}"')
     s = s.replace('"name": "Fotowand Firmenfeier"', '"name": ' + json.dumps(a['crumb'], ensure_ascii=False))
     s = re.sub(r'(<div class="art-tag"><svg.*?</svg>)[^<]*', lambda m: m.group(1) + a['tag'], s, count=1, flags=re.S)
     s = re.sub(r'<h1>.*?</h1>', f'<h1>{a["h1"]}</h1>', s, count=1, flags=re.S)

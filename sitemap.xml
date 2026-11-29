@@ -5,7 +5,7 @@
   <!-- Startseite -->
   <url>
     <loc>https://masar-werbeagentur.de/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -29,7 +29,7 @@
   <!-- KI für Pflegedienste -->
   <url>
     <loc>https://masar-werbeagentur.de/ki-fuer-pflegedienste-berlin.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -37,7 +37,7 @@
   <!-- KI für Handwerker -->
   <url>
     <loc>https://masar-werbeagentur.de/ki-fuer-handwerker-berlin.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -176,7 +176,7 @@
   <!-- Blog -->
   <url>
     <loc>https://masar-werbeagentur.de/blog/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -377,7 +377,7 @@
 
   <url>
     <loc>https://masar-werbeagentur.de/praxisbeschilderung-berlin.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -897,6 +897,12 @@
     <loc>https://masar-werbeagentur.de/blog/leasingrueckgabe-fahrzeugbeschriftung-entfernen.html</loc>
     <lastmod>2026-11-05</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://masar-werbeagentur.de/blog/praxis-telefon-entlasten.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://masar-werbeagentur.de/blog/online-terminbuchung-arztpraxis.html</loc>
