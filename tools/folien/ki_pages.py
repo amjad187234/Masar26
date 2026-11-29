@@ -51,6 +51,20 @@ GENERATOR = '''<section class="section bg-alt" id="generator" hidden>
 </section>
 '''
 
+FILM_PRAXIS = '''<section class="section" id="film" style="padding:3rem 0 1rem">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">In 23 Sekunden</span>
+      <h2 class="sec-title">Worum es geht – <em>kurz erklärt</em></h2>
+    </div>
+    <figure class="reveal" style="max-width:340px;margin:0 auto;text-align:center">
+      <video controls playsinline preload="none" poster="/videos/ki-arztpraxen-film.webp" width="720" height="1280" aria-label="Kurzfilm: Das Praxistelefon klingelt, während am Tresen jemand wartet. Ein digitaler Assistent nimmt Terminwünsche und Rezeptanfragen schriftlich auf, das Praxisteam entscheidet." style="display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--border);background:#f4f7f7"><source src="/videos/ki-arztpraxen-film.mp4" type="video/mp4"></video>
+      <figcaption style="font-size:14px;color:var(--muted);margin-top:.7rem">Kurzfilm mit Ton und Beispieldaten. Keine medizinische Beratung – im Notfall 112.</figcaption>
+    </figure>
+  </div>
+</section>
+'''
+
 RECHT = '''<p><strong>Klarer KI-Hinweis:</strong> Wer mit dem Assistenten schreibt, erfährt gleich zu Beginn, dass es ein digitaler Assistent ist – so verlangt es die EU-KI-Verordnung (Art.&nbsp;50) seit dem 2.&nbsp;August&nbsp;2026.</p>
 <p><strong>Keine medizinische Beratung:</strong> Der Assistent stellt keine Diagnose, bewertet keine Beschwerden und fragt nicht nach Symptomen. Bei Notfall-Wörtern verweist er sofort an 112{bereit}.</p>
 <p><strong>So wenig Daten wie möglich:</strong> Terminart per Auswahl statt Freitext, feste Löschfristen, Hosting und KI-Modell in der EU. Was nicht gebraucht wird, wird nicht erfasst.</p>
@@ -277,6 +291,11 @@ def nachbearbeiten(p):
     if 'handwerker' in p['file'] and 'data-ki-generator' not in h:
         h = h.replace('<section class="section" id="eigenes-system">', GENERATOR + '<section class="section" id="eigenes-system">', 1)
         h = h.replace('</body>', '<script src="/ki-generator.js?v=1" defer></script>\n</body>', 1)
+    # Kurzfilm direkt nach dem Kopf (nur Praxis-Seite)
+    if 'arztpraxen' in p['file'] and 'id="film"' not in h:
+        i = h.index('</section>', re.search(r'<section class="hero\b', h).start()) + len('</section>')
+        j = h.index('<section', i)
+        h = h[:j] + FILM_PRAXIS + h[j:]
     # Hero: Live-Demo statt Standbild
     art = 'pflege' if 'pflege' in p['file'] else 'handwerk' if 'handwerker' in p['file'] else 'praxis'
     h = re.sub(r'(<div class="hero-visual">)\s*<img class="hero-shot"[^>]*>', lambda m: m.group(1) + f'\n        <div class="hero-demo" id="demo" data-ki-demo="{art}"></div>', h, count=1)
