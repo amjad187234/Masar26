@@ -15,3 +15,6 @@
 - KI-Seiten: Link „Demo-Termin buchen“ im Preisabschnitt; Praxis-Seite verlinkt den neuen Ratgeber; Kontextlink von der Praxisschild-Seite.
 - Kurzfilm (23 s) auf `ki-fuer-arztpraxen-berlin.html` – Website-Fassung ohne Umfragezahl.
 - Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+
+## 30.11.2026 (Marketing-Runde)
+- `messestand-berlin-2027.html`: neue FAQ „Wir stellen im Januar auf der Grünen Woche aus – was geht jetzt noch?“ (sichtbar und im FAQPage-JSON-LD) – nur mit den eigenen Richtwerten der Seite (8–10 Wochen Konzept, Grafikfreigabe rund drei Wochen vorher = vor Weihnachten), Hinweis auf Messegrafik/Roll-ups/Banner mit weniger Vorlauf, Lieferzeit verbindlich erst mit dem Angebot. Keine Preise, keine Zusagen, keine Veranstalter-Fristen. Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.

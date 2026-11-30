@@ -23,3 +23,11 @@
 | Websuche Grüne Woche 2027 (gruenewoche.de, messen.de) | Termin 15.–24.01.2027 bestätigt; Aussteller-Anmeldung laut Partnerunterlagen bereits im August 2026 abgeschlossen. Aussteller brauchen jetzt Standgrafik, keine Standanmeldung. | Keine Änderung nötig – `messestand-berlin-2027.html` deckt Messegrafik ab. |
 | Websuche Januar-Sale/Schaufenster Berlin | Keine Ergebnisse zu Wettbewerber-Aktionen (Suche lieferte nur Messetreffer). | Nächste Runde gezielt wiederholen. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 30.11.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Kalender, gruenewoche.de / berlin.de (Websuche) | Grüne Woche 15.–24.01.2027 bestätigt; bis dahin sind es gut sechs Wochen. Unser Richtwert für individuellen Standbau (8–10 Wochen) ist damit knapp, Messegrafik und Systemstand-Beschriftung bleiben machbar. Aufbauzeiten des Veranstalters waren in den Suchtreffern uneinheitlich – nicht übernommen. | `messestand-berlin-2027.html`: neue FAQ „Wir stellen im Januar auf der Grünen Woche aus – was geht jetzt noch?“ |
+| Websuche Fruit Logistica / ITB 2027 | Keine Treffer in dieser Runde. | Nächste Runde gezielt suchen. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
