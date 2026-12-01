@@ -31,3 +31,11 @@
 | Kalender, gruenewoche.de / berlin.de (Websuche) | Grüne Woche 15.–24.01.2027 bestätigt; bis dahin sind es gut sechs Wochen. Unser Richtwert für individuellen Standbau (8–10 Wochen) ist damit knapp, Messegrafik und Systemstand-Beschriftung bleiben machbar. Aufbauzeiten des Veranstalters waren in den Suchtreffern uneinheitlich – nicht übernommen. | `messestand-berlin-2027.html`: neue FAQ „Wir stellen im Januar auf der Grünen Woche aus – was geht jetzt noch?“ |
 | Websuche Fruit Logistica / ITB 2027 | Keine Treffer in dieser Runde. | Nächste Runde gezielt suchen. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 01.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Anfragen dieser Woche (ohne Namen) | Bauunternehmen fragen Glasmarkierung im Neubau an: Folienstreifen in Milchglasoptik in zwei Höhen, ausgeschrieben nach laufendem Meter. Die Seite Sichtschutzfolie nannte Markierungsstreifen bisher gar nicht, obwohl der Ratgeber dazu existiert. | `sichtschutzfolie-berlin.html`: neue FAQ zu Markierungsstreifen für Glaswände und Glastüren, mit Link zum Ratgeber. |
+| Websuche Preise Glasmarkierung je laufendem Meter | Öffentlich nur Materialpreise, keine Montagepreise von Wettbewerbern auffindbar. | Kein Preis auf der Seite genannt. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

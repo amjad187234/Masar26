@@ -18,3 +18,6 @@
 
 ## 30.11.2026 (Marketing-Runde)
 - `messestand-berlin-2027.html`: neue FAQ „Wir stellen im Januar auf der Grünen Woche aus – was geht jetzt noch?“ (sichtbar und im FAQPage-JSON-LD) – nur mit den eigenen Richtwerten der Seite (8–10 Wochen Konzept, Grafikfreigabe rund drei Wochen vorher = vor Weihnachten), Hinweis auf Messegrafik/Roll-ups/Banner mit weniger Vorlauf, Lieferzeit verbindlich erst mit dem Angebot. Keine Preise, keine Zusagen, keine Veranstalter-Fristen. Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+
+## 01.12.2026 (Marketing-Runde)
+- `sichtschutzfolie-berlin.html`: neue FAQ „Markieren Sie auch Glaswände und Glastüren mit Folienstreifen – zum Beispiel im Neubau?“ (sichtbar und im FAQPage-JSON-LD): Streifen in Milchglas-/Satinoptik, auch in zwei Höhen und über viele Glasfelder, für Büros, Praxen, Läden sowie Bauunternehmen; Kalkulation nach laufendem Meter oder Fläche anhand von Plan oder Liste; Link zum Ratgeber „Glastüren richtig kennzeichnen“. Kein Preis, keine Normzusage auf der Seite. Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
