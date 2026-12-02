@@ -58,7 +58,7 @@ KATEGORIEN = [
         ('fahrzeugfolierung-berlin-03', 'Logo und Illustration auf der Rückseite', 'Folierte Rückwand eines Imbisswagens mit Logo und Illustration'),
     ]),
     ('druck', 'Druck & Gastro-Werbung', 'Menütafeln, Kundenstopper, Blenden und Plakate – gedruckt in unserer Partnerwerkstatt.', [
-        ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarten im Format A3, gedruckt und laminiert', 'Mehrere schwarze, laminierte Speisekarten im Format A3 mit Burgern, Hot Dogs, Extras und Dips, in der Hand gehalten'),
+        ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarten im Format A3 – von uns gestaltet, gedruckt und laminiert', 'Mehrere schwarze, laminierte Speisekarten im Format A3 mit Burgern, Hot Dogs, Extras und Dips, in der Hand gehalten'),
         ('menuetafel-imbiss-montiert-01', 'BISSWERK: Menütafel über der Theke, fertig montiert', 'Breite schwarze Menütafel mit Döner, Pasta, Pizza und Burger über der Theke eines Imbisses'),
         ('imbisswagen-menuetafeln-01', 'Grill Chicken: große Menütafel, Aufsteller und Blenden für den Imbisswagen', 'Gelber Imbisswagen mit großer schwarzer Menütafel, zwei Aufstellern und bedruckten Blenden'),
         ('grossformatdruck-werkstatt-01', 'Grill Chicken: Blende für den Imbisswagen im Großformatdruck', 'Großformatdrucker druckt eine Blende mit Logo „Grill Chicken“ und „Kalte Getränke“'),
@@ -75,6 +75,7 @@ KATEGORIEN = [
         ('digital-signage-berlin-02', 'Produktvideo auf dem Thekenbildschirm', 'Digitaler Bildschirm mit Produktvideo über einer Café-Theke'),
     ]),
     ('design', 'Grafikdesign', 'Speisekarten, Logos und Druckdaten.', [
+        ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarte von uns gestaltet, im Format A3 gedruckt und laminiert', 'Von Masar gestaltete schwarze Speisekarte für „Burger Eat“ mit Burgern, Hot Dogs, Extras und Dips, als laminierte A3-Karten'),
         ('speisekarte-design-berlin-01', 'Speisekarte, Titelseite', 'Gestaltete Titelseite einer Speisekarte mit Logo, Öffnungszeiten und QR-Code'),
         ('speisekarte-design-berlin-02', 'Speisekarte, Innenseite', 'Innenseite einer gestalteten Speisekarte mit Gerichten und Preisen'),
         ('speisekarte-design-berlin-03', 'Speisekarte, Hauptgerichte', 'Seite einer Speisekarte mit Tellergerichten und Produktfotos'),

@@ -25,3 +25,4 @@
 - 02.12.2026 (Inhaber: „stell sie auf die Website“): zwei Montagefotos **Burger Eat** auf `referenzen.html`, Strecke „Runde Leuchtlogos & Ausleger“ (`leuchtlogo-rund-burgereat-montiert-01/-02`): runder Leuchtausleger (Nasenschild) und zwei Leuchtkästen mit Speisekarte. Der große Schriftzug „BURGER EAT“ über dem Eingang ist nicht als Masar-Leistung bestätigt – in Texten nicht als eigene Arbeit ausgeben. Fotos mit Leiter, nachts; bei besserem Foto ersetzen.
 - 02.12.2026: Burger Eat ist laut Inhaber mit der Veröffentlichung der Fotos auf der Website einverstanden („موافقين“). Gilt für die Website – für Social Media gesondert fragen.
 - 02.12.2026: Foto „Speisekarten A3, gedruckt und laminiert“ für Burger Eat in der Strecke „Druck & Gastro-Werbung“ auf `referenzen.html` (`speisekarte-a3-laminiert-burgereat-01`).
+- 02.12.2026: Speisekarte Burger Eat ist auch von Masar gestaltet (Inhaber) – Bildunterschrift ergänzt, Bild zusätzlich in der Strecke „Grafikdesign“.
