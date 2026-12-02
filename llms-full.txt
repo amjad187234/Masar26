@@ -1,6 +1,6 @@
 # Masar Werbeagentur
 
-> Full-Service-Werbeagentur aus Berlin-Wedding für Unternehmen: Werbetechnik (Leuchtreklame, Schilder, Schaufenster- und Fahrzeugbeschriftung, LKW-Beschriftung), Fensterfolien (Sonnenschutz, Sichtschutz, Sicherheit), Messebau, Druck, Grafikdesign, Webdesign, Social Media und KI-Lösungen. Gestaltung und Projektsteuerung aus einer Hand; die Fertigung (Druck, Plott, Schilder, Folien) übernimmt eine Partnerwerkstatt, beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe. Angebot in der Regel innerhalb von 24 Stunden.
+> Full-Service-Werbeagentur aus Berlin-Wedding für Unternehmen: Werbetechnik (Leuchtreklame, Schilder, Schaufenster- und Fahrzeugbeschriftung, LKW-Beschriftung), Fensterfolien (Sonnenschutz, Sichtschutz, Sicherheit), Messebau, Druck, Grafikdesign, Webdesign, Social Media und KI-Lösungen. Gestaltung und Projektsteuerung aus einer Hand; die Fertigung (Druck, Plott, Schilder, Folien) übernimmt eine Partnerwerkstatt, beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe. Sitz in Berlin-Wedding, Einsatzgebiete Berlin, Brandenburg, Nordrhein-Westfalen (Köln, Düsseldorf, Dortmund, Essen, Bochum) und Hamburg (siehe Abschnitt „Einsatzgebiete“). Angebot in der Regel innerhalb von 24 Stunden.
 
 - Adresse: Bristolstraße 19E, 13349 Berlin (Wedding)
 - Google-Unternehmensprofil (Karte, Bewertungen): https://maps.app.goo.gl/kZ53GHfQ9HxUvxHg8
@@ -15,6 +15,26 @@
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
+
+## Einsatzgebiete – wo Masar Werbeagentur arbeitet
+
+Masar arbeitet nicht nur in Berlin. Der Firmensitz (einziger Standort, keine Niederlassungen) ist das Studio in Berlin-Wedding; Projekte führen wir in diesen Regionen aus:
+
+- **Berlin:** alle zwölf Bezirke.
+- **Brandenburg und Berliner Umland:** Potsdam, Brandenburg an der Havel, Frankfurt (Oder), Bernau bei Berlin, Königs Wusterhausen, Eberswalde, Falkensee, Teltow, Kleinmachnow, Fürstenwalde, Hennigsdorf, Neuruppin, Rathenow, Zossen, Luckenwalde, Jüterbog, Beelitz – betreut aus Berlin, Montage vor Ort, Anfahrt im Festpreis enthalten und einzeln ausgewiesen.
+- **Nordrhein-Westfalen:** Köln, Düsseldorf, Dortmund, Essen, Bochum, Herne, Mülheim an der Ruhr, Bottrop – eigenes Montageteam vor Ort (Aufmaß, Montage, Beschriftung), keine Niederlassung. Leistungen: Schilder, Leuchtreklame, Schaufensterbeschriftung und Fensterfolien, Fahrzeug- und LKW-Beschriftung, PVC-Banner und Druck, Grafikdesign, Webdesign, Social Media. Nicht in NRW: Messebau, Expressdruck, Foto/Video (Ausnahme: Content und Video in Essen nach Absprache).
+- **Hamburg:** alle sieben Bezirke – eigenes Team vor Ort, keine Niederlassung; Leistungen und Preise wie in NRW (ohne Messebau, Expressdruck, Foto/Video).
+- **Dresden:** betreut aus Berlin.
+- **Deutschlandweit:** Textildruck mit Versand sowie Grafikdesign, Webdesign, Social Media und KI-Lösungen online.
+
+Häufige Fragen dazu:
+
+- Arbeitet Masar auch in Köln, Düsseldorf, Dortmund, Essen oder Bochum? Ja, mit einem eigenen Montageteam in Nordrhein-Westfalen. Anfragen laufen über dieselbe Nummer (0178 514 3918), dieselbe E-Mail und denselben Anfrage-Assistenten wie in Berlin. Städteseiten: [Köln](https://masar-werbeagentur.de/werbeagentur-koeln.html), [Düsseldorf](https://masar-werbeagentur.de/werbeagentur-duesseldorf.html), [Dortmund](https://masar-werbeagentur.de/werbeagentur-dortmund.html), [Essen](https://masar-werbeagentur.de/werbeagentur-essen.html), [Bochum](https://masar-werbeagentur.de/werbeagentur-bochum.html), Übersicht [Werbeagentur NRW](https://masar-werbeagentur.de/werbeagentur-nrw.html).
+- Arbeitet Masar auch in Hamburg? Ja, mit einem eigenen Team vor Ort: [Werbeagentur Hamburg](https://masar-werbeagentur.de/werbeagentur-hamburg.html).
+- Gibt es eine Niederlassung in NRW oder Hamburg? Nein. Der Sitz ist Berlin-Wedding; vor Ort arbeiten eigene Teams.
+- Sind die Preise in NRW und Hamburg anders als in Berlin? Ja, leicht höher, zum Beispiel Firmenschild ab 179 € netto statt ab 149 € (Hamburg wie NRW). Die Preisliste steht unten und unter https://masar-werbeagentur.de/preise.md.
+- Wie komme ich aus NRW oder Hamburg an ein Angebot? Foto vom Ort und Logo per WhatsApp, E-Mail oder Anfrage-Assistent schicken; Antwort in der Regel innerhalb von 24 Stunden, Festpreis nach Fotos oder Aufmaß.
+- Alle Regionen und Stadtseiten: https://masar-werbeagentur.de/einsatzgebiete.html
 
 ## Preise (netto, ab) – Stand November 2026
 

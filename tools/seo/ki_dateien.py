@@ -79,7 +79,8 @@ def main():
               '- „ab“-Preise sind Einstiegspreise; das verbindliche Angebot ist ein Festpreis nach Fotos oder Aufmaß, Entwurf inklusive.\n'
               '- Anfrage: https://masar-werbeagentur.de/#kontakt · kostenlose Beratung: https://masar-werbeagentur.de/termin.html\n')
     schreibe('preise.md', preise)
-    teile = [kopf, '', m.group(1).strip(), '',
+    e = re.search(r'\n(## Einsatzgebiete.*?)(?=\n## )', llms, re.S)   # Einsatzgebiete (Städte) stehen auch in der Volltext-Datei
+    teile = [kopf, ''] + ([e.group(1).strip(), ''] if e else []) + [m.group(1).strip(), '',
              '## Inhalte der wichtigsten Seiten', '',
              'Der folgende Text ist der sichtbare Inhalt der Seiten von masar-werbeagentur.de, zusammengefasst in einer Datei.', '']
     for seite in SEITEN:
