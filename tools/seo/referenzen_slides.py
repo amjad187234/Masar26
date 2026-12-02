@@ -15,6 +15,8 @@ A, Z = '<!-- slides:start -->', '<!-- slides:ende -->'
 KATEGORIEN = [
     ('leuchtreklame', 'Leuchtreklame', 'Leuchtkästen, Leuchtbuchstaben und Ausleger – produziert und montiert.', [
         ('leuchtreklame-berlin-08', 'Barbershop: Fassadenanlage am Eröffnungstag', 'Fassadenbeschriftung eines Barbershops in Berlin am Eröffnungstag'),
+        ('leuchtkasten-speisekarte-burgereat-01', 'Burger Eat: Leuchtkasten mit Speisekarte – von uns gestaltet, gedruckt und montiert', 'Hochformatiger Leuchtkasten mit beleuchteter Speisekarte „Unsere Burger“ von Burger Eat, bei Dunkelheit eingeschaltet'),
+        ('leuchtkasten-speisekarte-burgereat-02', 'Burger Eat: Leuchtkasten aus der Nähe, gut lesbar auch bei Dunkelheit', 'Nahaufnahme eines Leuchtkastens mit der Speisekarte „Unsere Burger – Rind & Chicken“ von Burger Eat'),
         ('leuchtreklame-berlin-05', 'Hinterleuchtetes Logo im Innenraum', 'Hinterleuchtetes Logoschild eines Barbershops an einer Innenwand in Berlin'),
         ('leuchtreklame-berlin-09', 'Fassadenschrift über einem Ladengeschäft', 'Goldfarbene Fassadenbeschriftung eines Juweliers in Berlin'),
         ('buchstaben-3d-innen-01', '3D-Buchstaben aus Acryl über einem Saaleingang, montiert', 'Grüne 3D-Buchstaben „BBK LINDE – Begegnung – Beratung – Kultur“ an einer weißen Wand über einer Holztür'),
@@ -212,6 +214,15 @@ def block():
              '<p>Store-Eröffnung am Kaufmannshaus: Wir haben die komplette Front vor der Eröffnung foliert – rote, lichtdurchlässige Folie von innen auf allen Scheiben, '
              'Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Im Video: Die Übertragungsfolie wird abgezogen, die Schrift bleibt auf dem Glas. 14 Sekunden.</p>'
              '<p><a href="#ref-schaufenster">Fotos vom Projekt ansehen ↓</a> · <a href="/schaufensterfolie-store-eroeffnung.html">Schaufensterfolie zur Store-Eröffnung →</a></p></div></div>\n')
+    # zweites Projekt mit Video: Burger Eat (Einverständnis des Kunden laut Inhaber, 02.12.2026)
+    fokus += ('<div class="ref-fokus" id="ref-burger-eat">'
+              '<figure class="vid-card ref-fokus-v"><a class="vid-play" href="/videos/leuchtkasten-speisekarte-burgereat.mp4" data-video data-w="720" data-h="1280" aria-label="Video abspielen: Vom Druck zum Leuchtkasten, Burger Eat">'
+              '<img src="/videos/leuchtkasten-speisekarte-burgereat.webp" alt="Beleuchtete Speisekarte „Unsere Burger“ im Leuchtkasten – Standbild aus dem Video" loading="lazy" width="720" height="1280">'
+              '<span class="vid-icon" aria-hidden="true"></span></a></figure>'
+              '<div class="ref-fokus-t"><small>Aus der Arbeit · Burger Eat</small><h3>Vom Druck zum Leuchtkasten</h3>'
+              '<p>Für Burger Eat haben wir die Speisekarte gestaltet und als zwei Leuchtkästen am Eingang montiert, dazu einen runden Leuchtausleger an der Fassade und laminierte Karten im Format A3. '
+              f'Im Video: Druck in unserer Partnerwerkstatt, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten. {dauer("leuchtkasten-speisekarte-burgereat")} Sekunden.</p>'
+              '<p><a href="#ref-leuchtreklame">Fotos vom Projekt ansehen ↓</a> · <a href="/leuchtreklame-berlin.html">Leuchtreklame in Berlin →</a></p></div></div>\n')
     return (f'{A}\n{CSS}\n{fokus}<div class="filters" role="navigation" aria-label="Zu einer Leistung springen">{nav}</div>\n'
             + '\n'.join(teile) + f'\n{JS}\n{Z}\n')
 
