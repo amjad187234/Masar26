@@ -27,3 +27,4 @@
 - 02.12.2026: Foto „Speisekarten A3, gedruckt und laminiert“ für Burger Eat in der Strecke „Druck & Gastro-Werbung“ auf `referenzen.html` (`speisekarte-a3-laminiert-burgereat-01`).
 - 02.12.2026: Speisekarte Burger Eat ist auch von Masar gestaltet (Inhaber) – Bildunterschrift ergänzt, Bild zusätzlich in der Strecke „Grafikdesign“.
 - 02.12.2026: Burger Eat – Kurzfilm „Vom Druck zum Leuchtkasten“ (19 s, aus vier Handyclips und einem Foto geschnitten, ohne Ton) im Kasten `#ref-burger-eat` auf `referenzen.html`; zwei Fotos des eingeschalteten Speisekarten-Leuchtkastens in der Strecke „Leuchtreklame“.
+- 02.12.2026: Burger-Eat-Film zusätzlich als 16:9-Fassung für den Computer (`videos/leuchtkasten-speisekarte-burgereat-quer.mp4`); `referenzen.html` zeigt ab 701 px Breite die Querfassung, darunter die hochkante.

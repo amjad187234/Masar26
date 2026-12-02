@@ -115,6 +115,8 @@ CSS = '''<style id="slides-css">
 .ref-fokus-t h3{font:900 clamp(1.6rem,3.4vw,2.3rem)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--navy);margin:.3rem 0 .7rem}
 .ref-fokus-t p{color:var(--muted);font-size:15.5px;line-height:1.65;margin:0 0 .8rem}
 .ref-fokus-t a{color:var(--teal-ink);font-weight:700}
+.ref-fokus-q{display:none}
+@media(min-width:701px){.ref-quer{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.ref-quer .ref-fokus-h{display:none}.ref-quer .ref-fokus-q{display:block;max-width:none}.ref-fokus-q img,.ref-fokus-q video{aspect-ratio:16/9;height:auto}}
 @media(max-width:700px){.ref-fokus{grid-template-columns:1fr;padding:1rem}.ref-fokus-v{max-width:240px;margin:0 auto}}
 </style>'''
 
@@ -215,8 +217,11 @@ def block():
              'Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Im Video: Die Übertragungsfolie wird abgezogen, die Schrift bleibt auf dem Glas. 14 Sekunden.</p>'
              '<p><a href="#ref-schaufenster">Fotos vom Projekt ansehen ↓</a> · <a href="/schaufensterfolie-store-eroeffnung.html">Schaufensterfolie zur Store-Eröffnung →</a></p></div></div>\n')
     # zweites Projekt mit Video: Burger Eat (Einverständnis des Kunden laut Inhaber, 02.12.2026)
-    fokus += ('<div class="ref-fokus" id="ref-burger-eat">'
-              '<figure class="vid-card ref-fokus-v"><a class="vid-play" href="/videos/leuchtkasten-speisekarte-burgereat.mp4" data-video data-w="720" data-h="1280" aria-label="Video abspielen: Vom Druck zum Leuchtkasten, Burger Eat">'
+    fokus += ('<div class="ref-fokus ref-quer" id="ref-burger-eat">'
+              '<figure class="vid-card ref-fokus-v ref-fokus-q"><a class="vid-play" href="/videos/leuchtkasten-speisekarte-burgereat-quer.mp4" data-video data-w="1280" data-h="720" aria-label="Video abspielen: Vom Druck zum Leuchtkasten, Burger Eat (Querformat)">'
+              '<img src="/videos/leuchtkasten-speisekarte-burgereat-quer.webp" alt="Beleuchtete Speisekarte „Unsere Burger“ im Leuchtkasten – Standbild aus dem Video" loading="lazy" width="1280" height="720">'
+              '<span class="vid-icon" aria-hidden="true"></span></a></figure>'
+              '<figure class="vid-card ref-fokus-v ref-fokus-h"><a class="vid-play" href="/videos/leuchtkasten-speisekarte-burgereat.mp4" data-video data-w="720" data-h="1280" aria-label="Video abspielen: Vom Druck zum Leuchtkasten, Burger Eat">'
               '<img src="/videos/leuchtkasten-speisekarte-burgereat.webp" alt="Beleuchtete Speisekarte „Unsere Burger“ im Leuchtkasten – Standbild aus dem Video" loading="lazy" width="720" height="1280">'
               '<span class="vid-icon" aria-hidden="true"></span></a></figure>'
               '<div class="ref-fokus-t"><small>Aus der Arbeit · Burger Eat</small><h3>Vom Druck zum Leuchtkasten</h3>'
