@@ -28,3 +28,9 @@
 - 02.12.2026: Speisekarte Burger Eat ist auch von Masar gestaltet (Inhaber) – Bildunterschrift ergänzt, Bild zusätzlich in der Strecke „Grafikdesign“.
 - 02.12.2026: Burger Eat – Kurzfilm „Vom Druck zum Leuchtkasten“ (19 s, aus vier Handyclips und einem Foto geschnitten, ohne Ton) im Kasten `#ref-burger-eat` auf `referenzen.html`; zwei Fotos des eingeschalteten Speisekarten-Leuchtkastens in der Strecke „Leuchtreklame“.
 - 02.12.2026: Burger-Eat-Film zusätzlich als 16:9-Fassung für den Computer (`videos/leuchtkasten-speisekarte-burgereat-quer.mp4`); `referenzen.html` zeigt ab 701 px Breite die Querfassung, darunter die hochkante.
+
+## 02.12.2026 (Marketing-Runde)
+- `fahrzeugbeschriftung-berlin.html`: neue FAQ „Wir bekommen ein neues Fahrzeug – können Sie die Beschriftung schon vorbereiten?“ (sichtbar und im FAQPage-JSON-LD): Entwurf nach Herstellermaßen vorbereiten, Platzierung nach Aufmaß am Fahrzeug (Sicken, Griffe, Schiebetür), QR-Code mit Ziel, groß und kontrastreich. Ohne Zahlen und Preise.
+- `werbung-gastronomie-berlin.html` (über `tools/branchen/gastro_page.py`): neue FAQ „Können Sie unsere Speisekarte als beleuchteten Leuchtkasten gestalten und montieren?“ – Partnerbetriebe für beleuchtete Anlagen, Verweis auf die Referenzseite, ohne Preis.
+- Geprüft: 390 px ohne Überlauf, Antworten passen in die Aufklapphöhe, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler, Pipeline-Trockenlauf 0 Änderungen.
+- Vorschlag (nicht umgesetzt): Saisonseite zu Ramadan 2027 (Beginn voraussichtlich 08.02.2027) für Gastro und Schaufenster – neue Seite, braucht Freigabe.

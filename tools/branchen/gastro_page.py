@@ -115,6 +115,8 @@ FAQ = [
      'Auf Ihrem eigenen Grundstück meist ja. Auf dem Gehweg ist ein Aufsteller in Berlin eine Sondernutzung (§ 11 Berliner Straßengesetz) und braucht in der Regel eine Erlaubnis vom Bezirksamt. Details stehen in unserem Ratgeber zum Kundenstopper.'),
     ('Können Sie unseren Imbisswagen oder Foodtruck gestalten?',
      'Ja. Eine Teilbeschriftung mit Logo, Name und Kontakt beginnt ab 290 € netto, eine Vollfolierung rechnen wir nach Fahrzeug. Dazu gestalten und drucken wir Menütafel, Blenden und Aufsteller – so wie für den Imbisswagen von Grill Chicken.'),
+    ('Können Sie unsere Speisekarte als beleuchteten Leuchtkasten gestalten und montieren?',
+     'Ja. Wir gestalten die Speisekarte mit Gerichten, Preisen und Fotos, lassen sie drucken und bringen sie in einen Leuchtkasten am Eingang – beleuchtete Anlagen bauen und montieren unsere eingetragenen Partnerbetriebe, Ihr Ansprechpartner bleiben wir. Ein Beispiel mit gestalteter Speisekarte, zwei Leuchtkästen und rundem Leuchtausleger steht auf der Seite Referenzen. Preise je nach Größe und Ausführung auf Anfrage.'),
     ('Kümmern Sie sich auch um das Google-Profil?',
      'Ja. Wir bringen Öffnungszeiten, Fotos und Speisekarte in Ihrem Google-Unternehmensprofil auf den aktuellen Stand oder richten es mit Ihnen ein. Das Profil selbst kostet bei Google nichts – Vorsicht bei Anrufen, die dafür Geld verlangen.'),
     ('In welchen Sprachen beraten Sie?',
