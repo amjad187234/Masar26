@@ -35,3 +35,9 @@
 - Geprüft: 390 px ohne Überlauf, Antworten passen in die Aufklapphöhe, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler, Pipeline-Trockenlauf 0 Änderungen.
 - Vorschlag (nicht umgesetzt): Saisonseite zu Ramadan 2027 (Beginn voraussichtlich 08.02.2027) für Gastro und Schaufenster – neue Seite, braucht Freigabe.
 - 02.12.2026 (Inhaber: Anfragen kommen über KI-Antworten, aber nur aus Berlin): `llms.txt` hat jetzt oben den Abschnitt „Einsatzgebiete – wo Masar Werbeagentur arbeitet“ (Berlin, Brandenburg/Umland, NRW-Städte, Hamburg, Dresden, deutschlandweit online; Fragen/Antworten Köln, Hamburg, Niederlassung, Preise, Angebot) und die Zusammenfassung nennt NRW und Hamburg; `ki_dateien.py` übernimmt den Abschnitt in `llms-full.txt`. Nur Angaben aus CLAUDE.md und `einsatzgebiete.html`. Keine Zusage zur Nennung in KI-Antworten.
+
+## 03.12.2026 (Marketing-Runde)
+- `webdesign-berlin.html`: neue FAQ „Wie kommen Anfragen von der Website bei mir an?“ (sichtbar und im FAQPage-JSON-LD): kurzes Anfrageformular, Anfrage geordnet per E-Mail mit Art der Arbeit/Problem und Kontaktdaten, Telefonnummer weiter antippbar, Datenschutzhinweis am Formular. Ohne Zahlen, ohne Preis.
+- Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler, Pipeline-Trockenlauf 0 Änderungen.
+- **Widerspruch zur Entscheidung des Inhabers (nur gesammelt, nicht geändert):** Die FAQ „Übernehmen Sie danach Wartung und Hosting?“ auf `webdesign-berlin.html` sagt „Nein – Hosting und Wartung gehören nicht zu unserem Angebot“. Am 02.12.2026 hat der Inhaber einem Kunden Hosting für einen Monatspreis angeboten. Leistungsaussage/Preis entscheidet der Inhaber – danach Seite und FAQ anpassen.
+- Weiter offen: Ramadan-2027-Saisonseite (neue Seite, braucht Freigabe).

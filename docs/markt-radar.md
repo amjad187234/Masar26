@@ -50,3 +50,11 @@
 | Websuche Ramadan 2027 (wego.com, gulfnews.com, onlinemarktplatz.de) | Beginn voraussichtlich Montag, 08.02.2027 (Mondsichtung entscheidet), Eid al-Fitr voraussichtlich 09.03.2027 (teils 10.03.). Für Gastronomie und Läden mit entsprechender Kundschaft kommen Aktionen, Schaufenster und Menütafeln rund um Iftar in Frage. | **Nur Vorschlag, nicht umgesetzt:** Saisonabschnitt/-seite „Ramadan“ für Gastro und Schaufenster – neue Seite, braucht Freigabe; Termine ca. 4 Wochen vorher (Anfang Januar) prüfen. |
 | Websuche Werbetechnik Berlin Dezember-Aktionen | Weiterhin keine Aktion eines Berliner Werbetechnik-Wettbewerbers auffindbar (nur Verzeichniseinträge). | Keine Änderung nötig. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 03.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Handwerksblatt, studiomeyer.io, bau.de (Websuche Handwerker-Website) | Übereinstimmend: Telefon, E-Mail und ein kurzes Kontaktformular (Art der Anfrage, kurzer Text, Kontaktdaten) gehören auf eine Handwerker-Website; lange Formulare werden gemieden; Test auf dem Handy. Einzelne Prozentzahlen stammen aus Anbieter-Seiten ohne Quelle – nicht übernommen. | `webdesign-berlin.html`: neue FAQ „Wie kommen Anfragen von der Website bei mir an?“ (kurzes Formular, Anfrage geordnet per E-Mail, Telefonnummer bleibt antippbar, Datenverarbeitungs-Hinweis), ohne Zahlen und Preis. |
+| Textilwirtschaft, Tagesspiegel (Websuche Schaufenster nach Weihnachten) | Fachmedien: Sale und Osterdeko im Januar oft zu früh, Übergangsfenster (Winter/Sale/Frühling); Treffer überwiegend älter, nichts Belastbares zu Terminen 2027. | Keine Änderung; Saisonseite wurde am 28.11. schon auf Januar-Sale umgestellt. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
