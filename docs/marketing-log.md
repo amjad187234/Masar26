@@ -41,3 +41,8 @@
 - Geprüft: 390 px ohne Überlauf, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler, Pipeline-Trockenlauf 0 Änderungen.
 - **Widerspruch zur Entscheidung des Inhabers (nur gesammelt, nicht geändert):** Die FAQ „Übernehmen Sie danach Wartung und Hosting?“ auf `webdesign-berlin.html` sagt „Nein – Hosting und Wartung gehören nicht zu unserem Angebot“. Am 02.12.2026 hat der Inhaber einem Kunden Hosting für einen Monatspreis angeboten. Leistungsaussage/Preis entscheidet der Inhaber – danach Seite und FAQ anpassen.
 - Weiter offen: Ramadan-2027-Saisonseite (neue Seite, braucht Freigabe).
+
+## 04.12.2026 (Marketing-Runde)
+- `schaufensterfolie-store-eroeffnung.html` (über `tools/folien/store_eroeffnung_page.py`): neue FAQ „Montieren Sie auch fertige Buchstaben-Logos auf dem Glas?“ (sichtbar und im FAQPage-JSON-LD): Montage nach Schablone oder Vektor-Logo, exakte Höhe, mittig je Scheibe, Klebematerial passend zum Glas, auf Wunsch Folie innen hinter den Buchstaben (deckt Kleberreste ab). Ohne Preis.
+- Geprüft: Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` widerspricht dem Hosting-Angebot des Inhabers (Inhaber entscheidet).

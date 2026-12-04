@@ -58,3 +58,11 @@
 | Handwerksblatt, studiomeyer.io, bau.de (Websuche Handwerker-Website) | Übereinstimmend: Telefon, E-Mail und ein kurzes Kontaktformular (Art der Anfrage, kurzer Text, Kontaktdaten) gehören auf eine Handwerker-Website; lange Formulare werden gemieden; Test auf dem Handy. Einzelne Prozentzahlen stammen aus Anbieter-Seiten ohne Quelle – nicht übernommen. | `webdesign-berlin.html`: neue FAQ „Wie kommen Anfragen von der Website bei mir an?“ (kurzes Formular, Anfrage geordnet per E-Mail, Telefonnummer bleibt antippbar, Datenverarbeitungs-Hinweis), ohne Zahlen und Preis. |
 | Textilwirtschaft, Tagesspiegel (Websuche Schaufenster nach Weihnachten) | Fachmedien: Sale und Osterdeko im Januar oft zu früh, Übergangsfenster (Winter/Sale/Frühling); Treffer überwiegend älter, nichts Belastbares zu Terminen 2027. | Keine Änderung; Saisonseite wurde am 28.11. schon auf Januar-Sale umgestellt. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 04.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Projekte dieser Woche (ohne Namen) | Eine Marke lässt fertige Einzelbuchstaben-Logos auf Schaufenster montieren (nach Schablone, feste Höhe, mittig), innen mit passender Folie hinter den Buchstaben. Die Eröffnungsfolien-Seite sagte dazu nichts. | `schaufensterfolie-store-eroeffnung.html`: neue FAQ „Montieren Sie auch fertige Buchstaben-Logos auf dem Glas?“ (ohne Preis, ohne Zusage zu Material). |
+| messen.de, berlin.de/messen, eventseye (Websuche Januar 2027) | Keine Berliner Werbetechnik- oder Ladenbau-Messe im Januar 2027 gefunden; WETEC 03.–05.03.2027 Stuttgart laut einem Verzeichnis. Termine uneinheitlich – nicht übernommen. | Keine Änderung. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
