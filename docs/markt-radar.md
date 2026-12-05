@@ -66,3 +66,10 @@
 | Eigene Projekte dieser Woche (ohne Namen) | Eine Marke lässt fertige Einzelbuchstaben-Logos auf Schaufenster montieren (nach Schablone, feste Höhe, mittig), innen mit passender Folie hinter den Buchstaben. Die Eröffnungsfolien-Seite sagte dazu nichts. | `schaufensterfolie-store-eroeffnung.html`: neue FAQ „Montieren Sie auch fertige Buchstaben-Logos auf dem Glas?“ (ohne Preis, ohne Zusage zu Material). |
 | messen.de, berlin.de/messen, eventseye (Websuche Januar 2027) | Keine Berliner Werbetechnik- oder Ladenbau-Messe im Januar 2027 gefunden; WETEC 03.–05.03.2027 Stuttgart laut einem Verzeichnis. Termine uneinheitlich – nicht übernommen. | Keine Änderung. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 05.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Projekte dieser Woche (ohne Namen) | Bei Fensterbeschriftungen kommen Logos oft nur als Foto oder Bildschirmfoto, Fotos für den Druck in zu geringer Auflösung; das kostet Zeit vor der Fertigung. Die Seite Schaufensterbeschriftung sagte nichts zu den benötigten Dateien. | `schaufensterbeschriftung-berlin.html`: neue FAQ „Welche Dateien brauchen Sie für die Schaufensterbeschriftung?“ (Vektordatei, Auflösung bei Fotos, Datenprüfung, Nachbau des Logos, Entwurf mit Maßen zur Freigabe; ohne Zahlen und Preise). |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

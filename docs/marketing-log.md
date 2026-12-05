@@ -46,3 +46,8 @@
 - `schaufensterfolie-store-eroeffnung.html` (über `tools/folien/store_eroeffnung_page.py`): neue FAQ „Montieren Sie auch fertige Buchstaben-Logos auf dem Glas?“ (sichtbar und im FAQPage-JSON-LD): Montage nach Schablone oder Vektor-Logo, exakte Höhe, mittig je Scheibe, Klebematerial passend zum Glas, auf Wunsch Folie innen hinter den Buchstaben (deckt Kleberreste ab). Ohne Preis.
 - Geprüft: Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` widerspricht dem Hosting-Angebot des Inhabers (Inhaber entscheidet).
+
+## 05.12.2026 (Marketing-Runde)
+- `schaufensterbeschriftung-berlin.html`: neue FAQ „Welche Dateien brauchen Sie für die Schaufensterbeschriftung?“ (sichtbar und im FAQPage-JSON-LD): Logo als Vektordatei (PDF, AI, EPS, SVG), Auflösung bei Fotos, Prüfung der Daten vor der Fertigung, Nachbau des Logos aus Foto/Skizze, Entwurf mit Maßen zur Freigabe. Ohne Zahlen und Preise.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe, Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).
