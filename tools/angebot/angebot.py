@@ -15,7 +15,7 @@ Felder (JSON):
   positionen: [[Leistung, Beschreibung (Zeilen mit \\n), Netto], …],
   anzahlung: Prozent (Standard 60; 0 = Zahlung komplett nach Lieferung),
   zahlungsziel_tage (Standard 7), hinweise: [..], summe_zusatz (Zeile unter der MwSt.),
-  kopf (Überschrift statt „ANGEBOT“, z. B. „RICHTANGEBOT“), b2b: true (Netto groß, Brutto klein), total_titel (optional)
+  ohne_zahlung: true (Zahlungsblock weglassen), kopf (Überschrift statt „ANGEBOT“, z. B. „RICHTANGEBOT“), b2b: true (Netto groß, Brutto klein), total_titel (optional)
 Rechnet Netto, 19 % MwSt., Brutto und Anzahlung/Rest selbst (auf Cent gerundet, Rest = Brutto − Anzahlung).
 """
 import json, os, sys, html, shutil, subprocess
@@ -148,6 +148,7 @@ def bauen(d, aus):
                   + f'<p class="note">{e(d.get("karten_hinweis", "Die Abbildungen sind Entwürfe zur Veranschaulichung; Farben und Details können in der Ausführung leicht abweichen. Alle Einzelpreise netto zzgl. 19 % MwSt. – Details, Zahlungsbedingungen und Auftragserteilung auf Seite 2."))}</p></div>')
     css = open(os.path.join(HERE, 'angebot.css'), encoding='utf-8').read().replace('{ROOT}', ROOT)
     nr = e(d['nr'])
+    zahlblock = '' if d.get('ohne_zahlung') else f'<h2>Zahlungsbedingungen</h2>\n<table class="pay">\n{pay}\n</table>\n<p class="note">{note}</p>'
     return f'''<!doctype html>
 <html lang="de"><head><meta charset="utf-8">
 <title>Angebot {nr} – {e(d['titel'])}</title>
@@ -178,11 +179,7 @@ def bauen(d, aus):
   </table>
   <div class="total">{total}</div>
 </div>
-<h2>Zahlungsbedingungen</h2>
-<table class="pay">
-{pay}
-</table>
-<p class="note">{note}</p>
+{zahlblock}
 <div class="foot">
   <div class="hinw"><b>Hinweise:</b><ul>{hinw}</ul></div>
   <div class="greet2">Mit freundlichen Grüßen<br>Masar Werbeagentur<br><b>Amjad Alblili</b></div>
