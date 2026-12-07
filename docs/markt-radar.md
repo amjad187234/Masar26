@@ -73,3 +73,11 @@
 |---|---|---|
 | Eigene Projekte dieser Woche (ohne Namen) | Bei Fensterbeschriftungen kommen Logos oft nur als Foto oder Bildschirmfoto, Fotos für den Druck in zu geringer Auflösung; das kostet Zeit vor der Fertigung. Die Seite Schaufensterbeschriftung sagte nichts zu den benötigten Dateien. | `schaufensterbeschriftung-berlin.html`: neue FAQ „Welche Dateien brauchen Sie für die Schaufensterbeschriftung?“ (Vektordatei, Auflösung bei Fotos, Datenprüfung, Nachbau des Logos, Entwurf mit Maßen zur Freigabe; ohne Zahlen und Preise). |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 07.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Anfragen dieser Woche (ohne Namen) | Ein Studio mit zwei Standorten bestellt vor Weihnachten Gutscheinkarten, je Standort mit eigener Adresse und QR-Code. Die Kosmetikstudio-Seite nannte nur „Gutschein- oder Terminkarten-Design“, ohne Frage dazu. | `werbung-kosmetikstudio-berlin.html`: neue FAQ „Gestalten und drucken Sie auch Gutscheinkarten für unser Studio?“ (ohne Preis, ohne Lieferzeit). |
+| HDE-Prognose über retail-news.de, lebensmittelpraxis.de, Mastercard-Bericht 2025 (Websuche) | Gutscheine gehören laut Handelsverband weiter zu den beliebtesten Geschenken; Zahlen uneinheitlich und teils aus 2025 – nicht übernommen. | Keine Zahlen auf der Seite. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

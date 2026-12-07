@@ -51,3 +51,8 @@
 - `schaufensterbeschriftung-berlin.html`: neue FAQ „Welche Dateien brauchen Sie für die Schaufensterbeschriftung?“ (sichtbar und im FAQPage-JSON-LD): Logo als Vektordatei (PDF, AI, EPS, SVG), Auflösung bei Fotos, Prüfung der Daten vor der Fertigung, Nachbau des Logos aus Foto/Skizze, Entwurf mit Maßen zur Freigabe. Ohne Zahlen und Preise.
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe, Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).
+
+## 07.12.2026 (Marketing-Runde)
+- `werbung-kosmetikstudio-berlin.html`: neue FAQ „Gestalten und drucken Sie auch Gutscheinkarten für unser Studio?“ (sichtbar und im FAQPage-JSON-LD): Gestaltung nach Logo und Farben, Felder für Betrag/Behandlung, Datum, Unterschrift, auf Wunsch QR-Code zur Online-Buchung, eigene Fassung je Standort, Entwurf zur Freigabe. Ohne Preis, ohne Lieferzeit.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe, Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).
