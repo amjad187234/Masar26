@@ -8,6 +8,7 @@ Unterschriften, Passwörter oder Tokens committen. `kontakt-config.php` liegt nu
 
 - Mit dem Inhaber Arabisch (levantinisch) schreiben; Website-Texte und Kundennachrichten auf Deutsch.
 - Kundennachrichten immer als kopierbaren Codeblock (```) ausgeben, ohne Markdown-Formatierung im Text (Inhaber, 03.11.2026).
+- Ton der Kundennachrichten (Inhaber, 08.12.2026: „sei mit den Kunden etwas gefühlvoller“): warm und persönlich schreiben – echte Freude, Dank und Anteilnahme zeigen („wir freuen uns sehr“, „das hat uns wirklich gefreut“, „vielen herzlichen Dank“), bei Verspätung oder Fehler ehrlich und herzlich entschuldigen. Weiter kurz und einfach bleiben, nichts erfinden, nicht übertreiben; Angebote, Rechnungen und Website-Texte bleiben sachlich.
 - Rechnungen und Angebote (Inhaber, 26.11.2026): In der Grußformel steht „Amjad Alblili“ immer in einer eigenen Zeile unter „Masar Werbeagentur“, nie in derselben Zeile.
 - „محاكاة“ / Vorschau für Kunden (Inhaber, 08.12.2026: „immer so“): ein Entwurfsblatt auf einer Seite, quer, heller grauer Grund – Überschrift „<Kunde> · Entwurf nach Ihrer Vorlage“, darunter kurze Zeile zur Ausführung, dann jedes Teil einzeln (nummeriert, mit dunklem Rahmen) und mit Maß (Breite unten, Höhe rechts), Fußzeile mit Hinweisen und „Masar Werbeagentur · Entwurf <Datum>“. Keine mehrseitige Präsentation, keine Fassaden-Montage, solange er nichts anderes sagt. Fehlende Maße als „Maß nach Aufmaß“ kennzeichnen, nicht schätzen.
 - Entwicklung auf dem zugewiesenen `claude/…`-Branch, danach zusätzlich nach `main` pushen
