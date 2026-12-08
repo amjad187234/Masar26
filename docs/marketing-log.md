@@ -56,3 +56,9 @@
 - `werbung-kosmetikstudio-berlin.html`: neue FAQ „Gestalten und drucken Sie auch Gutscheinkarten für unser Studio?“ (sichtbar und im FAQPage-JSON-LD): Gestaltung nach Logo und Farben, Felder für Betrag/Behandlung, Datum, Unterschrift, auf Wunsch QR-Code zur Online-Buchung, eigene Fassung je Standort, Entwurf zur Freigabe. Ohne Preis, ohne Lieferzeit.
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe, Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).
+
+## 08.12.2026 (Marketing-Runde)
+- `leuchtreklame-nrw.html` (über `tools/folien/nrw_pages.py`): neue FAQ „Nach vorn leuchtend oder hinterleuchtet: Was ist der Unterschied?“ (sichtbar und im FAQPage-JSON-LD): Licht durch die Vorderseite gegenüber Lichtsaum an der Wand, Hinweis auf hellen, ebenen Untergrund, beide Varianten im Entwurf. Ohne Preis und Zahlen.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe, Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Hinweis Technik: Im neu gestarteten Container ist `python3` Version 3.11 ohne passendes Pillow; die Pipeline lief mit `python3.13`.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).

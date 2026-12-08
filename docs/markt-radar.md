@@ -81,3 +81,11 @@
 | Eigene Anfragen dieser Woche (ohne Namen) | Ein Studio mit zwei Standorten bestellt vor Weihnachten Gutscheinkarten, je Standort mit eigener Adresse und QR-Code. Die Kosmetikstudio-Seite nannte nur „Gutschein- oder Terminkarten-Design“, ohne Frage dazu. | `werbung-kosmetikstudio-berlin.html`: neue FAQ „Gestalten und drucken Sie auch Gutscheinkarten für unser Studio?“ (ohne Preis, ohne Lieferzeit). |
 | HDE-Prognose über retail-news.de, lebensmittelpraxis.de, Mastercard-Bericht 2025 (Websuche) | Gutscheine gehören laut Handelsverband weiter zu den beliebtesten Geschenken; Zahlen uneinheitlich und teils aus 2025 – nicht übernommen. | Keine Zahlen auf der Seite. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 08.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Anfragen dieser Woche (ohne Namen) | Ein Gastronomiebetrieb in NRW fragt zwei beleuchtete Schilder mit 3D-Schrift an und betont „direkte, keine indirekte Beleuchtung“. Die NRW-Seite zur Leuchtreklame erklärte den Unterschied nicht. | `leuchtreklame-nrw.html` (über `tools/folien/nrw_pages.py`): neue FAQ „Nach vorn leuchtend oder hinterleuchtet: Was ist der Unterschied?“ (ohne Preis, ohne Zahlen). |
+| Websuche Leuchtreklame-Preise NRW (07.12.) | Betriebe in Düsseldorf und Köln veröffentlichen keine Preise für Leuchtschilder; sichtbare Zahlen stammen von Ratgebern und Online-Händlern. | Keine Preisänderung; nur Listenpreise bleiben auf der Seite. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
