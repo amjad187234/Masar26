@@ -89,3 +89,11 @@
 | Eigene Anfragen dieser Woche (ohne Namen) | Ein Gastronomiebetrieb in NRW fragt zwei beleuchtete Schilder mit 3D-Schrift an und betont „direkte, keine indirekte Beleuchtung“. Die NRW-Seite zur Leuchtreklame erklärte den Unterschied nicht. | `leuchtreklame-nrw.html` (über `tools/folien/nrw_pages.py`): neue FAQ „Nach vorn leuchtend oder hinterleuchtet: Was ist der Unterschied?“ (ohne Preis, ohne Zahlen). |
 | Websuche Leuchtreklame-Preise NRW (07.12.) | Betriebe in Düsseldorf und Köln veröffentlichen keine Preise für Leuchtschilder; sichtbare Zahlen stammen von Ratgebern und Online-Händlern. | Keine Preisänderung; nur Listenpreise bleiben auf der Seite. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 09.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Anfragen dieser Woche (ohne Namen) | Ein Café übernimmt einen Laden und wünscht ein Schild über die ganze Fassade: helle Platte mit gedruckten Zeilen, nur Name und Logo erhaben mit Licht. Die Berliner Leuchtreklame-Seite erklärte diese Bauart nicht und stellte sie nicht dem Leuchtkasten gegenüber. | `leuchtreklame-berlin.html`: neue FAQ „Schild über die ganze Ladenbreite: Platte mit erhabenen Buchstaben oder Leuchtkasten?“ (ohne Preis, ohne Zahlen). |
+| Eigene Anfragen dieser Woche (ohne Namen) | Bei Ladenübernahmen fragen Kunden auch nach dem Abbau der alten Werbung des Vormieters. | **Nur Vorschlag, nicht umgesetzt:** „Demontage vorhandener Werbeanlagen“ ist bisher keine dokumentierte Leistung – Aussage dazu erst nach Entscheidung des Inhabers. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

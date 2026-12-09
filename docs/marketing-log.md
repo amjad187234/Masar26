@@ -62,3 +62,9 @@
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe, Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Hinweis Technik: Im neu gestarteten Container ist `python3` Version 3.11 ohne passendes Pillow; die Pipeline lief mit `python3.13`.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).
+
+## 09.12.2026 (Marketing-Runde)
+- `leuchtreklame-berlin.html`: neue FAQ „Schild über die ganze Ladenbreite: Platte mit erhabenen Buchstaben oder Leuchtkasten?“ (sichtbar und im FAQPage-JSON-LD): Alu-Verbundplatte mit Folie, nur Name und Logo erhaben (auf Wunsch mit Licht dahinter) gegenüber dem Leuchtkasten mit leuchtender Fläche; beide Varianten im Entwurf. Ohne Preis und Zahlen.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (318 von 1.200 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Vorschlag (nicht umgesetzt): Leistungsaussage „Demontage alter Werbeanlagen bei Ladenübernahme“ – braucht die Entscheidung des Inhabers.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).
