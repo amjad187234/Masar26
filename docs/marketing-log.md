@@ -68,3 +68,8 @@
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (318 von 1.200 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Vorschlag (nicht umgesetzt): Leistungsaussage „Demontage alter Werbeanlagen bei Ladenübernahme“ – braucht die Entscheidung des Inhabers.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet).
+
+## 10.12.2026 (Marketing-Runde)
+- `schaufensterbeschriftung-nrw.html` (über `tools/folien/nrw_pages.py`): neue FAQ „Ich habe schon einen fertigen Entwurf für eine große Scheibe – worauf kommt es an?“ (sichtbar und im FAQPage-JSON-LD): Auflösung bei großen Flächen, PDF in hoher Auflösung und Vektor-Logo, Datenprüfung, QR-Code-Test, Ansicht mit Maßen zur Freigabe, Neuaufbau bei zu kleiner Datei. Ohne Preis und ohne Zahlenangaben.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (263 von 600 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).

@@ -97,3 +97,10 @@
 | Eigene Anfragen dieser Woche (ohne Namen) | Ein Café übernimmt einen Laden und wünscht ein Schild über die ganze Fassade: helle Platte mit gedruckten Zeilen, nur Name und Logo erhaben mit Licht. Die Berliner Leuchtreklame-Seite erklärte diese Bauart nicht und stellte sie nicht dem Leuchtkasten gegenüber. | `leuchtreklame-berlin.html`: neue FAQ „Schild über die ganze Ladenbreite: Platte mit erhabenen Buchstaben oder Leuchtkasten?“ (ohne Preis, ohne Zahlen). |
 | Eigene Anfragen dieser Woche (ohne Namen) | Bei Ladenübernahmen fragen Kunden auch nach dem Abbau der alten Werbung des Vormieters. | **Nur Vorschlag, nicht umgesetzt:** „Demontage vorhandener Werbeanlagen“ ist bisher keine dokumentierte Leistung – Aussage dazu erst nach Entscheidung des Inhabers. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 10.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Anfragen dieser Woche (ohne Namen) | Eine Agentur in Köln will eine ganze Scheibe (ca. 13 m²) mit fertigem Entwurf bedrucken lassen; der Entwurf kam als kleines Bild (rund 1.600 Pixel Breite) und war für die Größe zu gering aufgelöst. Die NRW-Schaufenster-Seite sagte nichts zu Druckdaten für große Scheiben. | `schaufensterbeschriftung-nrw.html` (Generator `tools/folien/nrw_pages.py`): neue FAQ „Ich habe schon einen fertigen Entwurf für eine große Scheibe – worauf kommt es an?“ (PDF in hoher Auflösung, Logo als Vektordatei, Prüfung und Ansicht zur Freigabe; ohne Preis, ohne dpi-Zahlen). |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
