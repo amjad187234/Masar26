@@ -104,3 +104,10 @@
 |---|---|---|
 | Eigene Anfragen dieser Woche (ohne Namen) | Eine Agentur in Köln will eine ganze Scheibe (ca. 13 m²) mit fertigem Entwurf bedrucken lassen; der Entwurf kam als kleines Bild (rund 1.600 Pixel Breite) und war für die Größe zu gering aufgelöst. Die NRW-Schaufenster-Seite sagte nichts zu Druckdaten für große Scheiben. | `schaufensterbeschriftung-nrw.html` (Generator `tools/folien/nrw_pages.py`): neue FAQ „Ich habe schon einen fertigen Entwurf für eine große Scheibe – worauf kommt es an?“ (PDF in hoher Auflösung, Logo als Vektordatei, Prüfung und Ansicht zur Freigabe; ohne Preis, ohne dpi-Zahlen). |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 11.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Anfragen dieser Woche (ohne Namen) | Gleich mehrere Anfragen (ein Café, eine Agentur) kommen mit einem fertigen KI-Entwurf. Die Bilder sind für große Schilder und Scheiben zu klein aufgelöst und müssen für die Produktion neu aufgebaut werden. Die Gastro-Seite sagte nichts dazu. | `werbung-gastronomie-berlin.html` (Generator `tools/branchen/gastro_page.py`): neue FAQ „Ich habe schon einen Entwurf aus einem KI-Programm – können Sie den umsetzen?“ (Vorlage gern, Neuaufbau als Vektor in echten Maßen, Ansicht zur Freigabe, Rechtschreibprüfung; ohne Preis und ohne Zahlen). |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

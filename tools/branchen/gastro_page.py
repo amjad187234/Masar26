@@ -117,6 +117,8 @@ FAQ = [
      'Ja. Eine Teilbeschriftung mit Logo, Name und Kontakt beginnt ab 290 € netto, eine Vollfolierung rechnen wir nach Fahrzeug. Dazu gestalten und drucken wir Menütafel, Blenden und Aufsteller – so wie für den Imbisswagen von Grill Chicken.'),
     ('Können Sie unsere Speisekarte als beleuchteten Leuchtkasten gestalten und montieren?',
      'Ja. Wir gestalten die Speisekarte mit Gerichten, Preisen und Fotos, lassen sie drucken und bringen sie in einen Leuchtkasten am Eingang – beleuchtete Anlagen bauen und montieren unsere eingetragenen Partnerbetriebe, Ihr Ansprechpartner bleiben wir. Ein Beispiel mit gestalteter Speisekarte, zwei Leuchtkästen und rundem Leuchtausleger steht auf der Seite Referenzen. Preise je nach Größe und Ausführung auf Anfrage.'),
+    ('Ich habe schon einen Entwurf aus einem KI-Programm – können Sie den umsetzen?',
+     'Ja, als Vorlage gern. Bilder aus KI-Programmen sind für Schilder und Fassaden meist zu klein aufgelöst, und Schrift und Logo stimmen oft nicht genau. Deshalb bauen wir Ihren Entwurf für die Produktion neu auf: Logo und Schrift als Vektor, in den echten Maßen Ihrer Fassade. Vor der Fertigung zeigen wir Ihnen die Ansicht mit Maßen zur Freigabe, und wir prüfen jeden Buchstaben auf Rechtschreibung.'),
     ('Kümmern Sie sich auch um das Google-Profil?',
      'Ja. Wir bringen Öffnungszeiten, Fotos und Speisekarte in Ihrem Google-Unternehmensprofil auf den aktuellen Stand oder richten es mit Ihnen ein. Das Profil selbst kostet bei Google nichts – Vorsicht bei Anrufen, die dafür Geld verlangen.'),
     ('In welchen Sprachen beraten Sie?',

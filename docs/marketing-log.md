@@ -73,3 +73,9 @@
 - `schaufensterbeschriftung-nrw.html` (über `tools/folien/nrw_pages.py`): neue FAQ „Ich habe schon einen fertigen Entwurf für eine große Scheibe – worauf kommt es an?“ (sichtbar und im FAQPage-JSON-LD): Auflösung bei großen Flächen, PDF in hoher Auflösung und Vektor-Logo, Datenprüfung, QR-Code-Test, Ansicht mit Maßen zur Freigabe, Neuaufbau bei zu kleiner Datei. Ohne Preis und ohne Zahlenangaben.
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (263 von 600 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).
+
+## 11.12.2026 (Marketing-Runde)
+- `werbung-gastronomie-berlin.html` (über `tools/branchen/gastro_page.py`): neue FAQ „Ich habe schon einen Entwurf aus einem KI-Programm – können Sie den umsetzen?“ (sichtbar und im FAQPage-JSON-LD): KI-Bild als Vorlage, Neuaufbau für die Produktion (Logo und Schrift als Vektor, echte Maße), Ansicht mit Maßen zur Freigabe, Rechtschreibprüfung. Ohne Preis und ohne Zahlen.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (263 von 600 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Hinweis Technik: Beim ersten Versuch schlug der Pipeline-Schritt „gastro“ fehl (Eintrag falsch eingefügt); die Zwischenergebnisse wurden verworfen, danach lief alles sauber.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).
