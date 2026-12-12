@@ -79,3 +79,8 @@
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (263 von 600 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Hinweis Technik: Beim ersten Versuch schlug der Pipeline-Schritt „gastro“ fehl (Eintrag falsch eingefügt); die Zwischenergebnisse wurden verworfen, danach lief alles sauber.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).
+
+## 12.12.2026 (Marketing-Runde)
+- `schaufensterbeschriftung-berlin.html`: neue FAQ „Warum dauert das Entfernen alter Folie im Winter länger?“ (sichtbar und im FAQPage-JSON-LD, direkt nach der Winter-Montage-FAQ): Kälte macht den Kleber hart, die Folie reißt in Streifen; normal und kein Mangel; bei großen Flächen mehr Zeit oder zwei Termine. Ohne Preis, ohne Temperaturangabe.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (236 von 600 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).

@@ -111,3 +111,10 @@
 |---|---|---|
 | Eigene Anfragen dieser Woche (ohne Namen) | Gleich mehrere Anfragen (ein Café, eine Agentur) kommen mit einem fertigen KI-Entwurf. Die Bilder sind für große Schilder und Scheiben zu klein aufgelöst und müssen für die Produktion neu aufgebaut werden. Die Gastro-Seite sagte nichts dazu. | `werbung-gastronomie-berlin.html` (Generator `tools/branchen/gastro_page.py`): neue FAQ „Ich habe schon einen Entwurf aus einem KI-Programm – können Sie den umsetzen?“ (Vorlage gern, Neuaufbau als Vektor in echten Maßen, Ansicht zur Freigabe, Rechtschreibprüfung; ohne Preis und ohne Zahlen). |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 12.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Einsätze dieser Woche (ohne Namen) | Bei Frost ließ sich alte Folie nur sehr schwer entfernen, die Arbeit musste auf zwei Termine verteilt werden. Die Berliner Schaufenster-Seite erklärte nur die Montage im Winter, nicht das Entfernen. | `schaufensterbeschriftung-berlin.html`: neue FAQ „Warum dauert das Entfernen alter Folie im Winter länger?“ (Kleber wird hart, Folie reißt in Streifen, kein Mangel, mehr Zeit oder zwei Termine; ohne Preis und ohne Temperaturangabe). |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
