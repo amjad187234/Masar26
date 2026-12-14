@@ -84,3 +84,8 @@
 - `schaufensterbeschriftung-berlin.html`: neue FAQ „Warum dauert das Entfernen alter Folie im Winter länger?“ (sichtbar und im FAQPage-JSON-LD, direkt nach der Winter-Montage-FAQ): Kälte macht den Kleber hart, die Folie reißt in Streifen; normal und kein Mangel; bei großen Flächen mehr Zeit oder zwei Termine. Ohne Preis, ohne Temperaturangabe.
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (236 von 600 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).
+
+## 14.12.2026 (Marketing-Runde)
+- `schaufenster-weihnachten-black-friday.html`: neue FAQ „Gibt es die Aktionsfolie auch für Valentinstag oder Ostern?“ (sichtbar und im FAQPage-JSON-LD): gleiche rückstandsfrei ablösbare Aktionsfolie, Valentinstag 14.02.2027 (Sonntag), Ostersonntag 28.03.2027, Motiv nach Farben und Logo, Lieferzeit mit dem Angebot. Ohne Preis, ohne Aussage zu eigenen Teams.
+- Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (263 von 400 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
+- Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).

@@ -118,3 +118,12 @@
 |---|---|---|
 | Eigene Einsätze dieser Woche (ohne Namen) | Bei Frost ließ sich alte Folie nur sehr schwer entfernen, die Arbeit musste auf zwei Termine verteilt werden. Die Berliner Schaufenster-Seite erklärte nur die Montage im Winter, nicht das Entfernen. | `schaufensterbeschriftung-berlin.html`: neue FAQ „Warum dauert das Entfernen alter Folie im Winter länger?“ (Kleber wird hart, Folie reißt in Streifen, kein Mangel, mehr Zeit oder zwei Termine; ohne Preis und ohne Temperaturangabe). |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 14.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Kalender 2027 (berechnet) | Nach Weihnachten und dem Januar-Sale folgen die nächsten Schaufenster-Anlässe: Valentinstag am Sonntag, 14.02.2027, Ostersonntag am 28.03.2027. Die Saisonseite nannte nur Black Friday, Weihnachten und den Januar-Sale. | `schaufenster-weihnachten-black-friday.html`: neue FAQ „Gibt es die Aktionsfolie auch für Valentinstag oder Ostern?“ (gleiche Aktionsfolie, Termine 2027, Lieferzeit mit dem Angebot; ohne Preis). |
+| gruenewoche.de, berlin.de (Websuche) | Grüne Woche 15.–24.01.2027 bestätigt; verbindliche Aufbautermine waren öffentlich nicht zu finden. | Bereits auf `messestand-berlin-2027.html` und `messebau-berlin.html` erwähnt – keine Änderung. |
+| Websuche Schaufenster-Sale Januar | Anbieter werben mit fertigen Sale-Aufklebern; keine konkreten Berliner Kampagnen gefunden. Fremde Preise nicht übernommen. | Januar-Sale ist auf der Saisonseite schon abgedeckt. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
