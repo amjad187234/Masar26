@@ -24,7 +24,9 @@
   if (ruhig) wurzel.classList.add('rs-ruhig');
 
   function laden(k) {
-    var img = folien[((k % n) + n) % n].querySelector('img[data-src]');
+    var fo = folien[((k % n) + n) % n];
+    if (fo.getAttribute('data-bg') && !fo.style.getPropertyValue('--rs-bg')) fo.style.setProperty('--rs-bg', 'url(' + fo.getAttribute('data-bg') + ')');
+    var img = fo.querySelector('img[data-src]');
     if (!img) return;
     if (img.getAttribute('data-srcset')) img.srcset = img.getAttribute('data-srcset');
     img.src = img.getAttribute('data-src');
@@ -86,9 +88,10 @@
   }, { passive: true });
 
   // Anhalten, solange die Maus darüber ist oder die Bedienelemente den Fokus haben
-  wurzel.addEventListener('mouseenter', function () { hover = true; takt(); });
-  wurzel.addEventListener('mouseleave', function () { hover = false; takt(); });
-  wurzel.addEventListener('focusin', function (e) { fokus = !!(e.target.matches && e.target.matches(':focus-visible')); takt(); });
+  // nur echte Maus: auf Touch-Geräten löst ein Tippen „mouseenter“ aus, ein „mouseleave“ kommt nie – der Wechsel blieb dann stehen
+  wurzel.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hover = true; takt(); } });
+  wurzel.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { hover = false; takt(); } });
+  wurzel.addEventListener('focusin', function (e) { fokus = !!(e.target.matches && e.target.matches(':focus-visible') && !(window.matchMedia && matchMedia('(pointer: coarse)').matches)); takt(); });
   wurzel.addEventListener('focusout', function () { fokus = false; takt(); });
 
   document.addEventListener('visibilitychange', function () { aktiv = !document.hidden; takt(); });

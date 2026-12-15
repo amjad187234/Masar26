@@ -84,7 +84,11 @@ CSS = '''<style id="rs-css">
 .rs-breit .rs-fenster{border-radius:22px;box-shadow:0 30px 70px rgba(19,46,80,.28);border:0}
 .rs-breit .rs-folie img{transform:scale(1.001);transition:transform 7s ease-out}
 .rs-breit .rs-folie.rs-an img{transform:scale(1.08)}
-.rs-breit .rs-contain img{object-fit:contain!important;background:#d9d9d6;transform:none!important}
+.rs-breit .rs-folie{overflow:hidden;background:#0e2340}
+.rs-breit .rs-folie::before{content:"";position:absolute;inset:-28px;background:var(--rs-bg,none) center/cover no-repeat;filter:blur(26px) brightness(.62) saturate(1.2);z-index:0}
+.rs-breit .rs-folie img{object-fit:contain!important;z-index:1}
+.rs-breit .rs-contain::before{display:none}
+.rs-breit .rs-contain img{background:#d9d9d6;transform:none!important}
 .rs-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;padding:3.2rem 1.5rem 1.2rem;background:linear-gradient(to top,rgba(8,20,38,.86) 0%,rgba(8,20,38,.45) 55%,rgba(8,20,38,0) 100%);color:#fff;opacity:0;transform:translateY(12px);transition:opacity .6s ease .3s,transform .6s ease .3s;pointer-events:none}
 .rs-folie.rs-an .rs-cap{opacity:1;transform:none}
 .rs-cap strong{font-family:'Barlow Condensed','Barlow Condensed Fallback',sans-serif;font-weight:800;font-size:clamp(1.3rem,2.6vw,2rem);letter-spacing:.4px;text-transform:uppercase;line-height:1.1}
@@ -99,7 +103,7 @@ CSS = '''<style id="rs-css">
 .rs-ruhig .rs-pp{display:none}
 @media (max-width:900px){.hero-visual>.rs{max-width:340px}}
 .rs-breit{width:100%;max-width:980px;margin:0 auto}.rs-breit .rs-fenster{aspect-ratio:16/10;background:#0e2340}
-@media (max-width:700px){.rs-breit .rs-fenster{aspect-ratio:1/1}.rs-breit .rs-punkte{display:none}.rs-breit .rs-leiste{margin:.8rem 0 0}}
+@media (max-width:700px){.rs-breit .rs-fenster{aspect-ratio:1/1;background:linear-gradient(160deg,#0e2340,#132e50)}.rs-breit .rs-punkte{display:none}.rs-breit .rs-leiste{margin:.8rem 0 0}}
 .rs-breit .rs-knopf{background:rgba(19,46,80,.06);border-color:rgba(19,46,80,.35);color:#132e50}.rs-breit .rs-knopf:hover{background:rgba(88,208,189,.25)}
 .rs-breit .rs-punkt::before{background:rgba(19,46,80,.25)}.rs-breit .rs-punkt:hover::before{background:rgba(19,46,80,.5)}
 @media (prefers-reduced-motion:reduce){.rs-folie,.rs-folie.rs-an{transition:none}.rs-pp{display:none}}
@@ -151,7 +155,11 @@ def bauen(slides, breit=False):
             t, tag = INFO[name]
             cap = f'<figcaption class="rs-cap"><span class="rs-tag">{html.escape(tag)}</span><strong>{html.escape(t)}</strong></figcaption>'
         if name in CONTAIN: cls += ' rs-contain'
-        figs.append(f'<figure class="{cls}" role="group" aria-roledescription="Folie" aria-label="Bild {i + 1} von {n}"{hid}>{img}{cap}</figure>')
+        bg = ''
+        if breit:
+            kl = f'/referenzen/{name}-480.webp' if os.path.exists(os.path.join(ROOT, 'referenzen', f'{name}-480.webp')) else f'/referenzen/{name}.webp'
+            bg = f' data-bg="{kl}"' + (f' style="--rs-bg:url({kl})"' if i == 0 else '')
+        figs.append(f'<figure class="{cls}" role="group" aria-roledescription="Folie" aria-label="Bild {i + 1} von {n}"{hid}{bg}>{img}{cap}</figure>')
         cur = ' aria-current="true"' if i == 0 else ''
         punkte.append(f'<button type="button" class="rs-punkt" aria-label="Bild {i + 1} von {n} anzeigen"{cur}></button>')
     A_, Z_ = (A, Z) if not breit else (AH, ZH)
@@ -182,8 +190,8 @@ def einsetzen(s, slides=None):
     else:
         s = s.replace('</head>', CSS + '\n</head>', 1)
     if '/referenz-slideshow.js' not in s:
-        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=3" defer></script>\n<script src="/fab-offset.js', 1)
-    s = re.sub(r'/referenz-slideshow\.js\?v=\d+', '/referenz-slideshow.js?v=3', s)
+        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=5" defer></script>\n<script src="/fab-offset.js', 1)
+    s = re.sub(r'/referenz-slideshow\.js\?v=\d+', '/referenz-slideshow.js?v=5', s)
     return s
 
 
@@ -195,8 +203,8 @@ def einsetzen_home(s, slides=None):
     if 'id="rs-css"' in s: s = re.sub(r'<style id="rs-css">.*?</style>', lambda m: CSS, s, count=1, flags=re.S)
     else: s = s.replace('</head>', CSS + '\n</head>', 1)
     if '/referenz-slideshow.js' not in s:
-        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=3" defer></script>\n<script src="/fab-offset.js', 1)
-    s = re.sub(r'/referenz-slideshow\.js\?v=\d+', '/referenz-slideshow.js?v=3', s)
+        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=5" defer></script>\n<script src="/fab-offset.js', 1)
+    s = re.sub(r'/referenz-slideshow\.js\?v=\d+', '/referenz-slideshow.js?v=5', s)
     return s
 
 
