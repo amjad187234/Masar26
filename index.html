@@ -1371,12 +1371,14 @@ h1,h2,h3,h4{overflow-wrap:break-word;-webkit-hyphens:manual;hyphens:manual}
 .qn-bild{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#0f6f78;transition:transform .5s ease}
 .qn-card:hover .qn-bild{transform:scale(1.04)}
 .qn-card{position:relative}.qn-card .qn-bild-wrap{overflow:hidden}
-.qn-text{display:grid;grid-template-columns:auto 1fr;gap:.15rem .75rem;align-items:center;padding:.85rem 1rem 1.05rem}
-.qn-text .qn-icon{grid-row:1/3;width:42px!important;height:42px!important;border-radius:12px!important;margin:0!important}
+.qn-text{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto 1fr;gap:.2rem .75rem;align-items:start;align-content:start;padding:.9rem 1rem 1.05rem}
+.qn-text .qn-icon{grid-row:1/3;align-self:start;width:42px!important;height:42px!important;border-radius:12px!important;margin:0!important}
 .qn-text .qn-icon svg{width:21px!important;height:21px!important}
-.qn-text .qn-name{align-self:end;font-size:1rem}
-.qn-text .qn-sub{align-self:start;text-align:left}
-@media (max-width:700px){.qn-text{grid-template-columns:1fr;padding:.7rem .75rem .85rem}.qn-text .qn-icon{display:none!important}.qn-text .qn-name{font-size:.95rem}}
+.qn-text .qn-name{align-self:center;font-size:1.02rem;text-align:left;line-height:1.2;justify-self:start}
+.qn-text .qn-sub{align-self:start;text-align:left;justify-self:start;font-size:13px;line-height:1.45}
+.qn-text .qn-sub .brutto{display:inline;white-space:normal}
+.qn-card{height:100%}.qn-grid{align-items:stretch}.qn-text{flex:1}
+@media (max-width:700px){.qn-text{grid-template-columns:1fr;padding:.7rem .8rem .9rem;gap:.2rem}.qn-text .qn-icon{display:none!important}.qn-text .qn-name{font-size:.97rem;grid-column:1}.qn-text .qn-sub{grid-column:1;font-size:12.5px}}
 #arbeiten .sec-label{display:flex}
 @media (max-width:700px){.hero{padding:calc(var(--nav-h) + 1.4rem) 0 1.6rem!important}.hero-checks-kurz{font-size:14px;gap:.3rem 1rem}.qn-grid{gap:.7rem!important}.qn-card{padding:1rem .6rem .9rem!important}.qn-sub{font-size:12px}}
 </style>
