@@ -127,3 +127,12 @@
 | gruenewoche.de, berlin.de (Websuche) | Grüne Woche 15.–24.01.2027 bestätigt; verbindliche Aufbautermine waren öffentlich nicht zu finden. | Bereits auf `messestand-berlin-2027.html` und `messebau-berlin.html` erwähnt – keine Änderung. |
 | Websuche Schaufenster-Sale Januar | Anbieter werben mit fertigen Sale-Aufklebern; keine konkreten Berliner Kampagnen gefunden. Fremde Preise nicht übernommen. | Januar-Sale ist auf der Saisonseite schon abgedeckt. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 15.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigener Einsatz dieser Woche (ohne Namen) | Bei einer Store-Eröffnung wurde nach dem Termin „Opening Soon“ entfernt; die Filiale wollte die Website-Adresse unten auf der Scheibe behalten. Die Seite zur Store-Eröffnung sagte nichts dazu, ob einzelne Teile bleiben können. | `schaufensterfolie-store-eroeffnung.html` (Generator `tools/folien/store_eroeffnung_page.py`): neue FAQ „Können Teile der Beschriftung nach der Eröffnung bleiben?“ (nur abnehmen, was weg soll; später ablösbar; ohne Preis). |
+| textilwirtschaft.de, fashionunited.de (Websuche) | In der Hamburger Innenstadt eröffnen 2025/2026 laufend neue Modegeschäfte, und weitere sind angekündigt. Konkrete Eröffnungen im Januar 2027 waren nicht zu finden. | Die Seite zur Store-Eröffnung bleibt das passende Angebot. Keine neue Seite. |
+| Websuche „Opening Soon entfernen, Logo bleibt“ | Händlerseiten erklären nur das Ablösen ganzer Folien. Dass Teile stehen bleiben können, beantwortet keine der gefundenen Seiten. | Siehe FAQ oben. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
