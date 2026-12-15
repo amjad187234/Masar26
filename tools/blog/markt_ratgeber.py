@@ -259,13 +259,13 @@ ARTIKEL = [
   llms='Ladeneröffnung: Werbe-Checkliste mit Fristen'),
 
  # Freigabe Inhaber (seo-chancen.md Nr. 8); Preise aus CLAUDE.md, Stand 07.11.2026 (Praxis-/Kanzleischild 290/339 €)
- dict(file='firmenschild-kosten-berlin.html', og=('referenzen/leuchtreklame-berlin-09.webp', 'Ratgeber Schilder', 'Was kostet ein Firmenschild?', 'Preise, Material und Genehmigung'), crumb='Firmenschild: Kosten',
+ dict(file='firmenschild-kosten-berlin.html', og=('referenzen/leuchtreklame-berlin-08.webp', 'Ratgeber Schilder', 'Was kostet ein Firmenschild?', 'Preise, Material und Genehmigung'), crumb='Firmenschild: Kosten',
   datum='2026-11-07',
   title='Firmenschild Kosten Berlin: Preise, Material, Genehmigung',
   desc='Was kostet ein Firmenschild in Berlin? Startpreise vom Klingelschild bis zum Praxisschild, was den Preis bestimmt und wann Sie eine Genehmigung brauchen.',
   tag='Ratgeber · Schilder', h1='Was kostet ein<br><em>Firmenschild?</em>', minuten=6,
-  bild=('/referenzen/leuchtreklame-berlin-09', 'Fassadenschild mit goldener Schrift über dem Eingang eines Juweliers in Berlin', 'Fassadenschild für einen Juwelier in Berlin – Größe, Material und Montage bestimmen den Preis.'),
-  bild_varianten=[('-480', 480), ('', 1080)], bild_masse=(1080, 1080),
+  bild=('/referenzen/leuchtreklame-berlin-08', 'Fassadenanlage des Sacher Barbershops in Berlin am Eröffnungstag', 'Fassadenschild für den Sacher Barbershop in Berlin – Größe, Material und Montage bestimmen den Preis.'),
+  bild_varianten=[('-480', 480), ('', 1079)], bild_masse=(1079, 1079),
   intro='<p>„Was kostet ein Firmenschild?“ – darauf gibt es keine Pauschalantwort, denn ein Klingelschild und ein Schild über die ganze Ladenbreite sind zwei verschiedene Dinge. Hier sind unsere Startpreise, die Punkte, die den Preis bestimmen, und eine Checkliste, mit der Sie schneller zu einem verbindlichen Angebot kommen.</p>',
   body='''
     <h2>Unsere Startpreise</h2>

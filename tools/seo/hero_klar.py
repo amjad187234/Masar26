@@ -28,7 +28,7 @@ SEITEN = {
 }
 FOTO = {
     'fahrzeugbeschriftung-berlin.html': ('fahrzeugbeschriftung-berlin-04', 'Transporter mit Logo, Leistungen und Kontakt – ein Projekt von Masar'),
-    'leuchtreklame-berlin.html': ('leuchtreklame-berlin-09', 'Fassadenschrift über einem Ladengeschäft in Berlin – ein Projekt von Masar'),
+    'leuchtreklame-berlin.html': ('leuchtreklame-berlin-08', 'Fassadenschrift über einem Ladengeschäft in Berlin – ein Projekt von Masar'),
 }
 CSS = ('<style id="kopf-klar">.kopf-preis{display:inline-flex;align-items:baseline;gap:.5rem;flex-wrap:wrap;background:rgba(88,208,189,.14);'
        'border:1px solid rgba(88,208,189,.45);border-radius:10px;padding:.55rem .9rem;margin:-.6rem 0 1rem;color:#fff;font-size:14px}'

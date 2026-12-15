@@ -83,3 +83,9 @@ form .kontakt-oder{font-size:12.5px;color:var(--muted,#5a7070);line-height:1.5;m
 
 /* WhatsApp-Knopf am Handy kleiner und näher am Rand, damit er weniger Text verdeckt (Abnahme 15.12.2026) */
 @media (max-width:700px){a.wa{width:46px!important;height:46px!important;right:10px!important}a.wa svg{width:24px!important;height:24px!important}}
+
+/* UX 2027 Icons: moderne Kacheln statt dünner Linienzeichen (Inhaber, 15.12.2026) */
+.svc-icon,.qn-icon,.ov-icon,.qc-icon,.plat-icon,.prob-icon{display:inline-grid!important;place-items:center;width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#132e50 0%,#1f5a7a 62%,#177567 100%);color:#fff!important;font-size:1rem!important;line-height:1;box-shadow:0 6px 16px rgba(19,46,80,.18);margin-bottom:.9rem;transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+.svc-icon svg,.qn-icon svg,.ov-icon svg,.qc-icon svg,.plat-icon svg,.prob-icon svg{width:26px!important;height:26px!important;margin:0!important;stroke:#fff;stroke-width:1.7;fill:none}
+a:hover>.qn-icon,.qn-card:hover .qn-icon,.svc-card:hover .svc-icon,a:hover .svc-icon{background:linear-gradient(135deg,#177567,#58d0bd);box-shadow:0 8px 20px rgba(23,117,103,.3);transform:translateY(-2px) scale(1.04)}
+@media (prefers-reduced-motion:reduce){.svc-icon,.qn-icon,.ov-icon,.qc-icon,.plat-icon,.prob-icon{transition:none}a:hover>.qn-icon,.qn-card:hover .qn-icon,a:hover .svc-icon{transform:none}}

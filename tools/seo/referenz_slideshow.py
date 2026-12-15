@@ -1,9 +1,9 @@
 """Referenzen-Seite: automatische Slideshow im Seitenkopf (Inhaber, 15.12.2026) statt des statischen Titelbilds.
 
-Öffentliche Fassung: nur Bilder mit dokumentierter Veröffentlichungsgrundlage
+Öffentliche Fassung (Inhaber, 15.12.2026: „alle Arbeiten zeigen“, LivePhysio gleich nach Oscar Jacobson; Juwelier entfernt)
   – Oscar Jacobson, Hamburg (schriftliche Freigabe für die Website, 23.11.2026),
 Der Transporter eines Baubetriebs (Kontaktdaten sichtbar) steht bewusst nicht in der Liste: schriftlicher Beleg fehlt (Inhaber, 15.12.2026).
-Bilder ohne bestätigte Grundlage (Dessert-Laden „CRAVÉZ“, Burger Eat u. a.) stehen NICHT in dieser Liste. Die private
+Bilder ohne bestätigte Grundlage (CRAVÉZ „CRAVÉZ“, Burger Eat u. a.) stehen NICHT in dieser Liste. Die private
 Vorschau darf zusätzliche Bilder zeigen: `bauen(slides)` ist deshalb eine Funktion, das Vorschau-Paket setzt dort eine
 längere Liste ein (Skript liegt privat in intern/, nicht im Repository).
 
@@ -16,16 +16,50 @@ import os, re, html
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
 SEITE = 'referenzen.html'
 A, Z = '<!-- slideshow:start -->', '<!-- slideshow:ende -->'
+AH, ZH = '<!-- slideshow-home:start -->', '<!-- slideshow-home:ende -->'
 
 # (Datei ohne .webp in /referenzen/, Alt-Text, object-position)
 OEFFENTLICH = [
-    ('schaufensterfolie-store-hamburg-titel',
-     'Schaufenster eines Stores in Hamburg vor der Eröffnung: schwarzer Schriftzug „Oscar Jacobson – Opening Soon“ als Folienplott auf rot foliertem Glas', '50% 50%'),
-    ('schaufensterfolie-store-hamburg-04',
-     'Store-Front in Hamburg bei Tag: Tür, Oberlichter und Fenster werden mit roter Folie beklebt', '50% 50%'),
-    ('schaufensterfolie-store-hamburg-03',
-     'Montage an der Eingangstür eines Stores in Hamburg: Monteur auf der Leiter vor der rot beklebten Glasfront', '50% 40%'),
+    ('schaufensterfolie-store-hamburg-titel', 'Schaufenster eines Stores vor der Eröffnung: schwarzer Schriftzug „Oscar Jacobson – Opening Soon“ als Folienplott auf rot foliertem Glas', '50% 50%'),
+    ('praxis-schaufenster-berlin-02', 'Fertig beklebte Schaufensterfront von LivePhysio in Berlin: bedruckte Folien, Logo-Blenden und Milchglas', '50% 50%'),
+    ('aiyara-vorher-01', 'So sah das Geschäft von Aiyara Thai Massage in Berlin vorher aus: graue Fassade, Milchglas am Schaufenster, einfache Tür', '50% 50%'),
+    ('aiyara-entwurf-01', 'Entwurfsblatt für Aiyara Thai Massage: alle Scheiben mit Maßen und Motiven – die Simulation vor der Umsetzung', '50% 50%'),
+    ('aiyara-front-01', 'Schaufenster und Tür von Aiyara Thai Massage in Berlin nach der Umsetzung: weißer Folienplott mit Elefanten-Logo, bedruckte Oberlichter und Türfolie', '50% 50%'),
+    ('leuchtreklame-berlin-01', 'Leuchtendes Logo und beleuchtete Thekenfront von CRAVÉZ (Dessert Bar) in Berlin', '50% 50%'),
+    ('cafe-de-sammont-folie-02', 'Café De Sammont bei Nacht: großflächig bedruckte Fensterfolien mit Brunch-, Açaí- und Matcha-Motiven', '50% 50%'),
+    ('fahrzeugbeschriftung-berlin-04', 'Weißer Transporter mit schwarzer Beschriftung: Firmenlogo, Leistungsliste und Kontaktdaten auf der Seitenwand', '50% 50%'),
+    ('leuchtlogo-rund-burgereat-montiert-01', 'Ladenfront von „Burger Eat“ bei Nacht: runder Leuchtausleger mit Logo und beleuchtete Speisekarten', '50% 50%'),
+    ('leuchtreklame-berlin-08', 'Fassadenbeschriftung des Sacher Barbershops in Berlin am Eröffnungstag', '50% 50%'),
+    ('fahrzeugfolierung-berlin-01', 'Vollflächig folierter Imbisswagen für italienische Küche', '50% 50%'),
+    ('schaufensterbeschriftung-pflegedienst-berlin-01', 'Weiße Fensterbeschriftung von Galileo, einem ambulanten Pflegedienst: Logo und Firmenname am Fenster, Öffnungszeiten an der Tür', '50% 50%'),
+    ('buchstaben-3d-innen-01', 'Grüne 3D-Buchstaben aus Acryl über einem Saaleingang, montiert', '50% 50%'),
+    ('leuchtlogo-rund-bside-montiert-01', 'Runder, leuchtender Ausleger mit dem Logo einer Eventlocation an einer Betonfassade', '50% 50%'),
+    ('digital-signage-berlin-02', 'Menü-Bildschirme und Logo eines Cafés – Inhalte von Masar gestaltet', '50% 50%'),
+    ('oscar-jacobson-store-schriftzug-02', 'Schriftzug „Oscar Jacobson“ auf dem Schaufenster eines Stores in Hamburg, im Hintergrund die beleuchtete Einkaufsstraße', '50% 50%'),
+    ('schaufensterfolie-store-hamburg-04', 'Store-Front bei Tag: Tür, Oberlichter und Fenster werden mit roter Folie beklebt', '50% 50%'),
 ]
+
+# Bildunterschrift (Titel, Art) für die breite Fassung; „contain“ = Bild ohne Beschnitt (Entwurfsblatt)
+INFO = {
+    'schaufensterfolie-store-hamburg-titel': ('Oscar Jacobson', 'Schaufensterfolie'),
+    'praxis-schaufenster-berlin-02': ('LivePhysio', 'Schaufenster & Folien'),
+    'aiyara-vorher-01': ('Aiyara Thai Massage', 'Vorher'),
+    'aiyara-entwurf-01': ('Aiyara – vorab simuliert', 'Entwurf · Simulation'),
+    'aiyara-front-01': ('Aiyara Thai Massage', 'Nachher · Schaufenster & Folien'),
+    'leuchtreklame-berlin-01': ('CRAVÉZ Dessert Bar', 'Leuchtreklame'),
+    'cafe-de-sammont-folie-02': ('Café De Sammont', 'Schaufensterfolie'),
+    'fahrzeugbeschriftung-berlin-04': ('Transporter eines Bauunternehmens', 'Fahrzeugbeschriftung'),
+    'leuchtlogo-rund-burgereat-montiert-01': ('Burger Eat', 'Leuchtausleger & Leuchtkästen'),
+    'leuchtreklame-berlin-08': ('Sacher Barbershop', 'Fassadenbeschriftung'),
+    'fahrzeugfolierung-berlin-01': ('Imbisswagen', 'Vollfolierung'),
+    'schaufensterbeschriftung-pflegedienst-berlin-01': ('Galileo', 'Fensterbeschriftung'),
+    'buchstaben-3d-innen-01': ('3D-Buchstaben', 'Innenbeschriftung'),
+    'leuchtlogo-rund-bside-montiert-01': ('Eventlocation in Berlin-Wedding', 'Leuchtausleger'),
+    'digital-signage-berlin-02': ('Café mit Menü-Bildschirmen', 'Digital Signage'),
+    'oscar-jacobson-store-schriftzug-02': ('Oscar Jacobson', 'Schriftzug am Store'),
+    'schaufensterfolie-store-hamburg-04': ('Oscar Jacobson', 'Folie bei Tag'),
+}
+CONTAIN = {'aiyara-entwurf-01'}
 
 CSS = '''<style id="rs-css">
 .hero-visual>.rs{position:relative;width:100%;max-width:min(380px,44vh);margin:0 auto;text-align:left}
@@ -33,7 +67,7 @@ CSS = '''<style id="rs-css">
 .rs-fenster:focus-visible{outline:2px solid #58d0bd!important;outline-offset:4px!important}
 .rs-folie{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s linear .9s}
 .rs-folie.rs-an{opacity:1;visibility:visible;transition:opacity .9s ease,visibility 0s}
-.rs .rs-folie img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;display:block;margin:0!important;transform:none!important;border-radius:0!important;border:0!important;box-shadow:none!important;aspect-ratio:auto!important;background:none!important}
+.rs .rs-folie img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;display:block;margin:0!important;border-radius:0!important;border:0!important;box-shadow:none!important;aspect-ratio:auto!important;background:none!important}
 .rs-leiste{display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:.4rem;margin:.8rem -24px 0;min-height:44px}
 .rs-knopf{flex:none;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid rgba(88,208,189,.6);background:rgba(255,255,255,.08);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .rs-knopf:hover{background:rgba(88,208,189,.22);border-color:#58d0bd}
@@ -46,8 +80,28 @@ CSS = '''<style id="rs-css">
 .rs-punkt:hover::before{background:rgba(255,255,255,.7)}
 .rs-punkt[aria-current="true"]::before{background:#58d0bd;transform:scale(1.35)}
 .rs-ruhig .rs-folie,.rs-ruhig .rs-folie.rs-an{transition:none}
+.rs-folie img{transform:none}
+.rs-breit .rs-fenster{border-radius:22px;box-shadow:0 30px 70px rgba(19,46,80,.28);border:0}
+.rs-breit .rs-folie img{transform:scale(1.001);transition:transform 7s ease-out}
+.rs-breit .rs-folie.rs-an img{transform:scale(1.08)}
+.rs-breit .rs-contain img{object-fit:contain!important;background:#d9d9d6;transform:none!important}
+.rs-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;padding:3.2rem 1.5rem 1.2rem;background:linear-gradient(to top,rgba(8,20,38,.86) 0%,rgba(8,20,38,.45) 55%,rgba(8,20,38,0) 100%);color:#fff;opacity:0;transform:translateY(12px);transition:opacity .6s ease .3s,transform .6s ease .3s;pointer-events:none}
+.rs-folie.rs-an .rs-cap{opacity:1;transform:none}
+.rs-cap strong{font-family:'Barlow Condensed','Barlow Condensed Fallback',sans-serif;font-weight:800;font-size:clamp(1.3rem,2.6vw,2rem);letter-spacing:.4px;text-transform:uppercase;line-height:1.1}
+.rs-tag{display:inline-block;background:#58d0bd;color:#0e2340;font-size:11.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:4px 10px;border-radius:99px}
+.rs-zaehler{margin-left:.6rem;font-size:13px;font-weight:700;letter-spacing:.5px;color:#5a7070;font-variant-numeric:tabular-nums;min-width:3.6em}
+.rs-bar{height:3px;background:rgba(19,46,80,.12);border-radius:3px;margin-top:.9rem;overflow:hidden}
+.rs-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#58d0bd,#177567)}
+@keyframes rsBar{from{width:0}to{width:100%}}
+.hero-visual .rs-zaehler{display:none}
+@media (max-width:700px){.rs-cap{padding:2.4rem 1rem .9rem}.rs-breit .rs-zaehler{margin-left:.3rem}}
+@media (prefers-reduced-motion:reduce){.rs-breit .rs-folie img,.rs-breit .rs-folie.rs-an img{transform:none;transition:none}.rs-cap{transition:none}.rs-bar i{animation:none!important}}
 .rs-ruhig .rs-pp{display:none}
 @media (max-width:900px){.hero-visual>.rs{max-width:340px}}
+.rs-breit{width:100%;max-width:980px;margin:0 auto}.rs-breit .rs-fenster{aspect-ratio:16/10;background:#0e2340}
+@media (max-width:700px){.rs-breit .rs-fenster{aspect-ratio:1/1}.rs-breit .rs-punkte{display:none}.rs-breit .rs-leiste{margin:.8rem 0 0}}
+.rs-breit .rs-knopf{background:rgba(19,46,80,.06);border-color:rgba(19,46,80,.35);color:#132e50}.rs-breit .rs-knopf:hover{background:rgba(88,208,189,.25)}
+.rs-breit .rs-punkt::before{background:rgba(19,46,80,.25)}.rs-breit .rs-punkt:hover::before{background:rgba(19,46,80,.5)}
 @media (prefers-reduced-motion:reduce){.rs-folie,.rs-folie.rs-an{transition:none}.rs-pp{display:none}}
 </style>'''
 
@@ -74,14 +128,14 @@ def maße(name):
     return teile, voll[0], voll[1]
 
 
-def bauen(slides):
+def bauen(slides, breit=False):
     """HTML der Slideshow für eine Liste (name, alt, position). Erstes Bild sofort, die übrigen per data-src."""
     n = len(slides)
     figs, punkte = [], []
     for i, (name, alt, pos) in enumerate(slides):
         teile, w, h = maße(name)
         srcset = ', '.join(teile) if teile else f'/referenzen/{name}.webp {w}w'
-        sizes = '(max-width: 900px) 340px, 380px'
+        sizes = '(max-width: 700px) 100vw, 980px' if breit else '(max-width: 900px) 340px, 380px'
         a = html.escape(alt, quote=True)
         stil = f' style="object-position:{pos}"' if pos != '50% 50%' else ''
         if i == 0:
@@ -92,17 +146,26 @@ def bauen(slides):
                    f'decoding="async"{stil}>')
         cls = 'rs-folie rs-an' if i == 0 else 'rs-folie'
         hid = '' if i == 0 else ' aria-hidden="true"'
-        figs.append(f'<figure class="{cls}" role="group" aria-roledescription="Folie" aria-label="Bild {i + 1} von {n}"{hid}>{img}</figure>')
+        cap = ''
+        if breit and name in INFO:
+            t, tag = INFO[name]
+            cap = f'<figcaption class="rs-cap"><span class="rs-tag">{html.escape(tag)}</span><strong>{html.escape(t)}</strong></figcaption>'
+        if name in CONTAIN: cls += ' rs-contain'
+        figs.append(f'<figure class="{cls}" role="group" aria-roledescription="Folie" aria-label="Bild {i + 1} von {n}"{hid}>{img}{cap}</figure>')
         cur = ' aria-current="true"' if i == 0 else ''
         punkte.append(f'<button type="button" class="rs-punkt" aria-label="Bild {i + 1} von {n} anzeigen"{cur}></button>')
-    return (f'{A}<div class="rs" data-rs data-intervall="5000" role="region" aria-roledescription="Bildwechsel" aria-label="Ausgewählte Projekte von Masar">'
+    A_, Z_ = (A, Z) if not breit else (AH, ZH)
+    return (f'{A_}<div class="rs{" rs-breit" if breit else ""}" data-rs data-intervall="5000" role="region" aria-roledescription="Bildwechsel" aria-label="Ausgewählte Projekte von Masar">'
             f'<div class="rs-fenster" tabindex="0" aria-label="Projektbilder. Pfeiltasten wechseln das Bild, die Leertaste hält den Bildwechsel an." aria-live="off">{"".join(figs)}</div>'
             f'<div class="rs-leiste">'
             f'<button type="button" class="rs-knopf rs-zurueck" aria-label="Voriges Bild">{PFEIL_L}</button>'
             f'<button type="button" class="rs-knopf rs-pp" aria-label="Bildwechsel anhalten" data-an="Bildwechsel anhalten" data-aus="Bildwechsel starten">{PAUSE}{PLAY}</button>'
             f'<button type="button" class="rs-knopf rs-weiter" aria-label="Nächstes Bild">{PFEIL_R}</button>'
             f'<div class="rs-punkte">{"".join(punkte)}</div>'
-            f'</div></div>{Z}')
+            f'<span class="rs-zaehler" aria-hidden="true">1 / {n}</span>'
+            f'</div>'
+            + ('<div class="rs-bar" aria-hidden="true"><i></i></div>' if breit else '')
+            + f'</div>{Z_}')
 
 
 def einsetzen(s, slides=None):
@@ -119,7 +182,21 @@ def einsetzen(s, slides=None):
     else:
         s = s.replace('</head>', CSS + '\n</head>', 1)
     if '/referenz-slideshow.js' not in s:
-        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=1" defer></script>\n<script src="/fab-offset.js', 1)
+        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=3" defer></script>\n<script src="/fab-offset.js', 1)
+    s = re.sub(r'/referenz-slideshow\.js\?v=\d+', '/referenz-slideshow.js?v=3', s)
+    return s
+
+
+def einsetzen_home(s, slides=None):
+    """Slideshow-Block auf der Startseite (Marker slideshow-home) erneuern; Stil und Skript wie auf der Referenzseite."""
+    if AH not in s: return s
+    blk = bauen(slides or OEFFENTLICH, breit=True)
+    s = re.sub(re.escape(AH) + r'.*?' + re.escape(ZH), lambda m: blk, s, count=1, flags=re.S)
+    if 'id="rs-css"' in s: s = re.sub(r'<style id="rs-css">.*?</style>', lambda m: CSS, s, count=1, flags=re.S)
+    else: s = s.replace('</head>', CSS + '\n</head>', 1)
+    if '/referenz-slideshow.js' not in s:
+        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=3" defer></script>\n<script src="/fab-offset.js', 1)
+    s = re.sub(r'/referenz-slideshow\.js\?v=\d+', '/referenz-slideshow.js?v=3', s)
     return s
 
 
@@ -128,6 +205,10 @@ def main():
     s = open(p, encoding='utf-8').read()
     neu = einsetzen(s)
     if neu != s: open(p, 'w', encoding='utf-8').write(neu)
+    ph = os.path.join(ROOT, 'index.html')
+    if os.path.exists(ph):
+        t = open(ph, encoding='utf-8').read(); t2 = einsetzen_home(t)
+        if t2 != t: open(ph, 'w', encoding='utf-8').write(t2)
     print('Referenz-Slideshow:', len(OEFFENTLICH), 'Bilder', '(geändert)' if neu != s else '(unverändert)')
 
 

@@ -6,8 +6,7 @@
    - weitere Bilder (data-src) werden erst nachgeladen, wenn sie gleich dran sind */
 (function () {
   'use strict';
-  var wurzel = document.querySelector('[data-rs]');
-  if (!wurzel) return;
+  function start(wurzel) {
   var folien = Array.prototype.slice.call(wurzel.querySelectorAll('.rs-folie'));
   var punkte = Array.prototype.slice.call(wurzel.querySelectorAll('.rs-punkt'));
   var fenster = wurzel.querySelector('.rs-fenster');
@@ -21,6 +20,7 @@
   var vomNutzerAn = !ruhig;      // Wunsch des Nutzers (Pause-Knopf)
   var sichtbar = true, hover = false, fokus = false, aktiv = !document.hidden;
 
+  var bar = wurzel.querySelector('.rs-bar i'), zaehler = wurzel.querySelector('.rs-zaehler');
   if (ruhig) wurzel.classList.add('rs-ruhig');
 
   function laden(k) {
@@ -40,14 +40,22 @@
     i = k;
     folien[i].classList.add('rs-an'); folien[i].removeAttribute('aria-hidden');
     punkte[i].setAttribute('aria-current', 'true');
+    if (zaehler) zaehler.textContent = (i + 1) + ' / ' + n;
     // Bei Handbedienung/Pause dürfen Hilfstechniken den Wechsel ansagen, im Automatikbetrieb nicht
     fenster.setAttribute('aria-live', (vomNutzer || !laeuft()) ? 'polite' : 'off');
   }
 
   function laeuft() { return vomNutzerAn && sichtbar && !hover && !fokus && aktiv && !ruhig; }
+  function balken(aktiv) {
+    if (!bar) return;
+    bar.style.animation = 'none'; bar.style.width = '0';
+    if (aktiv) { void bar.offsetWidth; bar.style.animation = 'rsBar ' + intervall + 'ms linear forwards'; }
+  }
   function takt() {
     if (timer) { clearTimeout(timer); timer = null; }
-    if (laeuft()) timer = setTimeout(function () { zeige(i + 1, false); takt(); }, intervall);
+    var an = laeuft();
+    balken(an);
+    if (an) timer = setTimeout(function () { zeige(i + 1, false); takt(); }, intervall);
   }
   function knopfZustand() {
     if (!knopfPP) return;
@@ -68,6 +76,15 @@
     else if ((e.key === ' ' || e.key === 'Spacebar') && !ruhig) { e.preventDefault(); vomNutzerAn = !vomNutzerAn; knopfZustand(); takt(); }
   });
 
+  // Wischen auf Touch-Geräten
+  var tx = null;
+  fenster.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+  fenster.addEventListener('touchend', function (e) {
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 40) { zeige(i + (dx < 0 ? 1 : -1), true); takt(); }
+  }, { passive: true });
+
   // Anhalten, solange die Maus darüber ist oder die Bedienelemente den Fokus haben
   wurzel.addEventListener('mouseenter', function () { hover = true; takt(); });
   wurzel.addEventListener('mouseleave', function () { hover = false; takt(); });
@@ -85,4 +102,6 @@
   var vorladen = function () { laden(1); };
   if (document.readyState === 'complete') spaeter(vorladen); else window.addEventListener('load', function () { spaeter(vorladen); });
   takt();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rs]'), start);
 })();

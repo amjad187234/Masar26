@@ -71,11 +71,11 @@ fall('PD-R01b', 'r01b', [r'^F blog/kanzleischild-regeln\.html:\d+ +Widerspruch z
 fall('PD-R01c', 'r01c', [r'^H assistent\.js:\d+ +ohne PD-ID .*Logo \+ Basis-CI.*890/890'],
      lambda r: aendern(r, 'assistent.js', "['Logo + Basis-CI', '/grafikdesign-berlin.html', 790, 'Logo, Farbwelt, Schriften und ein kurzer Gestaltungsleitfaden (Mini-Guide).', 'Logo + Basis-CI', 790,",
                        "['Logo + Basis-CI', '/grafikdesign-berlin.html', 890, 'Logo, Farbwelt, Schriften und ein kurzer Gestaltungsleitfaden (Mini-Guide).', 'Logo + Basis-CI', 890,"))
-fall('PD-R03', 'r03', [r'^H werbung-pflegedienst-berlin\.html:734 +Vergleichspreis ohne PD-ID.*statt 999 € einzeln', r'^H werbung-pflegedienst-berlin\.html:734 +Preisspanne mit „netto“ ohne PD-ID'],
+fall('PD-R03', 'r03', [r'^H werbung-pflegedienst-berlin\.html:\d+ +Vergleichspreis ohne PD-ID.*statt 999 € einzeln', r'^H werbung-pflegedienst-berlin\.html:\d+ +Preisspanne mit „netto“ ohne PD-ID'],
      lambda r: aendern(r, 'werbung-pflegedienst-berlin.html', '>statt 870 € einzeln</p>', '>statt 870 € einzeln, Montage 80–150 € netto, sonst statt 999 € einzeln</p>'))
 fall('PD-R04', 'r04', [r'Teilmuster 1 von PD-77 nicht gefunden', r'neue Preisnennung ohne Leistungswort.*1390'],
      lambda r: aendern(r, 'werbung-kosmetikstudio-berlin.html', 'ab 1.290 € <span class="brutto">(1.535,10&nbsp;€ brutto)</span>', 'ab 1.390 € <span class="brutto">(1.654,10&nbsp;€ brutto)</span>'))
-fall('PD-R05', 'r05', [r'^H blog/fahrzeugbeschriftung-kosten-berlin\.html:380 +neue Preisnennung', r'[1-9]\d* ohne PD-ID/neu/nicht gefunden'],
+fall('PD-R05', 'r05', [r'^H blog/fahrzeugbeschriftung-kosten-berlin\.html:\d+ +neue Preisnennung', r'[1-9]\d* ohne PD-ID/neu/nicht gefunden'],
      lambda r: aendern(r, 'blog/fahrzeugbeschriftung-kosten-berlin.html', '<td class="price" data-label="Ab-Preis">ab 290 € netto <span class="brutto">(345,10&nbsp;€ brutto)</span></td>',
                        '<td class="price" data-label="Ab-Preis">ab 250 € netto <span class="brutto">(297,50&nbsp;€ brutto)</span></td>'))
 def r06(r):

@@ -49,6 +49,13 @@ LEISTUNGEN = [
 # nur im Mobilmenü zusätzlich (bisher schon dort): die beiden KI-Seiten
 LEISTUNGEN_MOBIL_EXTRA = [('KI für Arztpraxen', '/ki-fuer-arztpraxen-berlin.html'),
                           ('KI für Pflegedienste', '/ki-fuer-pflegedienste-berlin.html')]
+# Mega-Menü „Leistungen“ (Inhaber, 15.12.2026: starke Navigation): Gruppen nach Anzeigetext
+MEGA_GRUPPEN = [
+    ('Werbetechnik', ['Leuchtreklame', 'Schilder', 'Außenwerbung', 'Werbetechnik – Überblick']),
+    ('Folien & Fahrzeuge', ['Schaufenster & Folien', 'Fensterfolien', 'Fahrzeugbeschriftung', 'LKW-Beschriftung']),
+    ('Druck & Messe', ['PVC-Banner', 'Druck & Print', 'Foliendruck', 'Express-Druck (Berlin)', 'Messebau (Berlin)', 'Messe-Displays & Fotowände']),
+    ('Design & Digital', ['Grafikdesign & Logo', 'Webdesign', 'Social Media', 'Digital Signage', 'KI-Lösungen']),
+]
 REGIONEN = [
     ('Berlin', '/'),
     ('Potsdam', '/werbetechnik-potsdam.html'),
@@ -80,6 +87,10 @@ CSS = ('<style id="nav-2027">'
        '.nav-links li.nav-l:hover>.subnav,.nav-links li.nav-l:focus-within>.subnav{animation-name:navSubL}'
        '@keyframes navSubL{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}'
        '.nav-links .subnav a[aria-current="page"]{background:var(--off);color:var(--teal-ink)}'
+       '.nav-links li.nav-l>.subnav.mega{display:none;grid-template-columns:repeat(4,minmax(165px,1fr));gap:.3rem 1.3rem;min-width:min(900px,94vw);padding:1.2rem 1.3rem 1rem;columns:auto}'
+       '.nav-links li.nav-l:hover>.subnav.mega,.nav-links li.nav-l:focus-within>.subnav.mega{display:grid}'
+       '.mega-col ul{list-style:none;margin:0;padding:0}.mega-h{font-size:11.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal-ink);padding:0 12px .45rem;margin-bottom:.3rem;border-bottom:2px solid rgba(88,208,189,.5)}'
+       '.mega-all{grid-column:1/-1;margin-top:.5rem;text-align:center;background:var(--navy);color:#fff!important;border-radius:8px;padding:10px 14px;font-weight:700}.mega-all:hover{background:var(--teal-ink)!important}'
        '@media (min-width:1051px) and (max-width:1180px){.nav-links{gap:.65rem!important}.nav-links>li>a{font-size:13.5px!important;letter-spacing:0!important}}'
        '.mob-nav details{border-bottom:1px solid var(--border)}'
        '.mob-nav summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:44px;padding:1rem 1.5rem;'
@@ -162,8 +173,17 @@ def desktop(url, reg, akt, cta_href, termin):
         klasse = 'subnav' if spalten == 2 else 'subnav nav-1sp'
         zeilen = ''.join(f'          <li>{a(t, h, url)}</li>\n' for t, h in sub)
         return f'      <li class="{li_klasse}">{kopf}\n        <ul class="{klasse}">\n{zeilen}        </ul>\n      </li>\n'
+    def mega():
+        cls = ' class="active"' if akt == 'leistungen' else ''
+        lst = dict(leistungen(reg))
+        spalten = ''
+        for titel, namen in MEGA_GRUPPEN:
+            zeilen = ''.join(f'<li>{a(n, lst[n], url)}</li>' for n in namen if n in lst)
+            spalten += f'<div class="mega-col"><div class="mega-h">{e(titel)}</div><ul role="list">{zeilen}</ul></div>'
+        return (f'      <li class="has-sub nav-l"><a href="/leistungen.html"{cls}>Leistungen</a>\n'
+                f'        <div class="subnav mega">{spalten}<a class="mega-all" href="/leistungen.html">Alle Leistungen ansehen →</a></div>\n      </li>\n')
     return ('<ul class="nav-links" role="list">\n'
-            + top('leistungen', 'Leistungen', '/leistungen.html', leistungen(reg), li_klasse='has-sub nav-l')
+            + mega()
             + top('regionen', 'Regionen', '/einsatzgebiete.html', REGIONEN)
             + top('filialisten', *FILIALISTEN)
             + top('referenzen', 'Referenzen', '/referenzen.html', REFERENZEN, spalten=1)

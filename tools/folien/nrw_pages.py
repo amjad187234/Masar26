@@ -147,8 +147,8 @@ S.update(file='schilder-nrw.html', crumb='Schilder NRW', img='schilder', tab_ey=
  ],
  gallery=dict(h2='Schilder &amp; Beschriftung <em>aus unserer Arbeit</em>', sub='Beispiele für Schilder und Fassadenbeschriftungen aus unseren Projekten.', note=BERLIN_NOTE, items=[
   ref('leuchtreklame-berlin-05', 'Hinterleuchtetes Logoschild eines Barbershops an einer Innenwand', 'Logoschild mit Abstandshaltern an der Innenwand eines Barbershops.'),
-  ref('leuchtreklame-berlin-09', 'Goldfarbene Fassadenbeschriftung eines Juweliers', 'Goldfarbene Fassadenbeschriftung für einen Juwelier.'),
-  ref('schaufensterbeschriftung-pflegedienst-berlin-01', 'Weiße Fensterbeschriftung eines ambulanten Pflegedienstes mit Logo, Firmenname und Öffnungszeiten an der Tür', 'Beschriftung für einen Pflegedienst: Logo, Name und Öffnungszeiten an Tür und Fenster.'),
+  ref('leuchtreklame-berlin-08', 'Fassadenbeschriftung des Sacher Barbershops in Berlin', 'Fassadenbeschriftung des Sacher Barbershops in Berlin.'),
+  ref('schaufensterbeschriftung-pflegedienst-berlin-01', 'Weiße Fensterbeschriftung von Galileo, einem ambulanten Pflegedienst, mit Logo, Firmenname und Öffnungszeiten an der Tür', 'Beschriftung für den Pflegedienst Galileo: Logo, Name und Öffnungszeiten an Tür und Fenster.'),
  ]),
  tab_h2='Welches Material <em>für Ihr Schild?</em>', tab_sub='Die Wahl hängt davon ab, wo das Schild hängt und wie es wirken soll.',
  tab_cols=['Material', 'Eigenschaften', 'Gut für'],
@@ -293,7 +293,7 @@ F.update(file='fensterfolie-nrw.html', crumb='Fensterfolie NRW', img='fensterfol
  gallery=dict(h2='Folien <em>aus unserer Arbeit</em>', sub='Milchglas und Druckfolie an einer Praxisfront – innen und außen verklebt.', note=BERLIN_NOTE, items=[
   ref('praxis-schaufenster-berlin-02', 'Fertige Praxisfront mit Milchglasfolie an Tür und Mittelfenstern und bedruckten Folien', 'Milchglas an Tür und Mittelfenstern: Licht kommt herein, Einblicke nicht.'),
   ref('praxis-schaufenster-berlin-01', 'Monteure verkleben Folie an der Schaufensterfront einer Praxis', 'Montage vor Ort: Glas reinigen, Folie zuschneiden, blasenfrei verkleben.'),
-  ref('schaufensterbeschriftung-pflegedienst-berlin-01', 'Fensterbeschriftung eines Pflegedienstes mit Logo und Öffnungszeiten an der Tür', 'Kombination aus Sichtschutz und Beschriftung an Fenster und Tür.'),
+  ref('schaufensterbeschriftung-pflegedienst-berlin-01', 'Fensterbeschriftung von Galileo (Pflegedienst) mit Logo und Öffnungszeiten an der Tür', 'Kombination aus Sichtschutz und Beschriftung an Fenster und Tür.'),
  ]),
  tab_h2='Welche Folie <em>passt zu Ihrem Fenster?</em>', tab_sub='Nicht jede Folie passt auf jedes Glas – deshalb prüfen wir vorher.',
  tab_cols=['Folie', 'Wirkung', 'Gut zu wissen'],

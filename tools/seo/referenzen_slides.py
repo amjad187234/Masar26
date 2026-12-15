@@ -14,14 +14,13 @@ A, Z = '<!-- slides:start -->', '<!-- slides:ende -->'
 # (Datei ohne .webp, Bildunterschrift, Alt-Text)
 KATEGORIEN = [
     ('leuchtreklame', 'Leuchtreklame', 'Leuchtkästen, Leuchtbuchstaben und Ausleger – geplant, gestaltet und mit eingetragenen Partnerbetrieben umgesetzt.', [
-        ('leuchtreklame-berlin-08', 'Barbershop: Fassadenanlage am Eröffnungstag', 'Fassadenbeschriftung eines Barbershops in Berlin am Eröffnungstag'),
+        ('leuchtreklame-berlin-08', 'Sacher Barbershop, Berlin: Fassadenanlage am Eröffnungstag', 'Fassadenbeschriftung des Sacher Barbershops in Berlin am Eröffnungstag'),
         ('leuchtkasten-speisekarte-burgereat-01', 'Burger Eat: Leuchtkasten mit Speisekarte – von uns gestaltet und umgesetzt', 'Hochformatiger Leuchtkasten mit beleuchteter Speisekarte „Unsere Burger“ von Burger Eat, bei Dunkelheit eingeschaltet'),
         ('leuchtkasten-speisekarte-burgereat-02', 'Burger Eat: Leuchtkasten aus der Nähe, gut lesbar auch bei Dunkelheit', 'Nahaufnahme eines Leuchtkastens mit der Speisekarte „Unsere Burger – Rind & Chicken“ von Burger Eat'),
-        ('leuchtreklame-berlin-05', 'Hinterleuchtetes Logo im Innenraum', 'Hinterleuchtetes Logoschild eines Barbershops an einer Innenwand in Berlin'),
-        ('leuchtreklame-berlin-09', 'Fassadenschrift über einem Ladengeschäft', 'Goldfarbene Fassadenbeschriftung eines Juweliers in Berlin'),
+        ('leuchtreklame-berlin-05', 'Sacher Barbershop: hinterleuchtetes Logo im Innenraum', 'Hinterleuchtetes Logoschild des Sacher Barbershops an einer Innenwand in Berlin'),
         ('buchstaben-3d-innen-01', '3D-Buchstaben aus Acryl über einem Saaleingang, montiert', 'Grüne 3D-Buchstaben mit dem Namen einer Begegnungs- und Beratungsstätte an einer weißen Wand über einer Holztür'),
         ('leuchtreklame-berlin-04', 'Zweisprachige Anlage, deutsch und arabisch', 'Zweisprachige Leuchtwerbung für einen Eventsaal, deutsch und arabisch'),
-        ('leuchtreklame-berlin-01', 'Leuchtlogo und Thekenfront in einem Food-Court', 'Leuchtendes Logo und beleuchtete Thekenfront eines Dessert-Ladens in Berlin'),
+        ('leuchtreklame-berlin-01', 'CRAVÉZ: Leuchtlogo und Thekenfront in einem Food-Court', 'Leuchtendes Logo und beleuchtete Thekenfront von CRAVÉZ (Dessert Bar) in Berlin'),
         ('leuchtreklame-berlin-03', 'Leuchtlogo über der Theke, daneben die Menü-Bildschirme', 'Rundes Leuchtlogo über einer Café-Theke neben zwei Menü-Bildschirmen'),
     ]),
     ('leuchtlogos', 'Runde Leuchtlogos & Ausleger', 'Ihr Logo als Leuchtkasten – rund oder eckig, einseitig oder als doppelseitiger Ausleger.', [
@@ -40,14 +39,22 @@ KATEGORIEN = [
         ('schaufensterfolie-store-hamburg-04', 'Oscar Jacobson, Hamburg: die Front bei Tag, während der Montage', 'Schaufensterfront in Hamburg bei Tag: Tür, Oberlichter und rechtes Fenster bereits rot foliert, linkes Fenster noch frei'),
         ('schaufensterfolie-store-hamburg-03', 'Oscar Jacobson, Hamburg: Folie wird von innen verklebt', 'Monteur auf einer Leiter verklebt rote Transparentfolie von innen an einer hohen Schaufensterscheibe, daneben die bereits folierte Tür'),
         ('schaufensterfolie-store-hamburg-05', 'Oscar Jacobson, Hamburg: die Schrift wird von außen gesetzt', 'Monteur bringt abends die Webadresse als Folienschrift außen an der rot leuchtenden Schaufensterscheibe an'),
+        ('oscar-jacobson-store-schriftzug-01', 'Oscar Jacobson, Hamburg: Schriftzug auf der Glasfront, Nahaufnahme', 'Dunkler Schriftzug „Oscar Jacobson“ auf der Glasfront eines Stores, davor Bügel mit Kleidung'),
+        ('oscar-jacobson-store-schriftzug-02', 'Oscar Jacobson, Hamburg: der Schriftzug in der Einkaufsstraße', 'Schriftzug „Oscar Jacobson“ auf dem Schaufenster, im Hintergrund die weihnachtlich beleuchtete Einkaufsstraße'),
+        ('praxis-schaufenster-berlin-02', 'LivePhysio, Berlin: Eröffnungsbeklebung, Logo-Blenden und Milchglas', 'Fertig beklebte Schaufensterfront von LivePhysio in Berlin mit bedruckten Folien, Logo-Blenden und Milchglas'),
+        ('praxis-schaufenster-berlin-01', 'LivePhysio, Berlin: bei der Montage', 'Schaufenster einer Physiotherapiepraxis mit bedruckter Folie; zwei Monteure kleben weitere Folie'),
+        ('aiyara-vorher-01', 'Aiyara Thai Massage, Berlin: so sah das Geschäft vorher aus', 'Graue Fassade eines Geschäfts mit Milchglas am Schaufenster und einfacher Tür, vor der Umsetzung'),
+        ('aiyara-entwurf-01', 'Aiyara Thai Massage: unsere Simulation vorab, alle Scheiben mit Maßen', 'Entwurfsblatt mit allen Fenstern und der Tür, Folienmotive und Maße in Zentimetern'),
+        ('aiyara-front-01', 'Aiyara Thai Massage: Schaufenster und Tür nach der Umsetzung', 'Schaufenster mit weißem Folienplott und Elefanten-Logo, bedruckte Oberlichter und Türfolie bei Nacht'),
+        ('aiyara-fenster-logo-01', 'Aiyara Thai Massage: Logo als weißer Folienplott, Nahaufnahme', 'Weißer Folienplott mit Elefanten-Logo, Schriftzug, Telefonnummer und Website auf der Scheibe'),
+        ('cafe-de-sammont-folie-02', 'Café De Sammont: bedruckte Folien an Fenstern und Tür, abends', 'Fassade eines Cafés bei Nacht: großflächig bedruckte Fensterfolien mit Açaí-Bowls, Brunch und Matcha, darüber die beleuchtete Schrift „Café De Sammont“'),
+        ('cafe-de-sammont-folie-01', 'Café De Sammont: bedruckte Tür- und Fensterfolien', 'Bedruckte Folien mit Matcha-, Açaí- und Kaffee-Motiven an der Glastür und den Fenstern eines Cafés'),
         ('schaufensterbeschriftung-showroom-berlin-01', 'Showroom einer Badmarke in Berlin: weiße Schrift und Logo auf beiden Schaufenstern und der Tür, von innen montiert', 'Showroom-Front in Berlin mit weißer Folienschrift und Markenlogo auf zwei großen Schaufenstern und der Eingangstür'),
         ('schaufensterbeschriftung-showroom-berlin-02', 'Showroom einer Badmarke in Berlin: Folienschrift nach Brand Guide, exakt ausgerichtet', 'Nahaufnahme eines Schaufensters mit weißer Folienschrift und Markenlogo, dahinter Showroom mit Leuchten'),
-        ('praxis-schaufenster-berlin-02', 'Physiotherapiepraxis in Berlin: Eröffnungsbeklebung, Logo-Blenden und Milchglas', 'Fertig beklebte Schaufensterfront einer neuen Physiotherapiepraxis in Berlin mit bedruckten Folien, Logo-Blenden und Milchglas'),
-        ('praxis-schaufenster-berlin-01', 'Physiotherapiepraxis in Berlin: bei der Montage', 'Schaufenster einer Physiotherapiepraxis mit bedruckter Folie; zwei Monteure kleben weitere Folie'),
         ('schaufensterfolie-fahrschule-01', 'Fahrschule in Berlin: bedruckte Schaufensterfolie mit freiem Sichtfenster in der Mitte', 'Bedruckte Schaufensterfolie einer Fahrschule in Blau und Grün mit Leistungen, Website und freiem Sichtfenster'),
         ('schaufensterfolie-fahrschule-montage-01', 'Fahrschule in Berlin: Schaufensterfolie direkt nach der Montage', 'Schaufenster einer Fahrschule mit frisch verklebter, bedruckter Folie in Blau und Grün, davor eine Leiter'),
         ('fensterbeschriftung-praxis-gold-01', 'Praxis: Schriftzug und Logo in Gold auf dem Oberlicht der Eingangstür', 'Goldene Folienschrift „Physiotherapie“ mit Logo auf dem gewölbten Oberlicht einer Eingangstür'),
-        ('schaufensterbeschriftung-pflegedienst-berlin-01', 'Ambulanter Pflegedienst in Berlin: Logo und Firmenname am Fenster, Öffnungszeiten an der Tür', 'Weiße Fensterbeschriftung eines ambulanten Pflegedienstes in Berlin mit Logo, Firmenname und Öffnungszeiten an der Tür'),
+        ('schaufensterbeschriftung-pflegedienst-berlin-01', 'Galileo, ambulanter Pflegedienst in Berlin: Logo und Firmenname am Fenster, Öffnungszeiten an der Tür', 'Weiße Fensterbeschriftung von Galileo, einem ambulanten Pflegedienst, in Berlin mit Logo, Firmenname und Öffnungszeiten an der Tür'),
         ('schaufensterbeschriftung-berlin-01', 'Kioskfront, vollflächig bedruckt', 'Vollflächig bedruckte Front eines Imbiss-Kiosks in Berlin'),
     ]),
     ('fahrzeuge', 'Fahrzeuge', 'Teilbeschriftung bis Vollfolierung – vom Transporter bis zum Imbisswagen.', [
@@ -73,7 +80,7 @@ KATEGORIEN = [
         ('werkstatt-farbfaecher-01', 'Farbton wählen wir gemeinsam am Folien-Farbfächer aus', 'Aufgefächerter Farbfächer für Klebefolien in der Hand, viele Farbtöne von Grün bis Gelb'),
     ]),
     ('displays', 'Digital Signage', 'Menü-Bildschirme mit Inhalten von uns.', [
-        ('digital-signage-berlin-01', 'Menü-Bildschirme über der Theke, Inhalte von uns gestaltet', 'Fünf digitale Menütafeln über der Theke eines Dessert-Ladens in Berlin'),
+        ('digital-signage-berlin-01', 'Menü-Bildschirme über der Theke, Inhalte von uns gestaltet', 'Fünf digitale Menütafeln über der Theke von CRAVÉZ (Dessert Bar) in Berlin'),
         ('digital-signage-berlin-02', 'Produktvideo auf dem Thekenbildschirm', 'Digitaler Bildschirm mit Produktvideo über einer Café-Theke'),
     ]),
     ('design', 'Grafikdesign', 'Speisekarten, Logos und Druckdaten.', [
@@ -144,7 +151,7 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>'''
 
 VA, VZ = '<!-- videos:start -->', '<!-- videos:ende -->'
-FILM = ('digital-signage-cravez-film', 'Werbevideo für einen Dessert-Laden in Berlin', 'Von uns gedreht und geschnitten: Cookies, Eis und Saucen direkt am Tresen – Marketingvideo für die Bildschirme im Laden und für Social Media, 24 Sekunden.')
+FILM = ('digital-signage-cravez-film', 'Werbevideo für CRAVÉZ (Dessert Bar) in Berlin', 'Von uns gedreht und geschnitten: Cookies, Eis und Saucen direkt am Tresen – Marketingvideo für die Bildschirme im Laden und für Social Media, 24 Sekunden.')
 # Menütafeln mit hellem Hintergrund (rote Imbiss-Tafeln bewusst nicht auf der Referenzseite)
 TAFELN = [
     ('digital-signage-donuts-01', 'Handmade Donuts', 'Sortiment und Boxpreise im Wechsel mit Produktaufnahmen.'),
