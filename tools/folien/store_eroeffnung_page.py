@@ -72,6 +72,8 @@ FAQ = [
   'Farbige Folie kommt auf Rollen mit begrenzter Breite. Breite Scheiben werden deshalb in Bahnen mit feinen, geraden Stößen geklebt, die symmetrisch sitzen. Aus der Nähe sind sie zu erkennen, aus dem üblichen Abstand von der Straße kaum. Im Mockup zeichnen wir die Stöße vorher ein.'),
  ('Lässt sich die Folie wieder entfernen?',
   'Ja. Für befristete Einsätze verwenden wir Folien, die sich in der Regel ohne Kleberreste vom Glas lösen. Das Entfernen organisieren wir und planen es gleich mit ein. Schäden, die schon im Glas sind – etwa alte Kratzer – halten wir vor der Montage mit Fotos fest.'),
+ ('Können Teile der Beschriftung nach der Eröffnung bleiben?',
+  'Ja. Nach der Eröffnung nehmen wir nur ab, was weg soll – etwa „Opening Soon“ – und lassen zum Beispiel Logo oder Website-Adresse auf dem Glas. Sagen Sie uns vor dem Termin, welche Teile bleiben sollen. Überlegen Sie es sich später anders, lassen sich auch diese Teile wieder ablösen; das Entfernen übernehmen wir auf Wunsch.'),
  ('Können Sie die alte Beschriftung des Vormieters entfernen?',
   'Ja, das berechnen wir nach Aufwand. Folienschrift ist schnell ab; aufgeklebte Platten oder alte Klebebänder brauchen spezielle Reiniger und mehr Zeit. Ein Foto vorab hilft uns, das richtig einzuschätzen.'),
  ('Montieren Sie auch fertige Buchstaben-Logos auf dem Glas?',

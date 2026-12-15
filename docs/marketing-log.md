@@ -89,3 +89,17 @@
 - `schaufenster-weihnachten-black-friday.html`: neue FAQ „Gibt es die Aktionsfolie auch für Valentinstag oder Ostern?“ (sichtbar und im FAQPage-JSON-LD): gleiche rückstandsfrei ablösbare Aktionsfolie, Valentinstag 14.02.2027 (Sonntag), Ostersonntag 28.03.2027, Motiv nach Farben und Logo, Lieferzeit mit dem Angebot. Ohne Preis, ohne Aussage zu eigenen Teams.
 - Geprüft: 390 px ohne Überlauf, Antwort passt in die Aufklapphöhe (263 von 400 px), Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler.
 - Weiter offen: Ramadan-2027-Saisonseite (braucht Freigabe); Hosting-FAQ auf `webdesign-berlin.html` und Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet).
+
+## 15.12.2026 (Marketing-Runde)
+- `schaufensterfolie-store-eroeffnung.html` (über `tools/folien/store_eroeffnung_page.py`): neue FAQ „Können Teile der Beschriftung nach der Eröffnung bleiben?“ (sichtbar und im FAQPage-JSON-LD). Inhalt: nur abnehmen, was weg soll (z. B. „Opening Soon“), Logo oder Website-Adresse können bleiben, vorher absprechen, später ablösbar und Entfernen auf Wunsch. Ohne Preis.
+- Geprüft:
+  - 390 px ohne Überlauf
+  - Antwort passt in die Aufklapphöhe (209 von 400 px)
+  - Pipeline-Trockenlauf: 0 Änderungen
+  - `check_site.py`: ohne Befunde
+  - `seo_check.py`: 0 Fehler
+- **Push-Sperre (Inhaber, 14.12.2026):** nur lokal committet, nicht nach GitHub gepusht.
+- Weiter offen:
+  - Ramadan-2027-Saisonseite (braucht Freigabe)
+  - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
+  - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
