@@ -1,25 +1,31 @@
-"""Website für Handwerker (Generator: gen_folien.build_f). Beispiel-Simulationen sind erfundene Betriebe (handwerker_mock.py).
+"""Website für Handwerker (Generator: gen_folien.build_f). Entwürfe stammen aus Kundenprojekten, Inhaber 15.12.2026: „ohne Logos“ (Bilder aus den Vorschau-PDFs, Logos entfernt).
 Keine Preise (Webdesign-Preise nur auf webdesign-berlin.html), keine Referenz-/Ranking-Aussagen."""
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, 'gen_folien.py'), encoding='utf-8').read()
 exec(src[:src.index("\nif __name__")])
 
-def fig(k, alt, cap):
+def fig(k, alt, cap, w=1400, h=777):
     return f'''<figure style="margin:0;background:#fff;border:1px solid var(--border);border-radius:var(--r);overflow:hidden">
-        <img src="/handwerker-web-{k}-720.webp" srcset="/handwerker-web-{k}-540.webp 540w, /handwerker-web-{k}-720.webp 720w, /handwerker-web-{k}.webp 1500w" sizes="(max-width:700px) 100vw, 560px" width="720" height="432" alt="{alt}" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+        <img src="/handwerker-web-{k}-720.webp" srcset="/handwerker-web-{k}-540.webp 540w, /handwerker-web-{k}-720.webp 720w, /handwerker-web-{k}.webp 1400w" sizes="(max-width:700px) 100vw, 560px" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
         <figcaption style="padding:.9rem 1.1rem;font-size:14.5px;line-height:1.55;color:var(--muted)">{cap}</figcaption></figure>'''
 
-EXTRA = ('Beispiel-Entwürfe', 'So kann <em>Ihre Website</em> aussehen',
- 'Zwei Simulationen mit erfundenen Betrieben – so zeigen wir Ihnen vorab, wie Ihre Seite am Rechner und am Handy aussieht.',
- '    <div class="reveal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem">\n      '
- + fig('bau', 'Beispiel-Entwurf einer Website für einen Bau- und Sanierungsbetrieb auf Laptop und Handy', '<strong>Bau &amp; Sanierung:</strong> klare Leistungen, Ablauf in vier Schritten, Anfrage-Knopf immer sichtbar.')
- + '\n      ' + fig('elektro', 'Beispiel-Entwurf einer Website für einen Elektrobetrieb auf Laptop und Handy', '<strong>Elektrotechnik:</strong> Leistungen auf einen Blick, Termin-Anfrage direkt auf der Startseite.')
- + '\n    </div>\n    <p class="price-note" style="text-align:center;margin-top:1.25rem">Beispiel-Simulationen mit erfundenen Betrieben – keine Kundenprojekte. Für Ihren Betrieb erstellen wir den Entwurf mit Ihrem Namen, Logo und Ihren Leistungen.</p>')
+def paar(n, titel, text, altd, alth):
+    return ('<h3 style="margin:2rem 0 .3rem;text-align:center">' + titel + '</h3><p class="price-note" style="text-align:center;margin:0 0 1rem">' + text + '</p>'
+        '<div class="reveal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem">\n      '
+        + fig(n + '-desktop', altd, 'Startseite am Computer') + '\n      ' + fig(n + '-handy', alth, 'Dieselbe Seite am Handy, mit Leistungen und Anfrage-Assistent', 1871, 925) + '\n    </div>')
 
-P = dict(file='website-handwerker-berlin.html', crumb='Website für Handwerker', img='handwerker-web-hero',
+EXTRA = ('Beispiel-Entwürfe', 'So sieht <em>Ihre Website</em> vorab aus',
+ 'Zwei Entwürfe, die wir für Handwerksbetriebe vorbereitet haben – am Rechner und am Handy. Logos sind hier bewusst ausgeblendet.',
+ paar('bau', 'Bau &amp; Sanierung', 'Leistungen, Ablauf in vier Schritten, Vorher-nachher-Projekte und ein Anfrage-Assistent in fünf Schritten.',
+      'Entwurf einer Website für ein Bauunternehmen am Computer, Logo ausgeblendet', 'Entwurf einer Website für ein Bauunternehmen am Handy, Logo ausgeblendet')
+ + paar('elektro', 'Elektroinstallation', 'Leistungen auf einen Blick, Foto-Upload und Anfrage direkt auf der Startseite.',
+      'Entwurf einer Website für einen Elektrobetrieb am Computer, Logo ausgeblendet', 'Entwurf einer Website für einen Elektrobetrieb am Handy, Logo ausgeblendet')
+ + '\n    <p class="price-note" style="text-align:center;margin-top:1.5rem">Entwürfe (Simulationen) – Bilder darin sind KI-Beispielbilder und werden später durch Ihre eigenen Fotos ersetzt. Für Ihren Betrieb erstellen wir den Entwurf mit Ihren Leistungen und Ihrem Logo.</p>')
+
+P = dict(file='website-handwerker-berlin.html', crumb='Website für Handwerker', img='handwerker-web-bau-hero',
  parent=('Webdesign', 'webdesign-berlin.html'), finder_strip=False, tab_ey='Ablauf', hero_mobile=True,
- img_alt='Beispiel-Entwurf: Website eines Handwerksbetriebs auf Laptop und Handy – erfundener Betrieb, kein Kundenprojekt',
+ img_alt='Entwurf: Website eines Bauunternehmens auf Computer und Handy, Logo ausgeblendet',
  title='Website für Handwerker Berlin: Entwurf vorab | Masar',
  desc='Website für Handwerksbetriebe in Berlin: Sie sehen den Entwurf am Rechner und am Handy, bevor wir bauen – mit Anfrage-Assistent, Leistungsseiten und Projektbildern.',
  service_type='Webdesign für Handwerker', schema_name='Website für Handwerker in Berlin',
