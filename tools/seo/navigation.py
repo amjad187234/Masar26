@@ -41,6 +41,7 @@ LEISTUNGEN = [
     ('Digital Signage', '/digital-signage-berlin.html', None),
     ('Grafikdesign & Logo', '/grafikdesign-berlin.html', None),
     ('Webdesign', '/webdesign-berlin.html', '/webdesign-nrw.html'),
+    ('Website für Handwerker', '/website-handwerker-berlin.html', None),
     ('Social Media', '/digital.html', None),
     ('KI-Lösungen', '/ki-loesungen/', None),
     ('Werbetechnik – Überblick', '/werbetechnik.html', None),
@@ -54,7 +55,7 @@ MEGA_GRUPPEN = [
     ('Werbetechnik', ['Leuchtreklame', 'Schilder', 'Außenwerbung', 'Werbetechnik – Überblick']),
     ('Folien & Fahrzeuge', ['Schaufenster & Folien', 'Fensterfolien', 'Fahrzeugbeschriftung', 'LKW-Beschriftung']),
     ('Druck & Messe', ['PVC-Banner', 'Druck & Print', 'Foliendruck', 'Express-Druck (Berlin)', 'Messebau (Berlin)', 'Messe-Displays & Fotowände']),
-    ('Design & Digital', ['Grafikdesign & Logo', 'Webdesign', 'Social Media', 'Digital Signage', 'KI-Lösungen']),
+    ('Design & Digital', ['Grafikdesign & Logo', 'Webdesign', 'Website für Handwerker', 'Social Media', 'Digital Signage', 'KI-Lösungen']),
 ]
 REGIONEN = [
     ('Berlin', '/'),
