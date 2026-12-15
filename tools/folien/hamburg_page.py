@@ -295,7 +295,7 @@ SP = [
      '„Opening Soon“ auf der ganzen Front, Abstimmung mit Visual Merchandising, Store-Team und Zentrale, Rechnung mit Ihrer Bestell- oder Projektnummer – ein Layout, ein Angebot, ein Ansprechpartner.',
      ('/schaufensterfolie-store-eroeffnung.html', 'Schaufensterfolie zur Store-Eröffnung →')),
     ('leuchtreklame', 'Leuchtreklame',
-     'Leuchtbuchstaben, Leuchtkästen und Ausleger: Wir gestalten, planen und klären die Genehmigung. Gebaut, montiert und angeschlossen wird die Anlage von eingetragenen Fachbetrieben.',
+     'Leuchtbuchstaben, Leuchtkästen und Ausleger: Wir gestalten, planen und unterstützen bei der Vorbereitung der Genehmigung. Gebaut, montiert und angeschlossen wird die Anlage von eingetragenen Fachbetrieben.',
      ('/genehmigungs-check.html', 'Genehmigungs-Check starten →')),
     ('fahrzeuge', 'Fahrzeugbeschriftung',
      'Firmenwagen und Transporter mit Logo, Leistungen und Kontakt – Teilbeschriftung oder Vollbeschriftung nach Angebot. Gestaltet wird in unserem Studio, angebracht von Partnerbetrieben.',

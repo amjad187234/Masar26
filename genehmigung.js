@@ -109,7 +109,7 @@
     out.innerHTML = '<div class="gc-res gc-' + e.stufe + '"><span class="gc-tag">' + stufeTxt + '</span><h3>' + e.titel + '</h3><ul>' +
       e.punkte.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>' +
       '<p class="gc-links"><strong>Mehr dazu:</strong> ' + e.links.map(function (l) { return '<a href="' + l[0] + '">' + l[1] + '</a>'; }).join(' · ') + '</p>' +
-      '<p class="gc-hinweis">Keine Rechtsberatung – eine erste Einordnung nach den Regeln mit Stand 11/2026. Verbindlich ist die Auskunft der Bauaufsicht bzw. des Bezirksamts. Wir klären die Genehmigung bei jedem Angebot mit.</p>' +
+      '<p class="gc-hinweis">Keine Rechtsberatung – eine erste Einordnung nach den Regeln mit Stand 11/2026. Verbindlich ist die Auskunft der Bauaufsicht bzw. des Bezirksamts. Wir unterstützen bei der Vorbereitung der Genehmigung bei jedem Angebot mit.</p>' +
       '<div class="gc-act"><a class="btn btn-teal" href="#kontakt" id="gc-anfrage">Projekt anfragen</a><a class="btn gc-btn2" id="gc-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(zusammen(e)) + '">Anfrage per WhatsApp senden</a><button type="button" class="gc-again" id="gc-neu">Neu starten</button></div></div>';
     out.hidden = false;
     $('#gc-anfrage').addEventListener('click', function () { var ta = document.getElementById('fo-nachricht'); if (ta) ta.value = zusammen(e) + '\n\n' + (ta.value || ''); });

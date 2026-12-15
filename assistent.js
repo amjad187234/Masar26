@@ -116,7 +116,7 @@
   var KONTAKT_SCHRITT = { produkt: 5, schnell: 11, gross: 23 };
   // Leistungen mit Fertigung und Montage (Hinweis auf Partnerbetriebe in der Zusammenfassung)
   var MONTAGE = { schild: 1, schaufenster: 1, fahrzeug: 1, fensterfolie: 1, messe: 1 };
-  var UNVERBINDLICH = 'Kostenlos und unverbindlich – Ihre Anfrage ist noch kein Auftrag. Ein Vertrag kommt erst mit unserer schriftlichen Auftragsbestätigung oder mit Beginn der Leistung zustande (<a href="/agb.html" target="_blank" rel="noopener">AGB § 2</a>).';
+  var UNVERBINDLICH = 'Kostenlos und unverbindlich – Ihre Anfrage ist noch kein Auftrag. Ein Vertrag kommt erst zustande, wenn Sie unser Angebot annehmen (<a href="/agb.html" target="_blank" rel="noopener">AGB § 2</a>).';
   var DATENSCHUTZ = 'Wir verarbeiten Ihre Angaben nur zur Bearbeitung Ihrer Anfrage und speichern sie mit einer Anfragenummer (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.';
 
   var css = ''

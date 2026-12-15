@@ -303,7 +303,7 @@
       ['J. K.', 'Bewerbung als Monteur', 'Bewerbung', 'Guten Tag,\nvielen Dank für Ihre Bewerbung. Wir haben Ihre Unterlagen erhalten und melden uns innerhalb einer Woche.\nFreundliche Grüße'],
       ['Marketing-Tool', 'Webinar-Einladung', 'Werbung', null]
     ],
-    wissen: [['Wie lange gilt die Gewährleistung auf Montage?', 'Laut AGB 2 Jahre gesetzliche Gewährleistung – eine zusätzliche Garantie geben wir nicht.', 'AGB, § 11 (Beispiel)'],
+    wissen: [['Wie lange gilt die Gewährleistung auf Montage?', 'Es gelten die gesetzlichen Mängelrechte laut AGB – eine zusätzliche Garantie geben wir nicht.', 'AGB, § 11 (Beispiel)'],
       ['Wie läuft die Abnahme beim Kunden?', 'Abnahmeprotokoll mit Fotos in der App, Unterschrift des Kunden, Kopie per E-Mail.', 'Ablaufbeschreibung Montage (Beispiel)'],
       ['Wer ist Ansprechpartner für Großkunden?', 'Frau R. (Vertrieb), Vertretung Herr S.', 'Organigramm 2026 (Beispiel)']]
   };
@@ -417,7 +417,7 @@
     });
     box.appendChild(tabs); box.appendChild(panel); root.innerHTML = ''; root.appendChild(box);
     panel.setAttribute('aria-labelledby', 'kb-' + art + '-0'); T[0][1]();
-    var n = el('p', 'kd-note', 'Vorführung mit Beispieldaten – es wird nichts gesendet oder gespeichert.'); n.style.maxWidth = '980px'; root.appendChild(n);
+    var n = el('p', 'kd-note', 'Vorführung mit Beispieldaten – es wird nichts gesendet oder gespeichert. Bitte geben Sie keine echten Namen, Gesundheits- oder Patientendaten ein.'); n.style.maxWidth = '980px'; root.appendChild(n);
   }
 
   function loesung(root) {

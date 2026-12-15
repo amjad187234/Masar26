@@ -25,7 +25,7 @@ import os, re, sys, glob
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
 AUSNAHMEN = ('admin/', 'tools/', 'node_modules/', 'data/', 'docs/', 'angebote/', 'intern/', 'destadsmuur/')   # destadsmuur: eigenständige Kundenseite (build_all.EIGENSTAENDIG)
 
-VERSION = 3   # Fassung der Texte; vorhandene Footer-Zeilen und Kästen werden immer auf die aktuelle Fassung gebracht
+VERSION = 4   # Fassung der Texte; vorhandene Footer-Zeilen und Kästen werden immer auf die aktuelle Fassung gebracht
 
 FOOT = ('<p class="foot-partner" style="margin:1.1rem 0 0;font-size:13px;line-height:1.6;color:rgba(255,255,255,.75);max-width:100%">'
         'Masar Werbeagentur ist eine Werbeagentur und kein Handwerksbetrieb: Wir übernehmen Beratung, Gestaltung, Planung und '
@@ -37,7 +37,7 @@ FOOT_RE = re.compile(r'<p class="foot-partner"[^>]*>.*?</p>', re.S)
 
 TEXT = {
     'licht': ('<strong>So arbeiten wir bei Leuchtreklame:</strong> Wir sind eine Werbeagentur und kein Handwerksbetrieb. '
-              'Wir gestalten, planen und koordinieren Ihr Projekt und klären die Genehmigung. '
+              'Wir gestalten, planen und koordinieren Ihr Projekt und unterstützen bei der Vorbereitung der Genehmigung. '
               'Gebaut und montiert wird die beleuchtete Anlage von einem in die Handwerksrolle eingetragenen Partnerbetrieb, '
               'den elektrischen Anschluss übernimmt ein eingetragener Elektrofachbetrieb aus unserem Partnernetz. '
               'Ihr Ansprechpartner für das ganze Projekt bleiben wir.'),
@@ -110,8 +110,8 @@ LICHT_ERSETZEN = [
      'Aufmaß und Montage übernimmt ein eingetragener Partnerbetrieb vor Ort.'),
     ('Unser Team in NRW misst auf und montiert bei Ihnen vor Ort.',
      'Aufmaß und Montage übernimmt ein eingetragener Partnerbetrieb vor Ort.'),
-    ('Wir gestalten, klären die Genehmigung und unser Team in NRW montiert bei Ihnen vor Ort.',
-     'Wir gestalten, klären die Genehmigung und koordinieren Bau und Montage mit eingetragenen Partnerbetrieben vor Ort.'),
+    ('Wir gestalten, unterstützen bei der Vorbereitung der Genehmigung und unser Team in NRW montiert bei Ihnen vor Ort.',
+     'Wir gestalten, unterstützen bei der Vorbereitung der Genehmigung und koordinieren Bau und Montage mit eingetragenen Partnerbetrieben vor Ort.'),
     ('Genehmigung geprüft, Montage durch unser Team vor Ort.', 'Genehmigung geprüft, Montage durch eingetragene Partnerbetriebe.'),
     ('Montage und elektrischer Anschluss durch unsere Fachbetriebe,', 'Montage und elektrischer Anschluss durch eingetragene Partnerbetriebe,'),
 ]

@@ -2,18 +2,41 @@
  "nr": "AN-2026-0000",
  "datum": "01.01.2026",
  "gueltig": "15.01.2026",
- "titel": "Firmenschild Acrylglas",
- "untertitel": "Beispielkunde GmbH",
- "kunde": "Beispielkunde GmbH",
- "ort": "Berlin · Eingangsbereich",
+ "titel": "Türschild Acrylglas",
+ "untertitel": "Maria Mustermann",
+ "kunde": "Maria Mustermann (privat)",
+ "ort": "Berlin · Wohnungseingang (Beispiel)",
  "masse": "600 × 400 mm (Breite × Höhe)",
  "box_titel": "Ihr Schild",
- "box_text": "Beispieltext: Acrylglasschild mit Digitaldruck, Abstandshalter Edelstahl.",
+ "box_text": "Beispieltext: Acrylglasschild mit Digitaldruck, Abstandshalter Edelstahl, für den privaten Eingangsbereich.",
  "positionen": [
-  ["Gestaltung & Reinzeichnung", "Aufbereitung Ihres Logos\nFreigabe vor Produktion", "60"],
-  ["Acrylglasschild 8 mm", "Digitaldruck rückseitig, 600 × 400 mm\n4 Abstandshalter Edelstahl", "240"],
-  ["Montage Berlin", "inkl. Anfahrt", "90"]
+  [
+   "Gestaltung & Reinzeichnung",
+   "Aufbereitung Ihres Logos\nFreigabe vor Produktion",
+   "60"
+  ],
+  [
+   "Acrylglasschild 8 mm",
+   "Digitaldruck rückseitig, 600 × 400 mm\n4 Abstandshalter Edelstahl",
+   "240"
+  ],
+  [
+   "Montage Berlin",
+   "inkl. Anfahrt",
+   "90"
+  ]
  ],
- "anzahlung": 60,
- "summe_zusatz": "inkl. Montage in Berlin"
+ "summe_zusatz": "inkl. Montage in Berlin",
+ "vertragsart": "werk",
+ "ausfuehrung": "Montage innerhalb von 3 Wochen nach Ihrer Annahme; den genauen Montagetermin nennen wir in der Vertragsbestätigung.",
+ "zahlungsplan": [
+  [
+   "Abschlag für die gefertigte und gelieferte Leistung (Wert der erbrachten Leistung, § 632a BGB)",
+   50
+  ],
+  [
+   "Restbetrag nach Montage und Abnahme",
+   50
+  ]
+ ]
 }

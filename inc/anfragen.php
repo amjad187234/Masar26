@@ -573,27 +573,16 @@ function anf_kurz(string $s, int $n): string
 }
 
 /**
- * Ort für Telegram-Hinweise – nie Freitext (Straße, Namen): nur bekannte Städte aus ANF_ORTE,
- * sonst der PLZ-Bereich (z. B. „PLZ 157xx“) oder die Region, sonst „Ort siehe Übersicht“.
+ * Ort für Telegram-Hinweise – nie Freitext (Straße, Namen, Stadt, PLZ):
+ * nur die Region (Berlin, Brandenburg, NRW, Hamburg), sonst „Ort siehe Übersicht“.
  * Die vollständige Angabe bleibt in der Datenbank (Übersicht /admin/anfragen.php).
  */
 function anf_ort_oeffentlich(array $r, bool $mitRegion = true): string
 {
-    $bekannt = anf_bekannte_orte();
-    $stadt = (string) ($r['stadt'] ?? '');
+    // Datensparsam (Inhaber, 15.12.2026): in Telegram-Hinweisen nur die Region, nie Stadt, Straße oder PLZ-Bereich.
     $region = (string) ($r['region'] ?? '');
-    if (!isset(ANF_REGIONEN[$region])) $region = 'Sonstige';
-    if (isset($bekannt[$stadt])) {
-        $ort = $stadt;
-    } elseif (preg_match('/\b(\d{3})\d{2}\b/', $stadt . ' ' . (string) ($r['ort'] ?? ''), $m)) {
-        $ort = 'PLZ ' . $m[1] . 'xx';
-    } elseif ($region !== 'Sonstige') {
-        return $region;
-    } else {
-        return 'Ort siehe Übersicht';
-    }
-    if ($mitRegion && $region !== 'Sonstige' && $region !== $ort) $ort .= ' (' . $region . ')';
-    return $ort;
+    if (isset(ANF_REGIONEN[$region]) && $region !== 'Sonstige') return $region;
+    return 'Ort siehe Übersicht';
 }
 
 /** Leistung für Telegram-Hinweise: ohne E-Mail-Adressen, Internetadressen und Telefonnummern, kurz. */
@@ -974,13 +963,9 @@ function anf_telegram(string $nr, string $leistung, string $ort, string $quelle)
     $token = (string) ($k['telegram_token'] ?? '');
     $chat  = (string) ($k['telegram_chat'] ?? '');
     if ($token === '' || $chat === '') return false;
-    // nur bekannte Orte bzw. Region, nie Freitext (Datenschutz)
-    [$stadt, $region] = anf_stadt($ort);
-    $ort = $ort !== '' ? anf_ort_oeffentlich(['stadt' => $stadt, 'region' => $region, 'ort' => $ort]) : '';
-    $text = "🔔 Neue Anfrage {$nr}" . ($ort !== '' ? ' · 📍 ' . $ort : '') . "\n"
-          . ($leistung !== '' ? "Leistung: " . anf_leistung_oeffentlich($leistung) . "\n" : '')
-          . "Über: {$quelle}\n"
-          . "https://masar-werbeagentur.de/admin/anfragen.php?nr=" . rawurlencode($nr);
+    // Datensparsam (Inhaber, 15.12.2026): allgemeine Meldung ohne Anfragenummer, Leistung, Ort oder Quelle.
+    $text = "🔔 Neue Anfrage eingegangen\n"
+          . "Details in der Übersicht: https://masar-werbeagentur.de/admin/anfragen.php";
     return anf_telegram_senden($token, $chat, $text);
 }
 

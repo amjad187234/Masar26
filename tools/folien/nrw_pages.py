@@ -17,7 +17,7 @@ def ref(name, alt, cap, top=False):
     return ('/' + f, w, h, alt, cap, top)
 
 BAUO = '''<p><strong>Genehmigung in NRW:</strong> Werbeanlagen mit einer Ansichtsfläche bis 1&nbsp;m² sind nach § 62 Abs. 1 Nr. 12 BauO NRW in der Regel verfahrensfrei; mehrere gleichzeitig sichtbare Anlagen werden dabei zusammengerechnet. Größere Anlagen brauchen meist eine Baugenehmigung. Verfahrensfrei heißt aber nicht regelfrei: Örtliche Werbeanlagensatzungen, Bebauungspläne und Denkmalschutz gelten trotzdem – in vielen Innenstädten, etwa in Altstadtbereichen, sind Größe, Farbe oder Leuchtwirkung vorgeschrieben.</p>
-<p><strong>Wir klären das vorher:</strong> Bevor Sie ein Angebot unterschreiben, prüfen wir, was an Ihrer Fassade erlaubt ist, und sagen Ihnen, ob ein Antrag nötig ist. Ragt ein Schild in den Gehweg (Ausleger), kann zusätzlich eine Sondernutzungserlaubnis der Stadt nötig sein.</p>
+<p><strong>Wir bereiten das vorher vor:</strong> Bevor Sie ein Angebot unterschreiben, stellen wir zusammen, was an Ihrer Fassade zu beachten ist, und nennen Ihnen, ob ein Antrag nötig sein kann. Verbindlich entscheidet die Behörde; Rechtsberatung leisten wir nicht. Ragt ein Schild in den Gehweg (Ausleger), kann zusätzlich eine Sondernutzungserlaubnis der Stadt nötig sein.</p>
 <p style="font-size:13px;">Quelle: <a href="https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/stadtplanungs-und-bauordnungsamt/downloads/bauordnung/infoblaetter/infoblatt_werbeanlagen.pdf" target="_blank" rel="noopener noreferrer">Stadt Dortmund – Infoblatt Werbeanlagen</a>. Allgemeine Hinweise, keine Rechtsberatung; maßgeblich ist die Auskunft der örtlichen Bauaufsicht.</p>'''
 
 

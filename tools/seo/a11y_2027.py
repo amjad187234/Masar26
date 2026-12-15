@@ -42,8 +42,8 @@ def css_block():
 
 # Skripte mit Änderungen für Barrierefreiheit (Dezember 2026, Schlüssel a11y_perf) → Mindestversion
 SKRIPTE = {
-    'app.js': 4, 'fertig.js': 4, 'cookie-consent.js': 5, 'assistent.js': 16, 'termin.js': 13, 'status.js': 9,
-    'genehmigung.js': 3, 'ki-demo.js': 6, 'konfigurator.js': 4, 'druckcheck.js': 4, 'form-guard.js': 4,
+    'app.js': 4, 'fertig.js': 4, 'cookie-consent.js': 5, 'assistent.js': 17, 'termin.js': 13, 'status.js': 9,
+    'genehmigung.js': 4, 'ki-demo.js': 8, 'konfigurator.js': 4, 'druckcheck.js': 4, 'form-guard.js': 4,
     'fab-offset.js': 3,
 }
 SKRIPT_RE = re.compile(r'(<script\b[^>]*\bsrc="/(' + '|'.join(re.escape(k) for k in SKRIPTE) + r')\?v=)(\d+)(")')

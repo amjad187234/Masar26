@@ -80,13 +80,10 @@ function sek_senden(string $html, ?array $tasten = null, ?string $chat = null): 
     return !empty($r['ok']);
 }
 
-function sek_tasten(string $nr): array
+function sek_tasten(string $nr = ''): array
 {
-    return [
-        [['text' => '📞 تواصلنا', 'callback_data' => "st|$nr|kontakt"], ['text' => '📄 انبعت عرض', 'callback_data' => "st|$nr|angebot"]],
-        [['text' => '✅ صار شغل', 'callback_data' => "st|$nr|auftrag"], ['text' => '❌ ما صار', 'callback_data' => "st|$nr|verloren"]],
-        [['text' => '🔗 افتح الطلب', 'url' => SEK_ADMIN . '?nr=' . rawurlencode($nr)]],
-    ];
+    // Datensparsam (Inhaber, 15.12.2026): kein Hinweis auf eine einzelne Anfrage – nur der Link zur Übersicht.
+    return [[['text' => '🔗 افتح لوحة الطلبات', 'url' => SEK_ADMIN]]];
 }
 
 function sek_wann(int $ts): string
@@ -108,40 +105,26 @@ function sek_ort(array $r, bool $mitRegion = false): string
     return anf_ort_oeffentlich($r, $mitRegion);
 }
 
-/** Kurzzeile einer Anfrage ohne personenbezogene Daten */
+/** Kurzzeile: bewusst ohne Anfragenummer und ohne Angaben zur einzelnen Anfrage (nur Alter) */
 function sek_zeile(array $r): string
 {
-    return '<b>' . sek_e((string) $r['nr']) . '</b> · ' . sek_e(anf_leistung_oeffentlich((string) $r['leistung'], 50))
-         . ' · 📍 ' . sek_e(sek_ort($r));
+    return 'طلب';
 }
 
 /** Benachrichtigung bei neuer Anfrage bzw. neuem Termin */
 function sek_neue_anfrage(string $nr): bool
 {
     $db = anf_db(); if (!$db) return false;
-    $st = $db->prepare('SELECT * FROM anfragen WHERE nr = ?'); $st->execute([$nr]); $r = $st->fetch();
+    $st = $db->prepare('SELECT termin FROM anfragen WHERE nr = ?'); $st->execute([$nr]); $r = $st->fetch();
     if (!$r) return false;
-    $ort = sek_ort($r, true);
+    // Allgemeine Meldung ohne Anfragenummer und ohne Angaben zur einzelnen Anfrage; Details nur in der Übersicht.
     if (!empty($r['termin'])) {
-        $t = "📅 <b>موعد استشارة جديد</b>\n"
-           . '🗓 ' . sek_e(sek_wann((int) $r['termin'])) . ' (' . (int) $r['termin_dauer'] . " د)\n"
-           . '☎️ ' . sek_e((string) $r['termin_art']) . ' · 🗣 ' . sek_e((string) $r['sprache']) . "\n"
-           . '📍 ' . sek_e($ort) . "\n"
-           . '🔢 ' . sek_e($nr) . "\n\n"
-           . '<i>بذكّرك قبل الموعد بنص ساعة.</i>';
+        $t = "📅 <b>موعد استشارة جديد انحجز</b>\n<i>التفاصيل بلوحة الطلبات. بذكّرك قبل الموعد بنص ساعة.</i>";
     } else {
         $offen = (int) $db->query("SELECT COUNT(*) FROM anfragen WHERE status = 'neu'")->fetchColumn();
-        $reg = count(anf_regionen_von($r)) > 1 ? anf_regionen_oeffentlich($r) : '';   // nur Regionen/bekannte Städte, nie Freitext
-        $ein = (string) ($r['einstieg'] ?? '');
-        $t = "🔔 <b>طلب جديد</b> " . sek_e($nr) . "\n"
-           . '🛠 ' . sek_e(anf_leistung_oeffentlich((string) $r['leistung'])) . "\n"
-           . '📍 ' . sek_e($ort) . "\n"
-           . ($reg !== '' ? '🗺 كل المناطق: ' . sek_e($reg) . "\n" : '')
-           . ($ein !== '' && isset(SEK_EINSTIEG_AR[$ein]) ? '🧭 المدخل: ' . sek_e(SEK_EINSTIEG_AR[$ein]) . "\n" : '')
-           . '📥 عن طريق: ' . sek_e((string) $r['quelle']) . "\n\n"
-           . '<i>' . ($offen > 1 ? "عندك $offen طلبات ما انرد عليها. " : '') . 'يلي بيرد بأول ساعة غالباً بياخد الشغل.</i>';
+        $t = "🔔 <b>وصل طلب جديد</b>\n<i>" . ($offen > 1 ? "عندك $offen طلبات ما انرد عليها. " : '') . 'التفاصيل بلوحة الطلبات.</i>';
     }
-    return sek_senden($t, sek_tasten($nr));
+    return sek_senden($t, sek_tasten());
 }
 
 /** Status setzen (Tasten in Telegram oder Übersicht); erste Reaktion merken */
@@ -166,12 +149,11 @@ function sek_termine(int $von, int $bis): array
 function sek_termin_liste(array $rows): string
 {
     if (!$rows) return "ما في مواعيد.\n";
-    $t = '';
-    foreach ($rows as $r) $t .= '• <b>' . date('H:i', (int) $r['termin']) . '</b> ' . sek_e((string) $r['termin_art']) . ' · ' . sek_e((string) $r['sprache']) . ' · 📍 ' . sek_e(sek_ort($r)) . ' · ' . sek_e((string) $r['nr']) . "\n";
-    return $t;
+    $zeiten = array_map(static fn($r) => date('H:i', (int) $r['termin']), $rows);
+    return '• ' . count($rows) . ' — ' . implode(' · ', $zeiten) . "\n";
 }
 
-/** Was muss heute erledigt werden? (unbeantwortet, nachfassen) */
+/** Was muss heute erledigt werden? (nur Zahlen, keine Anfragenummern oder Angaben zu einzelnen Anfragen) */
 function sek_aufgaben(): string
 {
     $db = anf_db(); if (!$db) return '';
@@ -180,33 +162,19 @@ function sek_aufgaben(): string
     $neuStd = sek_schwelle('erinnerung_neu_stunden', 24, 1, 336);
     $angTage = sek_schwelle('erinnerung_angebot_tage', 3, 1, 60);
     $konTage = sek_schwelle('erinnerung_kontakt_tage', 2, 1, 60);
-    $neu = $db->query("SELECT * FROM anfragen WHERE status = 'neu' AND termin IS NULL ORDER BY erstellt")->fetchAll();
+    $neu = $db->query("SELECT erstellt FROM anfragen WHERE status = 'neu' AND termin IS NULL")->fetchAll();
     $alt = array_filter($neu, static fn($r) => $jetzt - (int) $r['erstellt'] > $neuStd * 3600);
-    if ($neu) {
-        $t .= "\n📥 <b>طلبات ما انرد عليها (" . count($neu) . "):</b>\n";
-        foreach (array_slice($neu, 0, 8) as $r) $t .= '• ' . sek_zeile($r) . ' · من ' . sek_alter((int) $r['erstellt']) . ($jetzt - (int) $r['erstellt'] > $neuStd * 3600 ? ' ⚠️' : '') . "\n";
-    }
+    if ($neu) $t .= "\n📥 طلبات ما انرد عليها: <b>" . count($neu) . "</b>\n";
     // Zahlen direkt einsetzen (int): ein gebundener Parameter wäre Text, und SQLite wertet „Zahl < Text“ immer als wahr
-    $ang = $db->query("SELECT * FROM anfragen WHERE status = 'angebot' AND geaendert < " . (int) ($jetzt - $angTage * 86400) . ' ORDER BY geaendert')->fetchAll();
-    if ($ang) {
-        $t .= "\n📄 <b>عروض ناطرة جواب الزبون (أكتر من $angTage أيام بدون رد):</b>\n";
-        foreach (array_slice($ang, 0, 8) as $r) $t .= '• ' . sek_zeile($r) . ' · من ' . sek_alter((int) $r['geaendert']) . "\n";
-        $t .= "<i>نصيحة: رسالة قصيرة \"هل عندك أسئلة عن العرض؟\" بترجّع كتير زباين.</i>\n";
-    }
-    $kon = $db->query("SELECT * FROM anfragen WHERE status = 'kontakt' AND termin IS NULL AND geaendert < " . (int) ($jetzt - $konTage * 86400) . ' ORDER BY geaendert')->fetchAll();
-    if ($kon) {
-        $t .= "\n📞 <b>تواصلت معهم بس ما انبعت عرض لسا (أكتر من $konTage أيام):</b>\n";
-        foreach (array_slice($kon, 0, 8) as $r) $t .= '• ' . sek_zeile($r) . "\n";
-    }
-    // Terminwünsche der Kunden (verschieben/absagen über status.html), die noch nicht bearbeitet sind
-    $tw = $db->query("SELECT * FROM anfragen WHERE COALESCE(termin_wunsch, '') <> '' AND status NOT IN ('verloren', 'erledigt') ORDER BY termin_wunsch_zeit")->fetchAll();
-    if ($tw) {
-        $t .= "\n🔁 <b>زباين طلبو تأجيل أو إلغاء موعد (" . count($tw) . "):</b>\n";
-        foreach (array_slice($tw, 0, 8) as $r) $t .= '• <b>' . sek_e((string) $r['nr']) . '</b> · ' . ((string) $r['termin_wunsch'] === 'absagen' ? 'إلغاء' : 'تأجيل')
-            . (!empty($r['termin']) ? ' · 🗓 ' . sek_e(sek_wann((int) $r['termin'])) : '') . "\n";
-    }
+    $ang = (int) $db->query("SELECT COUNT(*) FROM anfragen WHERE status = 'angebot' AND geaendert < " . (int) ($jetzt - $angTage * 86400))->fetchColumn();
+    if ($ang) $t .= "📄 عروض ناطرة جواب الزبون (أكتر من $angTage أيام): <b>$ang</b>\n";
+    $kon = (int) $db->query("SELECT COUNT(*) FROM anfragen WHERE status = 'kontakt' AND termin IS NULL AND geaendert < " . (int) ($jetzt - $konTage * 86400))->fetchColumn();
+    if ($kon) $t .= "📞 تواصلت معهم بس ما انبعت عرض (أكتر من $konTage أيام): <b>$kon</b>\n";
+    $tw = (int) $db->query("SELECT COUNT(*) FROM anfragen WHERE COALESCE(termin_wunsch, '') <> '' AND status NOT IN ('verloren', 'erledigt')")->fetchColumn();
+    if ($tw) $t .= "🔁 طلبات تأجيل أو إلغاء موعد: <b>$tw</b>\n";
     $t .= sek_fristen();
-    if ($alt) $t .= "\n⚠️ <b>" . count($alt) . "</b> طلب عمرو أكتر من $neuStd ساعة بدون رد – هدول أهم شي اليوم.\n";
+    if ($alt) $t .= "⚠️ <b>" . count($alt) . "</b> طلب عمرو أكتر من $neuStd ساعة بدون رد.\n";
+    if ($t !== '') $t .= "<i>التفاصيل بلوحة الطلبات.</i>\n";
     return $t;
 }
 
@@ -232,24 +200,15 @@ function sek_fristen(): string
     } catch (Throwable $e) { error_log('Sekretär Fristen: ' . $e->getMessage()); return ''; }
     $t = '';
     if ($rows) {
-        $t .= "\n⏳ <b>مواعيد نهائية للمشاريع (لـ $tage أيام):</b>\n";
-        foreach (array_slice($rows, 0, 8) as $r) {
-            $f = (int) $r['frist'];
-            $t .= '• ' . ($r['nr'] ? '<b>' . sek_e((string) $r['nr']) . '</b> · ' : '') . sek_e(SEK_TAGE[(int) date('N', $f)] . ' ' . date('d.m.', $f))
-                . ($f < time() ? ' ⚠️ فات' : '') . ((string) $r['sp'] !== '' ? ' · ' . sek_e(anf_leistung_oeffentlich((string) $r['sp'], 30)) : '') . "\n";
-        }
+        $faellig = count(array_filter($rows, static fn($r) => (int) $r['frist'] < time()));
+        $t .= "⏳ مشاريع إلها موعد نهائي خلال $tage أيام: <b>" . count($rows) . "</b>" . ($faellig ? " (منهم فات الموعد: $faellig)" : '') . "\n";
     }
-    // „Wartet auf Kunde“ (Projektverwaltung): ausstehende Antworten der Kunden
+    // „Wartet auf Kunde“ (Projektverwaltung): nur die Anzahl
     if (in_array('warte_auf_kunde', $sp, true)) {
         try {
-            $seit = in_array('warte_seit', $sp, true) ? 'p.warte_seit' : 'NULL';
-            $warte = $db->query("SELECT a.nr AS nr, $seit AS seit FROM projekt p LEFT JOIN anfragen a ON (p.anfrage_id = a.id OR p.anfrage_id = a.nr)
-                                 WHERE p.warte_auf_kunde = 1 AND LOWER(COALESCE($status, '')) NOT IN ('abgeschlossen', 'storniert') ORDER BY $seit LIMIT 20")->fetchAll();
-        } catch (Throwable $e) { $warte = []; }
-        if ($warte) {
-            $t .= "\n⏸ <b>مشاريع ناطرة رد الزبون (" . count($warte) . "):</b>\n";
-            foreach (array_slice($warte, 0, 8) as $r) $t .= '• ' . ($r['nr'] ? '<b>' . sek_e((string) $r['nr']) . '</b>' : 'مشروع') . (!empty($r['seit']) ? ' · من ' . sek_alter((int) $r['seit']) : '') . "\n";
-        }
+            $warte = (int) $db->query("SELECT COUNT(*) FROM projekt p WHERE p.warte_auf_kunde = 1 AND LOWER(COALESCE($status, '')) NOT IN ('abgeschlossen', 'storniert')")->fetchColumn();
+        } catch (Throwable $e) { $warte = 0; }
+        if ($warte) $t .= "⏸ مشاريع ناطرة رد الزبون: <b>$warte</b>\n";
     }
     return $t;
 }
@@ -354,13 +313,13 @@ function sek_dauer(int $s): string
 function sek_hilfe(): string
 {
     return "🤖 <b>أنا سكرتيرك بمصار.</b> شو بعمل:\n"
-         . "• ببعتلك كل طلب أو موعد جديد، وتحتو أزرار لتغيّر حالتو.\n"
+         . "• ببعتلك إشعار عام لكل طلب أو موعد جديد، مع رابط للوحة الطلبات (بدون أرقام أو تفاصيل).\n"
          . "• بذكّرك قبل كل موعد بنص ساعة، وببعت للزبون إيميل تذكير قبل يوم.\n"
          . "• كل يوم الساعة 8 الصبح ببعتلك تقرير اليوم، وفيه تذكير بالطلبات يلي ما انرد عليها، بالعروض يلي ناطرة جواب، بطلبات تأجيل المواعيد وبالمواعيد النهائية للمشاريع.\n"
          . "• كل يوم اثنين ببعتلك تقرير الأسبوع مع اقتراحات، وعدد الطلبات حسب المنطقة والمدخل وكيف عرفو فينا.\n\n"
          . "<b>الأوامر:</b>\n"
          . "/heute – مواعيد ومهام اليوم\n/morgen – مواعيد بكرا\n/termine – مواعيد 7 أيام\n/offen – الطلبات المفتوحة\n/bericht – تقرير الأسبوع هلأ\n/hilfe – هالرسالة\n\n"
-         . "<i>ما ببعت أسماء ولا أرقام زباين هون (حماية البيانات). التفاصيل بصفحة الطلبات.</i>";
+         . "<i>ما ببعت أسماء ولا أرقام طلبات ولا تفاصيل زباين هون (حماية البيانات). التفاصيل بلوحة الطلبات.</i>";
 }
 
 function sek_befehl(string $cmd): string
@@ -372,7 +331,7 @@ function sek_befehl(string $cmd): string
         case '/termine':
             $rows = sek_termine(time(), $heute + 8 * 86400); if (!$rows) return '📅 ما في مواعيد بالأيام الـ 7 الجاية.';
             $t = "📅 <b>المواعيد الجاية:</b>\n";
-            foreach ($rows as $r) $t .= '• ' . sek_e(sek_wann((int) $r['termin'])) . ' · ' . sek_e((string) $r['termin_art']) . ' · ' . sek_e((string) $r['sprache']) . ' · 📍 ' . sek_e(sek_ort($r)) . "\n";
+            foreach ($rows as $r) $t .= '• ' . sek_e(sek_wann((int) $r['termin'])) . "\n";
             return $t;
         case '/offen':   $a = sek_aufgaben(); return $a !== '' ? '📋 <b>الشغل المفتوح</b>' . $a : '🎉 ما في شي مفتوح. كل الطلبات انرد عليها.';
         case '/bericht': return sek_wochenbericht(true);
@@ -406,9 +365,8 @@ function sek_cron(): array
     // 1) Erinnerung 30 Min. vor dem Termin
     foreach (sek_termine($jetzt, $jetzt + 35 * 60) as $r) {
         if ($tg && sek_einmal('erinnerung:' . $r['nr'], static fn() => sek_senden("⏰ <b>بعد " . max(1, intdiv((int) $r['termin'] - $jetzt, 60)) . " دقيقة عندك موعد</b>\n"
-                . '🗓 ' . date('H:i', (int) $r['termin']) . ' · ' . sek_e((string) $r['termin_art']) . ' · 🗣 ' . sek_e((string) $r['sprache']) . "\n📍 " . sek_e(sek_ort($r)) . "\n"
-                . "<i>الرقم والتفاصيل بصفحة الطلب.</i>", [[['text' => '🔗 افتح الموعد', 'url' => SEK_ADMIN . '?nr=' . rawurlencode((string) $r['nr'])]]]))) {
-            $log[] = 'Erinnerung ' . $r['nr'];
+                . "<i>التفاصيل بلوحة الطلبات.</i>", sek_tasten()))) {
+            $log[] = 'Erinnerung';
         }
     }
 
@@ -425,7 +383,7 @@ function sek_cron(): array
                 . "Falls etwas dazwischenkommt, können Sie den Termin hier verschieben oder absagen: " . anf_status_link((string) $r['nr']) . "\n"
                 . "Oder antworten Sie einfach auf diese E-Mail bzw. schreiben Sie uns per WhatsApp: https://wa.me/491785143918\n\n"
                 , '', true))) {
-            $log[] = 'Kundenmail ' . $r['nr'];
+            $log[] = 'Kundenmail';
         }
     }
 
@@ -433,9 +391,8 @@ function sek_cron(): array
     // Zahlen direkt einsetzen (int): ein gebundener Parameter wäre Text, und SQLite wertet „Zahl < Text“ immer als wahr
     $st = $db->query("SELECT * FROM anfragen WHERE termin IS NOT NULL AND status = 'neu' AND termin + 60 * COALESCE(termin_dauer, 30) + 3600 < " . (int) $jetzt . " AND termin > " . (int) ($jetzt - 2 * 86400));
     foreach ($st->fetchAll() as $r) {
-        if ($tg && sek_einmal('nachher:' . $r['nr'], static fn() => sek_senden("📝 <b>كيف كان الموعد؟</b>\n" . sek_e(sek_wann((int) $r['termin'])) . ' · ' . sek_e((string) $r['termin_art']) . ' · 📍 ' . sek_e(sek_ort($r)) . ' · ' . sek_e((string) $r['nr'])
-                . "\n\n<i>اختار شو صار، هيك بيضل التقرير مزبوط وبذكّرك تتابع.</i>", sek_tasten((string) $r['nr'])))) {
-            $log[] = 'Nachfrage ' . $r['nr'];
+        if ($tg && sek_einmal('nachher:' . $r['nr'], static fn() => sek_senden("📝 <b>كيف كان الموعد؟</b>\n<i>حدّث الحالة بلوحة الطلبات، هيك بيضل التقرير مزبوط وبذكّرك تتابع.</i>", sek_tasten()))) {
+            $log[] = 'Nachfrage';
         }
     }
 

@@ -57,6 +57,7 @@ t('PLZ 13349 → Berlin', anf_stadt('13349'), ['Berlin', 'Berlin']);
 t('PLZ 20095 → Hamburg', anf_stadt('20095'), ['Hamburg', 'Hamburg']);
 t('PLZ 50667 → NRW', anf_stadt('50667'), ['PLZ 50667', 'NRW']);
 t('PLZ 14467 → Brandenburg', anf_stadt('14467'), ['PLZ 14467', 'Brandenburg']);
+t('Telegram-Ort: nur die Region, nie Stadt oder PLZ', [anf_ort_oeffentlich(['stadt' => 'Berlin', 'region' => 'Berlin', 'ort' => '13349 Bristolstraße']), anf_ort_oeffentlich(['stadt' => 'Köln', 'region' => 'NRW']), anf_ort_oeffentlich(['stadt' => '', 'region' => 'Sonstige'])], ['Berlin', 'NRW', 'Ort siehe Übersicht']);
 t('Leerer Ort ohne Seite → Ohne Ort/Sonstige', anf_stadt(''), ['Ohne Ort', 'Sonstige']);
 t('Leerer Ort von NRW-Stadtseite → Stadt der Seite', anf_stadt('', $S . '/leuchtreklame-koeln.html'), ['Köln', 'NRW']);
 t('Berlin-Wedding → Berlin', anf_stadt('Berlin-Wedding'), ['Berlin', 'Berlin']);
@@ -102,6 +103,11 @@ $nr = anf_speichern(['name' => 'Test Person', 'telefon' => '0176 0000001', 'ort'
     'quelle_kunde' => 'google'], $token);
 t('anf_speichern: Nummer ANF-JJJJ-NNNN', (bool) preg_match('/^ANF-\d{4}-\d{4,7}$/', $nr), true);
 t('anf_speichern: Schlüssel zurückgegeben', (bool) preg_match('/^[a-f0-9]{40}$/', (string) $token), true);
+// Telegram (Inhaber, 15.12.2026): allgemeine Meldungen ohne Anfragenummer und ohne Kundendetails
+require_once $root . '/inc/sekretaer.php';
+$tgt = sek_aufgaben() . sek_fristen() . sek_termin_liste([['termin' => time() + 3600]]) . implode(' ', array_map(static fn($x) => json_encode($x), sek_tasten($nr)));
+t('Telegram: keine Anfragenummer in Aufgaben/Terminen/Tasten', str_contains($tgt, 'ANF-') || str_contains($tgt, $nr), false);
+t('Telegram: keine Leistung, Stadt oder Name aus der Anfrage', str_contains($tgt, 'Schild (Test)') || str_contains($tgt, 'Köln') || str_contains($tgt, 'Test Person'), false);
 $r = $db->query('SELECT * FROM anfragen WHERE nr = ' . $db->quote($nr))->fetch();
 t('Gespeichert ist nur der Hashwert', $r['status_token_hash'], anf_token_hash((string) $token));
 $klar = false; foreach ($r as $v) if (is_string($v) && $token !== '' && str_contains($v, (string) $token)) $klar = true;

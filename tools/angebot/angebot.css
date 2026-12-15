@@ -90,3 +90,5 @@ h2{font:600 9.2pt 'Barlow',sans-serif;color:#2bb39f;text-transform:uppercase;let
 .kband small{display:block;font-weight:600;font-size:7.6pt;text-transform:uppercase;letter-spacing:.4px;color:var(--teal)}
 .kband b{font:300 19pt/1.15 'Barlow',sans-serif}
 .kband .kr{text-align:right;font-size:8.6pt;line-height:1.5}
+
+.agbanl{padding:7.5mm 11mm 6mm;font-size:6.4pt;line-height:1.3}.agbanl .agbcols{column-count:2;column-gap:6mm}.agbanl p{margin:0 0 1mm}.agbanl .li{margin-left:2mm}.agbanl .ah2{font:700 7.2pt 'Barlow',sans-serif;color:#132e50;margin:2mm 0 .8mm;break-after:avoid}.agbanl .ah3{font:700 6.8pt 'Barlow',sans-serif;margin:1.2mm 0 .5mm;break-after:avoid}

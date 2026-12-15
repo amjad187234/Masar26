@@ -1,0 +1,6 @@
+# Amtliche Quellen der Verbraucherunterlagen (abgeglichen 15.12.2026)
+
+- **Widerrufsbelehrung:** Anlage 1 zu Art. 246a § 1 Abs. 2 S. 2 EGBGB (BGBl. I 2013, S. 3663–3664, Gestaltungshinweise 1–6) – `widerruf.py`, Wort für Wort mit dem Abruf des Inhabers von gesetze-im-internet.de abgeglichen; Platzhalter siehe Kopf von `widerruf.py`.
+- **Muster-Widerrufsformular:** Anlage 2 (BGBl. I 2013, S. 3665) – unveränderter Wortlaut, ein Formular für alle Vertragsarten.
+- **Gewährleistungsmitteilung:** Durchführungsverordnung (EU) 2025/1960, Anhang I, deutsche Fassung (ABl. L vom 2.10.2025, gilt ab 27.09.2026). `gewaehrleistung_mitteilung.pdf` enthält die farbige Mitteilung unverändert (Grafik aus dem Amtsblatt, nicht editiert), A4 (Mindestgröße A4); ohne Online-Benutzeroberfläche darf sie farbig (CMYK) oder schwarz-weiß sein. Bei B2C-Warenangeboten wird sie als Anhang `Gesetzliche-Gewaehrleistung.pdf` zur E-Mail kopiert und im Begleittext genannt. Bei Verträgen über eine Online-Benutzeroberfläche wäre sie farbig (RGB) zu zeigen – nicht Masars Weg.
+- Offen für den Anwalt: Werkverträge mit Montage nach dem Muster für Dienstleistungen (Hinweise 1 a und 6); Hinweis 3 (Online-Widerrufsfunktion) entfällt, weil kein Vertragsschluss über eine Online-Benutzeroberfläche stattfindet.

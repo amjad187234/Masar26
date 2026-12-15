@@ -55,7 +55,7 @@ for k, c in C.items():
      title=f'Leuchtreklame {n}: Leuchtbuchstaben & Leuchtkästen | Masar',
      desc=f'Leuchtreklame in {n}: LED-Leuchtbuchstaben ab 179 € netto, Leuchtkästen und Ausleger – Genehmigung geprüft, Montage durch eingetragene Partnerbetriebe.',
      schema_name=f'Leuchtreklame in {n}', badge=f'Leuchtreklame · {n}', h1=f'Leuchtreklame <em>{n}</em>',
-     sub=f'Leuchtbuchstaben, Leuchtkästen und Ausleger für Läden, Praxen und Restaurants in {n} – von {c["lagen"]} bis {c["veedel"]}. Wir gestalten, klären die Genehmigung und koordinieren Bau und Montage mit eingetragenen Partnerbetrieben vor Ort.',
+     sub=f'Leuchtbuchstaben, Leuchtkästen und Ausleger für Läden, Praxen und Restaurants in {n} – von {c["lagen"]} bis {c["veedel"]}. Wir gestalten, unterstützen bei der Vorbereitung der Genehmigung und koordinieren Bau und Montage mit eingetragenen Partnerbetrieben vor Ort.',
      trust=f'LED-Leuchtbuchstaben ab 179 € / Buchstabe netto · Montage in {n}',
      wa=f'Hallo, ich interessiere mich für eine Leuchtreklame in {n}. Ich schicke Ihnen ein Foto der Fassade.',
      angles_h2=f'Sichtbar in {n} – <em>auch am Abend</em>',

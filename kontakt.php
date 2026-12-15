@@ -329,8 +329,8 @@ if ($erfolg && $email !== '') {
             . "vielen Dank für Ihre Anfrage – sie ist bei uns angekommen"
             . ($anfrage_nr !== '' ? " (Anfragenummer {$anfrage_nr})" : '') . ". Wir melden uns "
             . "innerhalb von 24 Stunden bei Ihnen, an Werktagen meist schneller.\n\n"
-            . "Ihre Anfrage ist kostenlos und unverbindlich. Ein Vertrag kommt erst mit unserer schriftlichen "
-            . "Auftragsbestätigung oder mit Beginn der Leistung zustande.\n\n"
+            . "Ihre Anfrage ist kostenlos und unverbindlich. Ein Vertrag kommt erst zustande, wenn Sie unser "
+            . "schriftliches Angebot annehmen.\n\n"
             . ($anfrage_nr !== '' ? "Den Stand Ihrer Anfrage sehen Sie über Ihren persönlichen Link (6 Monate gültig):\n" . anf_status_link($anfrage_nr, $anfrage_token) . "\n(Bitte nicht weitergeben. Alternativ mit Anfragenummer und Ihrer Telefonnummer oder E-Mail-Adresse.)\n\n" : '')
             . "Wenn es eilt, erreichen Sie uns telefonisch oder per WhatsApp unter 0178 514 3918.\n\n"
             . "Mit freundlichen Grüßen\n\n"
@@ -344,8 +344,8 @@ if ($erfolg && $email !== '') {
             . '<p style="margin:0 0 14px;">vielen Dank für Ihre Anfrage – sie ist bei uns angekommen'
             . ($anfrage_nr !== '' ? ' (Anfragenummer <strong>' . htmlspecialchars($anfrage_nr, ENT_QUOTES, 'UTF-8') . '</strong>)' : '') . '. '
             . 'Wir melden uns innerhalb von 24 Stunden bei Ihnen, an Werktagen meist schneller.</p>'
-            . '<p style="margin:0 0 14px;">Ihre Anfrage ist kostenlos und unverbindlich. Ein Vertrag kommt erst mit unserer schriftlichen '
-            . 'Auftragsbestätigung oder mit Beginn der Leistung zustande.</p>'
+            . '<p style="margin:0 0 14px;">Ihre Anfrage ist kostenlos und unverbindlich. Ein Vertrag kommt erst zustande, wenn Sie unser '
+            . 'schriftliches Angebot annehmen.</p>'
             . ($anfrage_nr !== '' ? '<p style="margin:0 0 14px;">Den Stand Ihrer Anfrage sehen Sie über Ihren persönlichen Link (6 Monate gültig): <a href="' . htmlspecialchars(anf_status_link($anfrage_nr, $anfrage_token), ENT_QUOTES, 'UTF-8') . '" style="color:#177567;font-weight:bold;">Anfrage-Status ansehen</a> (bitte nicht weitergeben)</p>' : '')
             . '<p style="margin:0 0 14px;">Wenn es eilt, erreichen Sie uns telefonisch oder per WhatsApp unter '
             . '<a href="tel:+491785143918" style="color:#132e50;font-weight:bold;text-decoration:none;">0178 514 3918</a>.</p>'
