@@ -100,6 +100,8 @@ S = {
    'KI-Assistent für Handwerker in Berlin: Anfragen vollständig aufnehmen, Besichtigungen online buchen, Nachricht aufs Handy – das Angebot schreiben Sie.'),
  'ki-fuer-pflegedienste-berlin.html': ('Krankmeldungen digital: KI für Pflegedienste Berlin',
    'Digitaler Assistent für Pflegedienste in Berlin: Krankmeldungen, Angehörigen-Fragen und Neuanfragen per Chat aufnehmen, E-Mails vorsortieren – Sie entscheiden.'),
+ 'website-handwerker-berlin.html': ('Website für Handwerker Berlin: Entwurf vorab | Masar',
+   'Website für Handwerksbetriebe in Berlin: Sie sehen den Entwurf am Rechner und am Handy, bevor gebaut wird – mit Anfrage-Assistent und Projektbildern.'),
  'textildruck-berlin.html': ('Textildruck Berlin: T-Shirts & Hoodies mit Logo | Masar',
    'Textildruck in Berlin für Firmen: T-Shirts, Hoodies, Polos und Taschen mit Logo – Flex- und DTF-Druck ab 5 Stück, Gestaltung inklusive, Versand deutschlandweit.'),
  'foto-video-berlin.html': ('Foto & Video Berlin – Drohne, Produkt- & Food-Fotografie',

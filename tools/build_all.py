@@ -31,6 +31,7 @@ SCHRITTE = [
     ('hamburg', 'gen', 'folien/hamburg_page.py', 'werbeagentur-hamburg.html (aus werbeagentur-nrw.html)'),
     ('ki_pages', 'gen', 'folien/ki_pages.py', 'KI für Arztpraxen / Pflegedienste'),
     ('textil', 'gen', 'folien/textil_page.py', 'textildruck-berlin.html'),
+    ('hw_web', 'gen', 'folien/handwerker_web_page.py', 'website-handwerker-berlin.html'),
     ('store_eroeffnung', 'gen', 'folien/store_eroeffnung_page.py', 'schaufensterfolie-store-eroeffnung.html (aus der Saisonseite)'),
     ('projekt_hamburg', 'gen', 'folien/projekt_hamburg_page.py', 'projekt-schaufensterfolie-hamburg.html (Projektseite, aus der Store-Seite)'),
     ('filialisten', 'gen', 'folien/filialisten_page.py', 'werbeprojekte-filialisten.html (B2B-Seite Filialisten und Marken, aus der Store-Seite)'),
