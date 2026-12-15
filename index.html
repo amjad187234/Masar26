@@ -1367,6 +1367,16 @@ h1,h2,h3,h4{overflow-wrap:break-word;-webkit-hyphens:manual;hyphens:manual}
 .qn-card:hover{border-color:var(--teal)!important;box-shadow:0 12px 28px rgba(19,46,80,.12)!important;transform:translateY(-4px)}
 .qn-name{font-weight:800;font-size:1.02rem;color:var(--navy);text-transform:none}
 .qn-sub{font-size:13px;color:var(--muted);line-height:1.45}
+.qn-card{padding:0!important;overflow:hidden;align-items:stretch!important;text-align:left!important;gap:0!important}
+.qn-bild{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#0f6f78;transition:transform .5s ease}
+.qn-card:hover .qn-bild{transform:scale(1.04)}
+.qn-card{position:relative}.qn-card .qn-bild-wrap{overflow:hidden}
+.qn-text{display:grid;grid-template-columns:auto 1fr;gap:.15rem .75rem;align-items:center;padding:.85rem 1rem 1.05rem}
+.qn-text .qn-icon{grid-row:1/3;width:42px!important;height:42px!important;border-radius:12px!important;margin:0!important}
+.qn-text .qn-icon svg{width:21px!important;height:21px!important}
+.qn-text .qn-name{align-self:end;font-size:1rem}
+.qn-text .qn-sub{align-self:start;text-align:left}
+@media (max-width:700px){.qn-text{grid-template-columns:1fr;padding:.7rem .75rem .85rem}.qn-text .qn-icon{display:none!important}.qn-text .qn-name{font-size:.95rem}}
 #arbeiten .sec-label{display:flex}
 @media (max-width:700px){.hero{padding:calc(var(--nav-h) + 1.4rem) 0 1.6rem!important}.hero-checks-kurz{font-size:14px;gap:.3rem 1rem}.qn-grid{gap:.7rem!important}.qn-card{padding:1rem .6rem .9rem!important}.qn-sub{font-size:12px}}
 </style>
@@ -1559,44 +1569,52 @@ h1,h2,h3,h4{overflow-wrap:break-word;-webkit-hyphens:manual;hyphens:manual}
     <h2 class="qn-label">Was möchten Sie machen lassen?</h2>
     <div class="qn-grid">
       <a href="/leuchtreklame-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span>
+        <img class="qn-bild" src="/leuchtreklamen-540.webp" srcset="/leuchtreklamen-360.webp 360w, /leuchtreklamen-540.webp 540w, /leuchtreklamen-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Leuchtreklame: Neon- und LED-Schilder" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span>
         <span class="qn-name">Leuchtreklame</span>
-        <span class="qn-sub">ab 149 € je Buchstabe <span class="brutto">(177,31&nbsp;€ brutto)</span></span>
+        <span class="qn-sub">ab 149 € je Buchstabe <span class="brutto">(177,31&nbsp;€ brutto)</span></span></span>
       </a>
       <a href="/schilder-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg></span>
+        <img class="qn-bild" src="/schilder-540.webp" srcset="/schilder-360.webp 360w, /schilder-540.webp 540w, /schilder-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Firmen-, Praxis- und Türschilder" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg></span>
         <span class="qn-name">Schilder</span>
-        <span class="qn-sub">ab 45 € <span class="brutto">(53,55&nbsp;€ brutto)</span> · Firmenschild ab 149 € <span class="brutto">(177,31&nbsp;€ brutto)</span></span>
+        <span class="qn-sub">ab 45 € <span class="brutto">(53,55&nbsp;€ brutto)</span> · Firmenschild ab 149 € <span class="brutto">(177,31&nbsp;€ brutto)</span></span></span>
       </a>
       <a href="/schaufensterbeschriftung-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 12h18"/><path d="M12 3v18"/></svg></span>
+        <img class="qn-bild" src="/schaufenster-540.webp" srcset="/schaufenster-360.webp 360w, /schaufenster-540.webp 540w, /schaufenster-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Schaufenster mit Folie, Milchglas und Beschriftung" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 12h18"/><path d="M12 3v18"/></svg></span>
         <span class="qn-name">Schaufenster &amp; Folie</span>
-        <span class="qn-sub">ab 149 € <span class="brutto">(177,31&nbsp;€ brutto)</span> · Sichtschutz ab 190 € <span class="brutto">(226,10&nbsp;€ brutto)</span></span>
+        <span class="qn-sub">ab 149 € <span class="brutto">(177,31&nbsp;€ brutto)</span> · Sichtschutz ab 190 € <span class="brutto">(226,10&nbsp;€ brutto)</span></span></span>
       </a>
       <a href="/fahrzeugbeschriftung-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+        <img class="qn-bild" src="/fahrzeug-540.webp" srcset="/fahrzeug-360.webp 360w, /fahrzeug-540.webp 540w, /fahrzeug-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Transporter mit Fahrzeugbeschriftung" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
         <span class="qn-name">Fahrzeugbeschriftung</span>
-        <span class="qn-sub">ab 290 € <span class="brutto">(345,10&nbsp;€ brutto)</span></span>
+        <span class="qn-sub">ab 290 € <span class="brutto">(345,10&nbsp;€ brutto)</span></span></span>
       </a>
       <a href="/pvc-banner-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg></span>
+        <img class="qn-bild" src="/banner-540.webp" srcset="/banner-360.webp 360w, /banner-540.webp 540w, /banner-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Banner, Plakate und Roll-ups" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg></span>
         <span class="qn-name">Banner &amp; Druck</span>
-        <span class="qn-sub">Banner ab 29 €/m² <span class="brutto">(34,51&nbsp;€ brutto)</span></span>
+        <span class="qn-sub">Banner ab 29 €/m² <span class="brutto">(34,51&nbsp;€ brutto)</span></span></span>
       </a>
       <a href="/messebau-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 21 14 3"/><path d="M20.5 21 10 3"/><path d="M15.5 21 12 15l-3.5 6"/><path d="M2 21h20"/></svg></span>
+        <img class="qn-bild" src="/messebau-540.webp" srcset="/messebau-360.webp 360w, /messebau-540.webp 540w, /messebau-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Messestand mit Roll-ups und Beachflags" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 21 14 3"/><path d="M20.5 21 10 3"/><path d="M15.5 21 12 15l-3.5 6"/><path d="M2 21h20"/></svg></span>
         <span class="qn-name">Messebau</span>
-        <span class="qn-sub">Konzept bis Aufbau</span>
+        <span class="qn-sub">Konzept bis Aufbau</span></span>
       </a>
       <a href="/grafikdesign-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg></span>
+        <img class="qn-bild" src="/grafikdesign-540.webp" srcset="/grafikdesign-360.webp 360w, /grafikdesign-540.webp 540w, /grafikdesign-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Grafikdesign und Logo" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg></span>
         <span class="qn-name">Logo &amp; Design</span>
-        <span class="qn-sub">Logo ab 490 € <span class="brutto">(583,10&nbsp;€ brutto)</span></span>
+        <span class="qn-sub">Logo ab 490 € <span class="brutto">(583,10&nbsp;€ brutto)</span></span></span>
       </a>
       <a href="/webdesign-berlin.html" class="qn-card reveal">
-        <span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+        <img class="qn-bild" src="/webdesign-540.webp" srcset="/webdesign-360.webp 360w, /webdesign-540.webp 540w, /webdesign-720.webp 720w" sizes="(max-width:700px) 46vw, 290px" width="540" height="675" alt="Website und Social Media" loading="lazy" decoding="async">
+        <span class="qn-text"><span class="qn-icon"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
         <span class="qn-name">Website &amp; Social Media</span>
-        <span class="qn-sub">Social Media ab 490 €/Monat <span class="brutto">(583,10&nbsp;€ brutto)</span></span>
+        <span class="qn-sub">Social Media ab 490 €/Monat <span class="brutto">(583,10&nbsp;€ brutto)</span></span></span>
       </a>
     </div>
     <p class="qn-note">Startpreise netto zzgl. 19&nbsp;% MwSt. (brutto daneben), Berlin &amp; Brandenburg. Weitere Regionen: <a href="/einsatzgebiete.html">Einsatzgebiete</a> · <a href="/leistungen.html">Alle Leistungen im Überblick</a></p>
