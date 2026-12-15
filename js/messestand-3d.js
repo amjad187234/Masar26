@@ -1,7 +1,9 @@
 /* 3D-Messestand-Planer für /messebau-berlin.html
    – vier Standtypen (Reihe, Ecke, Kopf, Insel), Standfarbe, eigenes Logo & Firmenname
    – Maus bewegt die Kamera (Desktop), seitlich wischen dreht den Stand (Touch)
-   – "Entwurf speichern" lädt ein Bild herunter, "Diesen Stand anfragen" füllt das Formular
+   – "Entwurf speichern" lädt ein Bild herunter, "Diesen Stand anfragen" füllt das Formular (Einstieg „messestand-3d“,
+     kontakt.php) und bietet zusätzlich „Per WhatsApp anfragen“ an: MasarFertig.whatsapp (fertig.js) speichert die
+     Anfrage zuerst über /anfrage-log.php (Anfragenummer, Übersicht) und öffnet WhatsApp erst danach – kein eigenes Bestellsystem
    – das Logo wird nur im Browser verarbeitet und erst mit der Anfrage (als Entwurfsbild) gesendet
    – Ausstattung zu- und abschaltbar (LED-Stele, Lichttraverse, Sitzecke, Pflanzen, Beachflag, Roll-ups), Maße, Ansichten
    – Desktop: Nachbearbeitung mit Leuchten (Bloom) und Kantenglättung (SMAA),
@@ -1218,6 +1220,10 @@ export async function init(hero) {
     let hid = form.querySelector('input[name="art"]');
     if (!hid) { hid = document.createElement('input'); hid.type = 'hidden'; hid.name = 'art'; form.appendChild(hid); }
     hid.value = `3D-Planer: ${TYPES[state.type].name} ${PW}×${PD} m, ${state.colorName} ${state.color}`;
+    // Einstieg für die Anfragen-Übersicht (Filter „Werkzeuge“, Wochenbericht) – gleiches Feld wie beim Anfrage-Assistenten
+    let ein = form.querySelector('input[name="einstieg"]');
+    if (!ein) { ein = document.createElement('input'); ein.type = 'hidden'; ein.name = 'einstieg'; form.appendChild(ein); }
+    ein.value = 'messestand-3d';
     let note = document.querySelector('.mb-sent');
     if (!note) {
       note = document.createElement('div');
@@ -1228,6 +1234,24 @@ export async function init(hero) {
     note.textContent = attached
       ? '✓ Ihr 3D-Entwurf ist übernommen und als Bild angehängt. Ergänzen Sie nur noch Ihre Kontaktdaten sowie Messe, Termin und Standgröße.'
       : '✓ Ihre Auswahl aus dem 3D-Planer steht in der Nachricht. Ergänzen Sie nur noch Ihre Kontaktdaten sowie Messe, Termin und Standgröße.';
+    // Alternativ per WhatsApp: erst speichern (Anfragenummer), dann WhatsApp – wie Konfigurator und Genehmigungs-Check
+    if (window.MasarFertig && window.MasarFertig.whatsapp) {
+      let wa = note.querySelector('.mb-wa');
+      if (!wa) {
+        note.appendChild(document.createTextNode(' '));
+        wa = document.createElement('button'); wa.type = 'button'; wa.className = 'mb-wa';
+        wa.textContent = 'Lieber per WhatsApp anfragen';
+        wa.style.cssText = 'background:none;border:0;padding:.35rem 0;min-height:24px;font:inherit;font-weight:700;color:#177567;text-decoration:underline;cursor:pointer';
+        note.appendChild(wa);
+      }
+      const auswahl = lines.filter(l => !/^Messe \/ Termin/.test(l) && l !== '' && !/Entwurfsbild ist angehängt/.test(l));
+      wa.onclick = () => window.MasarFertig.whatsapp({
+        text: 'Hallo Masar Werbeagentur,\n\nich interessiere mich für einen Messestand (3D-Planer):\n' + auswahl.slice(1).join('\n') + '\n\nMesse / Termin: ',
+        leistung: `Messestand-3D: ${TYPES[state.type].name} ${PW}×${PD} m`,
+        details: `${TYPES[state.type].name}, ${PW} × ${PD} m (${PW * PD} m²), ${state.colorName}; Ausstattung: ${extrasText()}`.slice(0, 380),
+        einstieg: 'messestand-3d',
+      });
+    }
     setTimeout(() => { if (ta) { ta.focus({ preventScroll: true }); ta.setSelectionRange(ta.value.length, ta.value.length); } }, reduced ? 0 : 700);
   });
 

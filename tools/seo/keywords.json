@@ -4,7 +4,7 @@
  "method": "Recherche per Websuche (Wettbewerber-Titel, Fragen-Formulierungen, Verzeichnisse) und Abgleich mit den Seiten im Repository. Keine Suchvolumen-Daten verfügbar: Priorität A/B/C ist eine qualitative Einschätzung (Umsatzbedeutung, Kaufabsicht, Wettbewerb). Vor Budgetentscheidungen mit Google Keyword-Planer und Search Console prüfen.",
  "rules": [
   "Preise nur aus CLAUDE.md (netto, „ab“)",
-  "NRW/Hamburg: Team vor Ort, keine Adresse/Filiale",
+  "NRW/Hamburg: Partnerbetriebe vor Ort (keine eigenen Teams), keine Adresse/Filiale",
   "Keine Seiten, die sich nur im Ortsnamen unterscheiden",
   "Titel ≤ 60 Zeichen, Beschreibung 110–160 Zeichen",
   "URL-/Navigationsänderungen nur nach Freigabe"
@@ -1494,9 +1494,9 @@
    "current_title": "Werbeagentur NRW: Schilder, Leuchtreklame & Folie | Masar",
    "current_h1": "Werbeagentur für ganz NRW.",
    "suggested_title": "Werbetechnik NRW: Schilder ab 59 € & Leuchtreklame | Masar",
-   "suggested_h1": "Werbetechnik für ganz NRW – mit Team vor Ort",
+   "suggested_h1": "Werbetechnik für ganz NRW – mit Partnerbetrieben vor Ort",
    "suggested_description": null,
-   "note": "Team vor Ort, KEINE Adresse/Filiale in NRW behaupten. „Werbetechnik“ trifft die Kaufabsicht besser als „Werbeagentur“."
+   "note": "Partnerbetriebe vor Ort (keine eigenen Teams), KEINE Adresse/Filiale in NRW behaupten. „Werbetechnik“ trifft die Kaufabsicht besser als „Werbeagentur“."
   },
   {
    "id": 65,
@@ -1515,7 +1515,7 @@
    "current_title": "Werbeagentur & Werbetechnik Köln | Masar",
    "current_h1": "Werbeagentur für Köln.",
    "suggested_title": "Werbetechnik Köln: Schilder & Leuchtreklame | Masar",
-   "suggested_h1": "Werbetechnik für Köln – mit Team vor Ort",
+   "suggested_h1": "Werbetechnik für Köln – mit Partnerbetrieben vor Ort",
    "suggested_description": null,
    "note": "Lokaler Abschnitt (stadt_lokal.py) vorhanden; Titel auf „Werbetechnik“ statt „Werbeagentur“ ziehen. Keine Adresse in Köln nennen."
   },
@@ -1537,7 +1537,7 @@
    "current_h1": "Leuchtreklame Köln",
    "suggested_title": "Leuchtreklame Köln: Leuchtbuchstaben ab 229 € | Masar",
    "suggested_h1": null,
-   "suggested_description": "Leuchtreklame in Köln: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch unser Team vor Ort.",
+   "suggested_description": "Leuchtreklame in Köln: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch Partnerbetriebe vor Ort.",
    "note": "Preis 229 € = NRW-Preis Leuchtbuchstaben."
   },
   {
@@ -1599,7 +1599,7 @@
    "current_title": "Werbeagentur Düsseldorf: Schilder & Leuchtreklame | Masar",
    "current_h1": "Werbeagentur für Düsseldorf.",
    "suggested_title": "Werbetechnik Düsseldorf: Schilder & Leuchtreklame | Masar",
-   "suggested_h1": "Werbetechnik für Düsseldorf – mit Team vor Ort",
+   "suggested_h1": "Werbetechnik für Düsseldorf – mit Partnerbetrieben vor Ort",
    "suggested_description": null,
    "note": "Lokaler Abschnitt (stadt_lokal.py) vorhanden; Titel auf „Werbetechnik“ statt „Werbeagentur“ ziehen. Keine Adresse in Düsseldorf nennen."
   },
@@ -1621,7 +1621,7 @@
    "current_h1": "Leuchtreklame Düsseldorf",
    "suggested_title": "Leuchtreklame Düsseldorf: Leuchtbuchstaben ab 229 € | Masar",
    "suggested_h1": null,
-   "suggested_description": "Leuchtreklame in Düsseldorf: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch unser Team vor Ort.",
+   "suggested_description": "Leuchtreklame in Düsseldorf: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch Partnerbetriebe vor Ort.",
    "note": "Preis 229 € = NRW-Preis Leuchtbuchstaben."
   },
   {
@@ -1683,7 +1683,7 @@
    "current_title": "Werbeagentur & Werbetechnik Dortmund | Masar",
    "current_h1": "Werbeagentur für Dortmund.",
    "suggested_title": "Werbetechnik Dortmund: Schilder & Leuchtreklame | Masar",
-   "suggested_h1": "Werbetechnik für Dortmund – mit Team vor Ort",
+   "suggested_h1": "Werbetechnik für Dortmund – mit Partnerbetrieben vor Ort",
    "suggested_description": null,
    "note": "Lokaler Abschnitt (stadt_lokal.py) vorhanden; Titel auf „Werbetechnik“ statt „Werbeagentur“ ziehen. Keine Adresse in Dortmund nennen."
   },
@@ -1705,7 +1705,7 @@
    "current_h1": "Leuchtreklame Dortmund",
    "suggested_title": "Leuchtreklame Dortmund: Leuchtbuchstaben ab 229 € | Masar",
    "suggested_h1": null,
-   "suggested_description": "Leuchtreklame in Dortmund: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch unser Team vor Ort.",
+   "suggested_description": "Leuchtreklame in Dortmund: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch Partnerbetriebe vor Ort.",
    "note": "Preis 229 € = NRW-Preis Leuchtbuchstaben."
   },
   {
@@ -1767,7 +1767,7 @@
    "current_title": "Werbeagentur Essen: Schilder & Leuchtreklame | Masar",
    "current_h1": "Werbeagentur für Essen.",
    "suggested_title": "Werbetechnik Essen: Schilder & Leuchtreklame | Masar",
-   "suggested_h1": "Werbetechnik für Essen – mit Team vor Ort",
+   "suggested_h1": "Werbetechnik für Essen – mit Partnerbetrieben vor Ort",
    "suggested_description": null,
    "note": "Lokaler Abschnitt (stadt_lokal.py) vorhanden; Titel auf „Werbetechnik“ statt „Werbeagentur“ ziehen. Keine Adresse in Essen nennen."
   },
@@ -1789,7 +1789,7 @@
    "current_h1": "Leuchtreklame Essen",
    "suggested_title": "Leuchtreklame Essen: Leuchtbuchstaben ab 229 € | Masar",
    "suggested_h1": null,
-   "suggested_description": "Leuchtreklame in Essen: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch unser Team vor Ort.",
+   "suggested_description": "Leuchtreklame in Essen: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch Partnerbetriebe vor Ort.",
    "note": "Preis 229 € = NRW-Preis Leuchtbuchstaben."
   },
   {
@@ -1851,7 +1851,7 @@
    "current_title": "Werbeagentur Bochum: Schilder & Leuchtreklame | Masar",
    "current_h1": "Werbeagentur für Bochum.",
    "suggested_title": "Werbetechnik Bochum: Schilder & Leuchtreklame | Masar",
-   "suggested_h1": "Werbetechnik für Bochum – mit Team vor Ort",
+   "suggested_h1": "Werbetechnik für Bochum – mit Partnerbetrieben vor Ort",
    "suggested_description": null,
    "note": "Lokaler Abschnitt (stadt_lokal.py) vorhanden; Titel auf „Werbetechnik“ statt „Werbeagentur“ ziehen. Keine Adresse in Bochum nennen."
   },
@@ -1873,7 +1873,7 @@
    "current_h1": "Leuchtreklame Bochum",
    "suggested_title": "Leuchtreklame Bochum: Leuchtbuchstaben ab 229 € | Masar",
    "suggested_h1": null,
-   "suggested_description": "Leuchtreklame in Bochum: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch unser Team vor Ort.",
+   "suggested_description": "Leuchtreklame in Bochum: LED-Leuchtbuchstaben ab 229 € netto, Leuchtkästen und Ausleger – Werbesatzung geprüft, Montage durch Partnerbetriebe vor Ort.",
    "note": "Preis 229 € = NRW-Preis Leuchtbuchstaben."
   },
   {
@@ -1938,7 +1938,7 @@
    "current_h1": "Fensterfolie NRW",
    "suggested_title": "Fensterfolie NRW: Sichtschutz ab 229 € | Masar",
    "suggested_h1": null,
-   "suggested_description": "Fensterfolie in NRW: Sichtschutz und Milchglas ab 229 € netto, Sonnenschutz- und Sicherheitsfolie – Glasprüfung und Montage durch unser Team vor Ort.",
+   "suggested_description": "Fensterfolie in NRW: Sichtschutz und Milchglas ab 229 € netto, Sonnenschutz- und Sicherheitsfolie – Glasprüfung und Montage durch Partnerbetriebe vor Ort.",
    "note": "Städte-Fensterfolie-Seiten wurden am 24.10.2026 zusammengeführt – nicht wieder einzeln anlegen. Milchglas/Sichtschutz NRW 229 €."
   },
   {
@@ -2150,8 +2150,8 @@
    "current_title": "Werbeagentur Hamburg: Schilder, Leuchtreklame & Folie",
    "current_h1": "Werbeagentur für Hamburg.",
    "suggested_title": "Werbetechnik Hamburg: Schilder & Leuchtreklame | Masar",
-   "suggested_h1": "Werbetechnik für Hamburg – mit Team vor Ort",
-   "suggested_description": "Werbetechnik in Hamburg mit Team vor Ort: Schilder ab 59 €, Leuchtbuchstaben ab 229 €, Schaufenster- und Fahrzeugbeschriftung – in allen sieben Bezirken.",
+   "suggested_h1": "Werbetechnik für Hamburg – mit Partnerbetrieben vor Ort",
+   "suggested_description": "Werbetechnik in Hamburg mit Partnerbetrieben vor Ort: Schilder ab 59 €, Leuchtbuchstaben ab 229 €, Schaufenster- und Fahrzeugbeschriftung – in allen sieben Bezirken.",
    "note": "Titel heute ohne Marke. Leistungs-Suchanfragen („leuchtreklame hamburg“ usw.) landen alle auf einer Seite – siehe Lücken. Keine Adresse/Filiale in Hamburg nennen."
   },
   {
@@ -2263,8 +2263,8 @@
   {
    "topic": "Content & Video in Essen",
    "keywords": "social media agentur essen, content marketing essen, imagefilm essen",
-   "status": "In Essen gibt es laut Inhaber eine Marketing-Kraft (Content, Video); keine Seite dazu, digital.html ist Berlin.",
-   "recommendation": "Vor jeder Seite Inhaber fragen: Umfang, Preise, Fotos. Bis dahin Abschnitt auf werbeagentur-essen.html."
+   "status": "Nicht angeboten: Foto, Video und Content Day nur in Berlin (Entscheidung der Geschäftsleitung 15.12.2026).",
+   "recommendation": "Keine Seite und kein Abschnitt dazu."
   },
   {
    "topic": "Fremdsprachige Suche",
@@ -2328,7 +2328,7 @@
   },
   {
    "keywords": "fotograf köln / düsseldorf / hamburg",
-   "reason": "Foto/Video nicht in NRW/Hamburg (Ausnahme: Marketing-Kraft Essen, erst nach Rücksprache)"
+   "reason": "Foto, Video und Content Day nur in Berlin (seit 15.12.2026 keine Ausnahme Essen)"
   },
   {
    "keywords": "kostenlos, gratis, selber machen, diy, anleitung, vorlage, kaufen, meterware, rolle, plotter",

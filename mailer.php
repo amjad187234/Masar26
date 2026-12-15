@@ -25,6 +25,8 @@ function masar_smtp_senden(array $cfg, string $von_adresse, string $an, string $
     $pass   = (string) ($cfg['pass'] ?? '');
     $secure = (string) ($cfg['secure'] ?? 'ssl');
 
+    // Vorschau/Staging ('vorschau' => true in kontakt-config.php): nichts nach außen senden – keine E-Mail, kein Telegram, kein IndexNow
+    if (!empty($cfg['vorschau'])) { error_log('Vorschau: E-Mail nicht gesendet'); return true; }
     if ($host === '' || $user === '' || $pass === '') {
         return false;
     }

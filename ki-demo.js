@@ -86,7 +86,7 @@
 
   var HANDY = function (t) { return ['handy', t]; };
   SZ.handwerk = {
-    hinweis: 'Hinweis: Sie schreiben mit einem digitalen Assistenten (KI). Das verbindliche Angebot erstellt der Betrieb.',
+    hinweis: 'Hinweis: Vorführung mit vorbereiteten Antworten (keine echte KI). Das verbindliche Angebot erstellt der Betrieb.',
     name: 'Anfrage-Assistent', sub: 'Beispiel: Malerbetrieb · Berlin',
     start: 'Hallo! Ich nehme Ihre Anfrage für den Malerbetrieb auf – auch abends und am Wochenende. Worum geht es?',
     wahl: [['Angebot anfragen', 'ang'], ['Termin vor Ort', 'vorort'], ['Preis ungefähr?', 'preis']],
@@ -108,7 +108,7 @@
     }
   };
   SZ.hausverwaltung = {
-    hinweis: 'Hinweis: Sie schreiben mit einem digitalen Assistenten (KI). Bei Gasgeruch, Feuer oder Rauch sofort 112.',
+    hinweis: 'Hinweis: Vorführung mit vorbereiteten Antworten (keine echte KI). Bei Gasgeruch, Feuer oder Rauch sofort 112.',
     name: 'Service-Assistent', sub: 'Beispiel: Hausverwaltung · Berlin',
     start: 'Guten Tag! Ich bin der digitale Assistent der Hausverwaltung. Was möchten Sie melden?',
     wahl: [['Schaden melden', 'schaden'], ['Frage zur Nebenkostenabrechnung', 'nk'], ['Schlüssel / Chip verloren', 'key']],
@@ -127,7 +127,7 @@
     }
   };
   SZ.werkstatt = {
-    hinweis: 'Hinweis: Sie schreiben mit einem digitalen Assistenten (KI). Verbindliche Auskünfte gibt die Werkstatt.',
+    hinweis: 'Hinweis: Vorführung mit vorbereiteten Antworten (keine echte KI). Verbindliche Auskünfte gibt die Werkstatt.',
     name: 'Werkstatt-Assistent', sub: 'Beispiel: Kfz-Werkstatt · Berlin',
     start: 'Hallo! Ich bin der digitale Assistent der Werkstatt. Wie kann ich helfen?',
     wahl: [['Termin für Inspektion', 'insp'], ['Reifenwechsel', 'reifen'], ['Ist mein Auto fertig?', 'fertig']],
@@ -144,7 +144,7 @@
     }
   };
   SZ.gastro = {
-    hinweis: 'Hinweis: Sie schreiben mit einem digitalen Assistenten (KI). Bei Allergien bitte vor Ort nachfragen.',
+    hinweis: 'Hinweis: Vorführung mit vorbereiteten Antworten (keine echte KI). Bei Allergien bitte vor Ort nachfragen.',
     name: 'Reservierungs-Assistent', sub: 'Beispiel: Restaurant · Berlin',
     start: 'Hallo! Möchten Sie reservieren oder haben Sie eine Frage?',
     wahl: [['Tisch reservieren', 'tisch'], ['Catering / Feier anfragen', 'cat'], ['Allergene im Menü?', 'allerg']],
@@ -180,9 +180,9 @@
     + '.kd-k b{display:block;color:#132e50;font-size:14.5px}.kd-k span{display:block;color:#5a7070}'
     + '.kd-w{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px 4px;background:#fff;border-top:1px solid #e0eaea;max-height:118px;overflow-y:auto}'
     + '.kd-w button,.kb-chip{border:1.5px solid #58d0bd;background:#fff;color:#132e50;border-radius:18px;padding:7px 11px;font:600 13.5px Barlow,system-ui,sans-serif;cursor:pointer}'
-    + '.kd-w button:hover,.kd-w button:focus-visible,.kb-chip:hover,.kb-chip:focus-visible{background:#e8f8f5;outline:none}'
+    + '.kd-w button:hover,.kd-w button:focus-visible,.kb-chip:hover,.kb-chip:focus-visible{background:#e8f8f5}'
     + '.kd-f{display:flex;gap:6px;padding:6px 10px 10px;background:#fff}.kd-f input{flex:1;min-width:0;border:1.5px solid #e0eaea;border-radius:20px;padding:9px 12px;font:15px Barlow,system-ui,sans-serif;color:#132e50}'
-    + '.kd-f input:focus{outline:none;border-color:#58d0bd}.kd-f button{border:0;background:#58d0bd;color:#0e2340;border-radius:20px;padding:0 14px;font:700 14px Barlow,system-ui,sans-serif;cursor:pointer}'
+    + '.kd-f input:focus{outline:2px solid #132e50;outline-offset:1px;border-color:#58d0bd}.kd-f button{border:0;background:#58d0bd;color:#0e2340;border-radius:20px;padding:0 14px;font:700 14px Barlow,system-ui,sans-serif;cursor:pointer}'
     + '.kd-tip{display:flex;gap:4px;padding:10px 12px;background:#fff;border:1px solid #e0eaea;border-radius:14px;align-self:flex-start}.kd-tip i{width:6px;height:6px;border-radius:50%;background:#8fa4c0;animation:kdT 1s infinite}.kd-tip i:nth-child(2){animation-delay:.15s}.kd-tip i:nth-child(3){animation-delay:.3s}'
     + '.kd-note{max-width:380px;margin:.7rem auto 0;text-align:center;font-size:12.5px;line-height:1.5;color:inherit;opacity:.75}'
     // Bausteine
@@ -201,8 +201,8 @@
     + '.kb-sms{background:#fff;border:1px solid #e0eaea;border-radius:12px 12px 12px 4px;padding:.7rem .9rem;margin:.4rem 0 .8rem;animation:kdIn .3s ease both}'
     + '.kb-mail{display:flex;gap:.6rem;align-items:flex-start;background:#fff;border:1px solid #e0eaea;border-radius:10px;padding:.6rem .75rem;margin-bottom:.45rem;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}'
     + '.kb-mail b{display:block;color:#132e50;font-size:14px}.kb-mail small{color:#5a7070;font-size:13px}'
-    + '.kb-tag{flex:0 0 84px;font:700 11px Barlow,sans-serif;letter-spacing:.5px;text-transform:uppercase;border-radius:6px;padding:3px 7px;background:#e0eaea;color:#5a7070;min-width:74px;text-align:center;transition:background .3s,color .3s}'
-    + '.kb-tag.on{background:#58d0bd;color:#0e2340}.kb-tag.hoch{background:#132e50;color:#fff}.kb-tag.aus{background:#f4f7f7;color:#8fa4c0}'
+    + '.kb-tag{flex:0 0 84px;font:700 11px Barlow,sans-serif;letter-spacing:.5px;text-transform:uppercase;border-radius:6px;padding:3px 7px;background:#e0eaea;color:#177567;min-width:74px;text-align:center;transition:background .3s,color .3s}'
+    + '.kb-tag.on{background:#58d0bd;color:#0e2340}.kb-tag.hoch{background:#132e50;color:#fff}.kb-tag.aus{background:#f4f7f7;color:#5a7070}'
     + '.kb-draft{background:#fff;border:2px solid #58d0bd;border-radius:12px;padding:.8rem .9rem;white-space:pre-line;animation:kdIn .3s ease both}'
     + '.kb-ok{display:inline-block;margin-top:.6rem;border:0;background:#58d0bd;color:#0e2340;border-radius:8px;padding:8px 14px;font:700 13.5px Barlow,sans-serif;cursor:pointer}'
     + '.kb-src{display:block;margin-top:.5rem;font-size:12.5px;color:#177567;font-weight:600}'
@@ -215,7 +215,7 @@
     var sz = SZ[root.getAttribute('data-ki-demo')] || SZ.praxis;
     var box = el('div', 'kd'), inn = el('div', 'kd-in'), top = el('div', 'kd-top');
     top.appendChild(el('div', 'kd-av', 'M')); var tt = el('div'); tt.appendChild(el('b', '', sz.name)); tt.appendChild(el('small', '', sz.sub)); top.appendChild(tt);
-    var ki = el('div', 'kd-ki', sz.hinweis || 'Hinweis: Sie schreiben mit einem digitalen Assistenten (KI). Keine medizinische Beratung – im Notfall 112.');
+    var ki = el('div', 'kd-ki', sz.hinweis || 'Hinweis: Vorführung mit vorbereiteten Antworten (keine echte KI). Keine medizinische Beratung – im Notfall 112.');
     var log = el('div', 'kd-log'); log.setAttribute('role', 'log'); log.setAttribute('aria-live', 'polite'); log.setAttribute('aria-label', 'Gesprächsverlauf'); log.tabIndex = 0;
     var wahl = el('div', 'kd-w'); wahl.setAttribute('role', 'group'); wahl.setAttribute('aria-label', 'Antwort auswählen');
     var form = el('form', 'kd-f'); var inp = el('input'); inp.type = 'text'; inp.placeholder = sz.ph; inp.setAttribute('aria-label', 'Nachricht schreiben'); inp.maxLength = 160; inp.autocomplete = 'off';
@@ -402,12 +402,18 @@
   function bausteine(root) {
     var art = root.getAttribute('data-ki-bausteine'); if (!B[art]) art = 'praxis'; var cfg = B[art];
     var box = el('div', 'kb'), tabs = el('div', 'kb-tabs'); tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'Bausteine');
-    var panel = el('div', 'kb-p'); panel.setAttribute('role', 'tabpanel');
+    var panel = el('div', 'kb-p'); panel.setAttribute('role', 'tabpanel'); panel.id = 'kb-' + art + '-p'; panel.tabIndex = 0;
     var T = [['Online-Termin', function () { panelTermin(panel, cfg.termin); }], ['Postfach vorsortieren', function () { panelPost(panel, cfg.mails); }], ['Assistent für Unterlagen', function () { panelWissen(panel, cfg.wissen); }]];
     T.forEach(function (t, i) {
       var b = el('button', 'kb-tab', t[0]); b.type = 'button'; b.setAttribute('role', 'tab'); b.id = 'kb-' + art + '-' + i; b.setAttribute('aria-selected', String(i === 0));
-      b.addEventListener('click', function () { tabs.querySelectorAll('.kb-tab').forEach(function (x) { x.setAttribute('aria-selected', 'false'); }); b.setAttribute('aria-selected', 'true'); panel.setAttribute('aria-labelledby', b.id); panel.innerHTML = ''; t[1](); });
+      b.setAttribute('aria-controls', panel.id); b.tabIndex = i === 0 ? 0 : -1;
+      b.addEventListener('click', function () { tabs.querySelectorAll('.kb-tab').forEach(function (x) { x.setAttribute('aria-selected', 'false'); x.tabIndex = -1; }); b.setAttribute('aria-selected', 'true'); b.tabIndex = 0; panel.setAttribute('aria-labelledby', b.id); panel.innerHTML = ''; t[1](); });
       tabs.appendChild(b);
+    });
+    tabs.addEventListener('keydown', function (e) {
+      var r = Array.prototype.slice.call(tabs.querySelectorAll('.kb-tab')), i = r.indexOf(document.activeElement); if (i < 0) return;
+      var n = e.key === 'ArrowRight' ? (i + 1) % r.length : e.key === 'ArrowLeft' ? (i - 1 + r.length) % r.length : e.key === 'Home' ? 0 : e.key === 'End' ? r.length - 1 : -1;
+      if (n < 0) return; e.preventDefault(); r[n].focus(); r[n].click();
     });
     box.appendChild(tabs); box.appendChild(panel); root.innerHTML = ''; root.appendChild(box);
     panel.setAttribute('aria-labelledby', 'kb-' + art + '-0'); T[0][1]();

@@ -76,7 +76,7 @@ ARTIKEL = [
       <li>Auflagen aus der Genehmigung (Betriebszeiten, Helligkeit) beachten.</li>
       <li>Einmal im Jahr Gehäuse reinigen und auf Dichtigkeit prüfen lassen.</li>
     </ol>''',
-  cta=('Leuchtreklame aus Berlin', 'Wir planen Ihre Leuchtreklame mit Steuerung und passender Helligkeit – in Berlin und mit unserem Team in NRW und Hamburg. Festpreis nach Fotos.', '/leuchtreklame-berlin.html', 'Leuchtreklame ansehen', 'Hallo, ich plane eine Leuchtreklame und habe eine Frage zu Strom und Schaltzeiten.', 'Leuchtreklame'),
+  cta=('Leuchtreklame aus Berlin', 'Wir planen Ihre Leuchtreklame mit Steuerung und passender Helligkeit – in Berlin, NRW und Hamburg. Festpreis nach Fotos.', '/leuchtreklame-berlin.html', 'Leuchtreklame ansehen', 'Hallo, ich plane eine Leuchtreklame und habe eine Frage zu Strom und Schaltzeiten.', 'Leuchtreklame'),
   weiter=[('/leuchtreklame-berlin.html', 'Leuchtreklame Berlin'), ('/leuchtreklame-nrw.html', 'Leuchtreklame NRW'), ('/blog/aussenwerbung-berlin-ratgeber.html', 'Genehmigung in Berlin')],
   quellen=[('https://www.gesetze-im-internet.de/bimschg/__3.html', '§ 3 BImSchG – Begriffsbestimmungen (Licht als Immission)'),
            ('https://www.gesetze-im-internet.de/bimschg/__22.html', '§ 22 BImSchG – Pflichten der Betreiber nicht genehmigungsbedürftiger Anlagen'),
@@ -133,7 +133,7 @@ ARTIKEL = [
       <li>Bei Leasing: Rückgabebedingungen vorher lesen.</li>
       <li>Im Zweifel bei einer Prüforganisation oder der Zulassungsstelle nachfragen.</li>
     </ol>''',
-  cta=('Fahrzeugbeschriftung aus Berlin', 'Wir planen Ihre Beschriftung so, dass sie wirkt und zugelassen bleibt – Festpreis nach Fotos, Montage in Berlin und mit unserem Team in NRW.', '/fahrzeugbeschriftung-berlin.html', 'Fahrzeugbeschriftung ansehen', 'Hallo, ich möchte unseren Firmenwagen beschriften lassen, auch die Heckscheibe.', 'Fahrzeugbeschriftung'),
+  cta=('Fahrzeugbeschriftung aus Berlin', 'Wir planen Ihre Beschriftung so, dass sie wirkt und zugelassen bleibt – Festpreis nach Fotos, Montage durch Partnerbetriebe in Berlin und NRW.', '/fahrzeugbeschriftung-berlin.html', 'Fahrzeugbeschriftung ansehen', 'Hallo, ich möchte unseren Firmenwagen beschriften lassen, auch die Heckscheibe.', 'Fahrzeugbeschriftung'),
   weiter=[('/fahrzeugbeschriftung-berlin.html', 'Fahrzeugbeschriftung Berlin'), ('/fahrzeugbeschriftung-nrw.html', 'Fahrzeugbeschriftung NRW'), ('/lkw-beschriftung-berlin.html', 'LKW-Beschriftung')],
   quellen=[('https://www.gesetze-im-internet.de/stvo_2013/__23.html', '§ 23 StVO – Sonstige Pflichten von Fahrzeugführenden'),
            ('https://www.gesetze-im-internet.de/stvzo_2012/__35b.html', '§ 35b StVZO – Einrichtungen zum sicheren Führen der Fahrzeuge'),

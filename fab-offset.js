@@ -22,8 +22,9 @@
     return l;
   }
 
-  // Knoepfe im Seitenkopf (z. B. „Angebot anfordern“), die der runde WhatsApp-Knopf am Handy verdecken wuerde
-  var kopf = Array.prototype.slice.call(document.querySelectorAll('.hero-btns, .hero .btn, .ph-btns'));
+  // Seitenkopf (Text und Knoepfe wie „Angebot anfordern“), den der runde WhatsApp-Knopf am Handy verdecken wuerde.
+  // Der Kopf hat eigene Kontakt-Knoepfe – solange der Knopf darauf liegt, wird er ausgeblendet (Abnahme 15.12.2026).
+  var kopf = Array.prototype.slice.call(document.querySelectorAll('.hero-btns, .hero .btn, .ph-btns, section.hero, .ph, .page-hero'));
   function deckt(a, b) { return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top; }
 
   // Platz am Seitenende, damit die Leiste die letzten Links (Impressum, Datenschutz, Cookie-Einstellungen) nicht verdeckt

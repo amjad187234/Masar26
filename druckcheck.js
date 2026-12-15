@@ -780,7 +780,8 @@
   function actions(name, z, checks, verdict) {
     var lines = checks.filter(function (c) { return c[0] !== 'info'; }).map(function (c) { return '- ' + c[1] + ': ' + LABEL[c[0]]; });
     var txt = 'Hallo, ich habe meine Druckdatei mit dem Druckdaten-Check auf Ihrer Website geprüft.\nDatei: ' + name + '\nProdukt: ' + z.name + '\nErgebnis: ' + verdict[1] + '\n' + lines.join('\n') + '\nIch schicke Ihnen die Datei gleich. Können Sie das drucken?';
-    return '<div class="dc-actions"><a class="btn btn-teal" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener noreferrer">Ergebnis per WhatsApp senden</a>' +
+    waDaten = { text: txt, einstieg: 'druckcheck', leistung: 'Druckdaten-Check: ' + z.name, details: 'Datei: ' + name + ' · Ergebnis: ' + verdict[1] };
+    return '<div class="dc-actions"><a class="btn btn-teal dc-wa" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener noreferrer">Anfrage per WhatsApp senden</a>' +
       '<a class="btn dc-btn2" href="#kontakt">Datei von uns prüfen lassen – kostenlos</a>' +
       '<button type="button" class="dc-print">Prüfbericht drucken / als PDF speichern</button>' +
       '<button type="button" class="dc-again">Andere Datei prüfen</button></div>' +
@@ -814,6 +815,7 @@
 
   /* ---------- Ablauf ---------- */
   var out = $('#dc-out'), busy = false, pending = null, lastFile = null, last = null, lastDoc = null, src = null;
+  var waDaten = null;   // Text und Angaben für „Anfrage per WhatsApp senden“ (aus actions())
   var lastUpd = 0;
   function status(msg, f) {
     var now = Date.now(), el = out.querySelector('.dc-busy');
@@ -873,7 +875,7 @@
     var v = out.querySelector('.dc-verdict');
     v.setAttribute('tabindex', '-1');
     try { v.focus({ preventScroll: true }); } catch (e) {}
-    out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    out.scrollIntoView({ behavior: (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'), block: 'start' });
     try { if (window.plausible) window.plausible('Druckcheck'); } catch (e) {}
   }
 
@@ -894,7 +896,9 @@
   $('#dc-typ').addEventListener('change', function () { syncProd(); if (lastFile) run(lastFile); });
   ['#dc-bleed', '#dc-w', '#dc-h'].forEach(function (s) { $(s).addEventListener('change', function () { if (lastFile) run(lastFile); }); });
   out.addEventListener('click', function (e) {
-    if (e.target.closest('.dc-again')) { fileIn.value = ''; lastFile = null; out.innerHTML = ''; drop.scrollIntoView({ behavior: 'smooth', block: 'center' }); fileIn.click(); return; }
+    // WhatsApp: erst mit Anfragenummer speichern (wie im Anfrage-Assistenten); ältere fertig.js → normaler Link
+    if (e.target.closest('.dc-wa') && waDaten && window.MasarFertig && MasarFertig.whatsapp) { e.preventDefault(); MasarFertig.whatsapp(waDaten); return; }
+    if (e.target.closest('.dc-again')) { fileIn.value = ''; lastFile = null; out.innerHTML = ''; drop.scrollIntoView({ behavior: (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'), block: 'center' }); fileIn.click(); return; }
     if (e.target.closest('.dc-print')) { printReport(); return; }
     var t = e.target.closest('.dc-thumb');
     if (t && src) lightbox().open(src, +t.getAttribute('data-i'), t);

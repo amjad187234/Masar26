@@ -1,1 +1,9 @@
-deny from all
+# PHP-Bausteine, nur zum Einbinden – kein Zugriff über den Browser
+# Apache 2.4 (Require) mit Rückfall für Apache 2.2 (Order/Deny); LiteSpeed versteht beides
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

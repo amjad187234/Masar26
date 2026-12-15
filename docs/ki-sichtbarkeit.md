@@ -6,13 +6,13 @@ Keine Garantien: Ob eine KI ein Unternehmen nennt, kann niemand zusagen. Gemesse
 
 ## Ausgangslage (Baseline, 27.11.2026)
 
-Messung über Websuche (gleiche Datenbasis, die KI-Suchen nutzen); KI-Chats selbst sind aus dem Container nicht abfragbar.
+Messung über eine Websuche (ähnliche Quellen, wie KI-Suchen sie nutzen; **kein** Ergebnis einer KI-Plattform); KI-Chats selbst sind aus dem Container nicht abfragbar.
 
 | Suche | Masar gefunden? | Was stattdessen erscheint |
 |---|---|---|
 | „Masar Werbeagentur“ Berlin (Markenname) | nein | eine andere Agentur „MASAR / مسار“ aus Bagdad (DesignRush), allgemeine Agentur-Listen |
-| Werbeagentur Berlin Wedding Schilder Leuchtreklame Schaufensterbeschriftung | nein | Behrendt Werbetechnik (Wedding), Verzeichnisse (Gelbe Seiten, kennstdueinen, sellwerk, goyellow) |
-| Schaufensterfolie Opening Soon Store-Eröffnung Berlin Hamburg | nein | Online-Shops (myfolie), MBE, hamburg.de-Branchenbuch |
+| Werbeagentur Berlin Wedding Schilder Leuchtreklame Schaufensterbeschriftung | nein | ein Werbetechnik-Betrieb im Wedding, Verzeichnisse (Gelbe Seiten, kennstdueinen, sellwerk, goyellow) |
+| Schaufensterfolie Opening Soon Store-Eröffnung Berlin Hamburg | nein | Online-Shops für Folien, eine Druck-/Versandkette, hamburg.de-Branchenbuch |
 
 **Befund:**
 1. Selbst der Markenname führt nicht zur Website → Markenwiedererkennung (Entität) fehlt; Verwechslungsgefahr mit „MASAR“ Bagdad.
@@ -29,7 +29,7 @@ Messung über Websuche (gleiche Datenbasis, die KI-Suchen nutzen); KI-Chats selb
 ## Außerhalb der Website (Inhaber, wichtigster Hebel)
 
 Reihenfolge nach Wirkung, Firmendaten überall exakt gleich (siehe Verzeichnis-Arbeitsliste):
-1. **Google Unternehmensprofil** vollständig: alle Leistungen, Fotos echter Projekte, Öffnungszeiten, Beiträge.
+1. **Google Unternehmensprofil** vollständig: alle Leistungen, Fotos echter Projekte, Erreichbarkeit (Mo–Sa 08:00–20:00, Studio-Besuche nach Vereinbarung – keine Ladenöffnung), Beiträge. Beschreibung und Kategorie „Werbeagentur“ wie in `docs/markt-2026-11/verzeichnisse-eintraege.md`.
 2. **Bing Places** – Bing-Daten speisen Copilot und die ChatGPT-Suche.
 3. **Apple Business Connect**.
 4. **Bewertungen echter Kunden** (ohne Gegenleistung) auf Google; zufriedene Firmenkunden der letzten Wochen gezielt freundlich fragen.
@@ -37,9 +37,40 @@ Reihenfolge nach Wirkung, Firmendaten überall exakt gleich (siehe Verzeichnis-A
 6. **LinkedIn-Unternehmensseite** und Instagram/Facebook mit identischen Daten; Profil-URLs danach in `sameAs` im Schema ergänzen.
 7. Echte Nennungen von Partnern und Kunden (z. B. Projektseiten, Partnerlisten).
 
-## Monatliche Messung
+## Messmethode ab Dezember 2026 – Fragenkatalog mit 75 Fragen
+
+Die Liste mit 12 Fragen (unten, bis November 2026) reicht nicht aus. Seit 14.12.2026 gilt der Fragenkatalog
+`docs/ki-sichtbarkeit-fragen.csv` (Spalten `id, sprache, region, kategorie, frage, absicht`):
+
+- 75 verschiedene, realistische Fragen von Kunden **ohne Markennamen** (kein „Masar“ in der Frage).
+- Sprachen: Deutsch, Englisch, Arabisch, Türkisch.
+- Regionen: Berlin, Potsdam, Brandenburg, Hamburg, NRW (Köln, Düsseldorf, Essen, Dortmund, Bochum) und mehrere Städte für Filialisten.
+- Kategorien: Leuchtreklame, Schilder, Schaufenster/Folien, Fahrzeugbeschriftung, Banner/Druck, Messebau (nur Berlin),
+  Fotowand/Eventbranding, Werbeprojekte für Filialisten/Ketten, Logo/Webdesign, KI-Assistenten, Werbeagentur allgemein.
+- Absicht je Frage: Anbieter finden, Kosten, Ablauf/Genehmigung, Empfehlung/Vergleich, Eilauftrag.
+
+**Zwei Arten von Messung – immer getrennt ausweisen:**
+
+| Art | Wie | Was das Ergebnis bedeutet |
+|---|---|---|
+| API-basierte Websuche | Frage über ein Such-Werkzeug mit automatischer Zusammenfassung (Werkzeug, Datum, Modell falls bekannt notieren) | zeigt, welche Quellen ein Suchindex liefert – **kein** ChatGPT-, Gemini- oder Perplexity-Ergebnis |
+| Konsumenten-Plattform | Frage in ChatGPT (Suche an), Google AI Overview/AI Mode, Gemini, Perplexity, Copilot – neuer Chat, Verlauf aus, nicht eingeloggt | das, was Kunden sehen; schwankt, deshalb je Frage 3 Läufe |
+
+**Je Abfrage notieren:** Datum, Plattform bzw. Werkzeug, Modell (falls angezeigt), genaue Frage, genannte Quellen,
+genannte Mitbewerber, ob `masar-werbeagentur.de` bzw. „Masar Werbeagentur“ erscheint (Position, verlinkte Seite) und ob die
+Beschreibung stimmt (Werbeagentur mit Partnerwerkstatt, ein Standort in Berlin, Preise „ab … netto“).
+
+**Rhythmus:** monatlich 20 Fragen aus dem Katalog (rotierend, 12 davon immer gleich), je Plattform 3 Läufe.
+Konsumenten-Plattformen lassen sich aus der Arbeitsumgebung nicht abfragen – diese Messung macht der Inhaber von Hand.
+
+**Messergebnisse ab Dezember 2026** werden nicht in diesem öffentlichen Repository gespeichert, weil sie Namen von Mitbewerbern
+enthalten; sie liegen intern beim Inhaber (die Baseline oben ist ohne Mitbewerbernamen wiedergegeben). Keine Zahl zur Sichtbarkeit ohne dokumentierte Messung. `llms.txt`, `llms-full.txt` und
+`preise.md` machen die Website maschinenlesbar – sie garantieren keine Nennung in KI-Antworten.
+
+## Monatliche Messung (bis November 2026)
 
 Jeden Monat dieselben Fragen in ChatGPT (mit Suche), Perplexity und Google stellen, je 3-mal, und notieren: genannt ja/nein, welche Quelle, welche Mitbewerber.
+Fragen 10 und 11 nennen den Markennamen und bleiben als Markenkontrolle, getrennt vom Fragenkatalog oben.
 
 1. Welche Werbeagentur in Berlin-Wedding macht Firmenschilder?
 2. Wer macht Schaufensterbeschriftung in Berlin?

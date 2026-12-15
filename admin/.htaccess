@@ -6,10 +6,13 @@
 # ═══════════════════════════════════════════════════════════════
 
 # Force HTTPS for admin panel
+# Hinweis: Weil hier eine eigene RewriteEngine läuft, gelten die Rewrite-Regeln der Haupt-.htaccess für /admin/ nicht.
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteCond %{HTTPS} off
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+  # Stillgelegter „Print Shop“-Admin (14.12.2026) – die Übersicht ist anfragen.php
+  RewriteRule ^(login|dashboard)\.php$ - [F,L]
 </IfModule>
 
 # ─── IP ALLOWLIST (recommended — uncomment and fill in real IPs) ──────────────
@@ -31,7 +34,8 @@
   # Stricter CSP for admin (no inline scripts)
   Header always set X-Frame-Options "DENY"
   Header always set X-Content-Type-Options "nosniff"
-  Header always set Referrer-Policy "no-referrer"
+  # same-origin: eigene Formular-POSTs schicken den Origin-Kopf mit (Verwaltung prüft ihn), fremde Seiten bekommen keinen Referer
+  Header always set Referrer-Policy "same-origin"
   # Disable browser caching of admin pages
   Header always set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
   Header always set Pragma "no-cache"
@@ -40,9 +44,15 @@
 # ─── Disable directory listing ─────────────────────────────────
 Options -Indexes
 
-# ─── Block direct access to any non-PHP files in admin ─────────
-<FilesMatch "^(?!login\.php|dashboard\.php|anfragen\.php|ki-check\.php)">
+# ─── Nur die Anfragen-Übersicht, die KI-Prüfung und die Verwaltungsseiten sind erreichbar ─────────
+# Verwaltung (Projekte, Preise, private Kalkulation): gleiche Anmeldung wie anfragen.php (inc/verwaltung.php).
+# Alles andere – auch der stillgelegte „Print Shop“-Admin (login.php, dashboard.php, seit 14.12.2026) – ist gesperrt.
+<FilesMatch "^(?!(anfragen|ki-check|projekte|preise|kalkulation)\.php$)">
   <IfModule mod_authz_core.c>
     Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
   </IfModule>
 </FilesMatch>

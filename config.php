@@ -1,4 +1,6 @@
 <?php
+// Stillgelegt (14.12.2026): gehört zum alten „Print Shop“-Admin. Direkter Aufruf → 404 (zusätzlich in .htaccess gesperrt).
+if (realpath((string) ($_SERVER['SCRIPT_FILENAME'] ?? '')) === __FILE__) { http_response_code(404); exit; }
 // ═══ MASAR WERBEAGENTUR — CENTRAL CONFIG ═══
 // Secrets (SMTP_PASS) must be set via Hostinger → Hosting → PHP → Environment Variables.
 // Run: php -r "echo password_hash('YourPassword', PASSWORD_BCRYPT);" to regenerate admin hash.

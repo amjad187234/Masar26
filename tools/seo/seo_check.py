@@ -11,7 +11,8 @@ Canonical (absolut, zeigt auf die eigene URL), hreflang (de + x-default, gleiche
 Open Graph (Bild vorhanden/lokal, nicht nur Logo), JSON-LD (gültiges JSON, @context, LocalBusiness-@id,
 FAQPage nur bei sichtbaren Fragen, BreadcrumbList-Ziele vorhanden), Bilder (alt, width/height, lazy unterhalb,
 kein lazy beim ersten Bild, Datei vorhanden, WebP-Variante), interne Links (Ziel vorhanden), verwaiste Seiten,
-sitemap.xml (vollständig, keine noindex-/fehlenden Seiten, lastmod), robots.txt, llms.txt (Links gültig).
+sitemap.xml (vollständig, keine noindex-/fehlenden Seiten, lastmod), robots.txt, llms.txt (Links gültig),
+beworbene Textdateien (llms.txt, preise.md …) nicht per .htaccess gesperrt.
 Exit-Code 1 bei Fehlern (F), 0 wenn nur Hinweise (H).
 """
 import os, re, sys, json, glob, html, subprocess
@@ -401,6 +402,21 @@ def main():
             rr = (r or '').lstrip('/')
             if rr in REDIRECTS: B('H', 'llms', 'llms.txt', f'Link auf Weiterleitung: {u}')
     else: B('H', 'llms', '*', 'llms.txt fehlt')
+
+    # Beworbene Dateien dürfen nicht per .htaccess gesperrt sein (SEO-01, 14.12.2026: /preise.md bekam 403)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'checks'))
+    try:
+        import gemeinsam as _G
+        beworben = {'/llms.txt', '/llms-full.txt', '/preise.md', '/sitemap.xml', '/robots.txt'}
+        for rel, (s, p) in daten.items():
+            for l in p.links:
+                h = l.get('href') or ''
+                if (l.get('rel') or '').lower() == 'alternate' and h.startswith('/') and (l.get('type') or '').startswith('text/'): beworben.add(h)
+        for pfad in sorted(beworben):
+            regel = _G.htaccess_sperre(pfad, os.path.join(ROOT, '.htaccess'))
+            if regel: B('F', 'htaccess-sperre', '.htaccess', f'beworbene Datei {pfad} wird mit 403 gesperrt durch: {regel}')
+    except ImportError:
+        pass
 
     # Ausgabe
     befunde.sort(key=lambda b: (b[0], b[1], b[2]))

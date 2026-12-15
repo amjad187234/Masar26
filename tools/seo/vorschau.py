@@ -3,19 +3,31 @@ und große Vorschaubilder (max-snippet:-1, max-image-preview:large, max-video-pr
 
 Das sind die von Google dokumentierten Steuerungen dafür, wie viel einer Seite in Suchergebnissen
 und KI-Funktionen (AI Overviews, AI Mode) gezeigt werden darf. Seiten mit noindex bleiben unberührt.
+Seit 14.12.2026 (SEO-11) auch Seiten in Unterordnern (angebote/, ki-loesungen/ …) – ohne Werkzeug-, Daten- und
+eigenständige Ordner (destadsmuur, qr, admin).
 Idempotent. Aufruf: python3 tools/seo/vorschau.py   (--dry zeigt nur, was sich ändern würde)
 """
-import os, re, sys, glob
+import os, re, sys
 
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
 ZIEL = '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">'
 TAG = re.compile(r'<meta name="robots" content="([^"]*)">')
+OHNE_ORDNER = {'.git', '.claude', 'node_modules', 'tools', 'admin', 'docs', 'data', 'intern', 'uploads', 'api',
+               'destadsmuur', 'qr', 'videos', 'og', 'referenzen', 'fonts', 'img', 'images', 'css', 'js'}
+
+
+def seiten():
+    out = []
+    for d, ds, fs in os.walk(ROOT):
+        ds[:] = [x for x in ds if x not in OHNE_ORDNER and not x.startswith('.')]
+        out += [os.path.join(d, f) for f in fs if f.endswith('.html')]
+    return sorted(out)
 
 
 def main():
     dry = '--dry' in sys.argv
     n = 0
-    for pfad in sorted(glob.glob(os.path.join(ROOT, '*.html')) + glob.glob(os.path.join(ROOT, 'blog', '*.html'))):
+    for pfad in seiten():
         s = open(pfad, encoding='utf-8').read()
         kopf = s[:s.find('</head>')] if '</head>' in s else ''
         if not kopf or 'rel="canonical"' not in kopf: continue          # Fehler-/Systemseiten

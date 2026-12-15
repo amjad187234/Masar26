@@ -1,7 +1,8 @@
 """Bruttopreise neben die Netto-Preise setzen (Inhaber, 05.11.2026 – seit Privatkunden dazugehören, PAngV § 3: Gesamtpreis nennen).
 Aus „ab 45 € netto“ wird „ab 45 € netto <span class="brutto">(53,55 € brutto)</span>“.
 Erfasst: Preise mit „ab“ oder mit „netto“ (inkl. Einheiten wie /m², je Buchstabe, pro Monat, für 10 Stück) im sichtbaren Text.
-Nicht erfasst: <head>, Skripte, Styles, Attribute, Spannen ohne „ab“/„netto“, „statt …“-Preise, Preise mit „inkl.“ oder „/h“.
+Nicht erfasst: <head>, Skripte, Styles, Attribute, Spannen ohne „ab“/„netto“, „statt …“-Preise, Preise mit „inkl.“ oder „/h“,
+Beträge in <span data-preis="extern"> (Marktwerte und Fremdpreise, keine Masar-Preise).
 Idempotent: vorhandene Brutto-Angaben werden entfernt und neu berechnet. Aufruf: python3 tools/seo/brutto.py [--dry]
 """
 import os, re, sys
@@ -42,7 +43,8 @@ def bearbeiten(s):
     s = SPAN.sub('', s)
     schutz = []
     def weg(m): schutz.append(m.group(0)); return f'\x00{len(schutz) - 1}\x00'
-    s = re.sub(r'<head\b.*?</head>|<(script|style|textarea|title|noscript|option)\b.*?</\1>|<!--.*?-->', weg, s, flags=re.S | re.I)
+    # <span data-preis="extern">: Marktwerte, Gebühren, Fremdpreise – kein Masar-Preis, also kein Bruttozusatz (P-12)
+    s = re.sub(r'<head\b.*?</head>|<span data-preis="extern">.*?</span>|<(script|style|textarea|title|noscript|option)\b.*?</\1>|<!--.*?-->', weg, s, flags=re.S | re.I)
     teile = re.split(r'(<[^>]+>)', s)
     out = []; davor = ''
     for t in teile:

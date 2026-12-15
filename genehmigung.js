@@ -10,6 +10,7 @@
   var $ = function (s) { return root.querySelector(s); };
   var $$ = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
   var WA = '491785143918';
+  var WEICH = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';   // „weniger Bewegung“
   var A = { region: null, wo: null, flaeche: null, eigen: null, dauer: null, denkmal: null, miete: null, licht: null };
   var FRAGEN = ['region', 'wo', 'flaeche', 'eigen', 'dauer', 'denkmal', 'miete', 'licht'];
   var TXT = {
@@ -109,10 +110,19 @@
       e.punkte.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>' +
       '<p class="gc-links"><strong>Mehr dazu:</strong> ' + e.links.map(function (l) { return '<a href="' + l[0] + '">' + l[1] + '</a>'; }).join(' · ') + '</p>' +
       '<p class="gc-hinweis">Keine Rechtsberatung – eine erste Einordnung nach den Regeln mit Stand 11/2026. Verbindlich ist die Auskunft der Bauaufsicht bzw. des Bezirksamts. Wir klären die Genehmigung bei jedem Angebot mit.</p>' +
-      '<div class="gc-act"><a class="btn btn-teal" href="#kontakt" id="gc-anfrage">Genehmigung mit uns klären</a><a class="btn gc-btn2" target="_blank" rel="noopener noreferrer" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(zusammen(e)) + '">Per WhatsApp fragen</a><button type="button" class="gc-again" id="gc-neu">Neu starten</button></div></div>';
+      '<div class="gc-act"><a class="btn btn-teal" href="#kontakt" id="gc-anfrage">Projekt anfragen</a><a class="btn gc-btn2" id="gc-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(zusammen(e)) + '">Anfrage per WhatsApp senden</a><button type="button" class="gc-again" id="gc-neu">Neu starten</button></div></div>';
     out.hidden = false;
     $('#gc-anfrage').addEventListener('click', function () { var ta = document.getElementById('fo-nachricht'); if (ta) ta.value = zusammen(e) + '\n\n' + (ta.value || ''); });
-    $('#gc-neu').addEventListener('click', function () { FRAGEN.forEach(function (k) { A[k] = null; }); $$('[data-v]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); zeige(); root.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    // WhatsApp: erst mit Anfragenummer speichern (wie im Anfrage-Assistenten); ältere fertig.js → normaler Link
+    $('#gc-wa').addEventListener('click', function (ev) {
+      if (!(window.MasarFertig && MasarFertig.whatsapp)) return;
+      ev.preventDefault();
+      MasarFertig.whatsapp({ text: zusammen(e), einstieg: 'genehmigung', leistung: 'Genehmigungs-Check: ' + e.titel,
+        details: (TXT.region[A.region] || '') + (A.wo ? ', ' + TXT.wo[A.wo] : ''), ort: { berlin: 'Berlin', hamburg: 'Hamburg' }[A.region] || '' });
+    });
+    $('#gc-neu').addEventListener('click', function () { FRAGEN.forEach(function (k) { A[k] = null; }); $$('[data-v]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); zeige(); root.scrollIntoView({ behavior: WEICH, block: 'start' });
+      // Fokus auf die erste Frage (der Knopf „Neu starten“ ist mit dem Ergebnis verschwunden)
+      var erste = $('[data-q] [data-v]'); if (erste) try { erste.focus({ preventScroll: true }); } catch (e) {} });
   }
   function zusammen(e) {
     var z = FRAGEN.filter(function (k) { return A[k] && !$('[data-q="' + k + '"]').hidden; }).map(function (k) { return TXT[k][A[k]]; }).join(', ');
@@ -125,7 +135,7 @@
         q.querySelectorAll('[data-v]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
         b.setAttribute('aria-pressed', 'true'); A[key] = b.getAttribute('data-v');
         zeige();
-        if (fertig()) setTimeout(function () { var o = $('#gc-out'); if (o && !o.hidden) o.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 60);
+        if (fertig()) setTimeout(function () { var o = $('#gc-out'); if (o && !o.hidden) o.scrollIntoView({ behavior: WEICH, block: 'nearest' }); }, 60);
       });
     });
   });

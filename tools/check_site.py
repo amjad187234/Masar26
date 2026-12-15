@@ -15,6 +15,7 @@ Prüfungen:
   sitemap    öffentliche Seiten fehlen in sitemap.xml / Einträge ohne Datei / noindex-Seiten in der Sitemap
   versionen  dieselbe JS/CSS-Datei mit verschiedenen ?v=-Versionen auf verschiedenen Seiten
   bloecke    Seiten ohne Footer-Claim (marke.py), ohne umbruch- oder schnell-Block
+  kopfcss    <style> im <body> mit Regeln für Kopfzeile, Seitenkopf oder Seitenbreite (greifen erst spät → Layout-Sprung)
 Öffentliche Seiten = alle .html außer tools/, admin/, data/, node_modules/, uploads/.
 """
 import argparse, collections, html.parser, os, re, sys, urllib.parse
@@ -23,7 +24,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(HERE, '..'))).rstrip('/')
 BASE = 'https://masar-werbeagentur.de'
 OHNE = ('tools/', 'admin/', 'data/', 'node_modules/', 'uploads/', '.git/', '.claude/', 'destadsmuur/')  # destadsmuur: eigenständige Kundenseite
-PRUEFUNGEN = ['links', 'anker', 'dateien', 'ids', 'alt', 'main', 'sitemap', 'versionen', 'bloecke']
+PRUEFUNGEN = ['links', 'anker', 'dateien', 'ids', 'alt', 'main', 'sitemap', 'versionen', 'bloecke', 'kopfcss']
+# Selektoren, die den ersten Bildschirm aufbauen: stehen sie in einem <style> im <body>, wendet der Browser sie erst an, wenn er
+# beim Laden dorthin gelesen hat – vorher kann er schon zeichnen (leistungen.html: Seitenkopf wuchs auf 100vh, CLS 0,20).
+KOPF_SEL = re.compile(r'(?:^|[},\s])(\.nav-inner|\.page-hero|\.hero-inner|\.hero|\.ph-inner|\.container|nav|header|body|html)\s*[{,]')
 # QR-Landingpages (noindex) mit eigener Mini-Fußzeile: ohne Claim und ohne <main> erlaubt
 SONDERSEITEN = {'qr.html', 'qr/index.html'}
 # Anker, die erst Skripte erzeugen oder die der Browser kennt
@@ -57,7 +61,8 @@ class Seite(html.parser.HTMLParser):
                     for teil in a[k].split(','):
                         u = teil.strip().split(' ')[0]
                         if u: self.dateien.append((tag, u, z))
-            if a.get('poster'): self.dateien.append((tag, a['poster'], z))
+            for k in ('poster', 'data-poster'):   # data-poster: Vorschaubild, das tools/seo/video_poster.py spät einsetzt
+                if a.get(k): self.dateien.append((tag, a[k], z))
         if tag == 'img' and 'alt' not in a: self.ohne_alt.append(z)
         if tag == 'link' and a.get('href'):
             rel = (a.get('rel') or '').lower()
@@ -254,6 +259,17 @@ def main():
             if '</head>' in s and '<!-- umbruch:start -->' not in s: fehlt.append('umbruch')
             if '</head>' in s and '<!-- schnell:start -->' not in s: fehlt.append('schnell')
             if fehlt: funde['bloecke'].append(f'{rel}: ohne ' + ', '.join(fehlt))
+
+    # kopfcss
+    if 'kopfcss' in aktiv:
+        for rel, s in quelltext.items():
+            i = s.find('</head>')
+            if i < 0: continue
+            for m in re.finditer(r'<style\b[^>]*>(.*?)</style>', s[i:], re.S):
+                treffer = sorted({x.group(1) for x in KOPF_SEL.finditer(re.sub(r'/\*.*?\*/', '', m.group(1), flags=re.S))})
+                if treffer:
+                    z = s.count('\n', 0, i + m.start()) + 1
+                    funde['kopfcss'].append(f'{rel}:{z}: <style> im <body> mit {", ".join(treffer)} – in den <head> verschieben')
 
     gesamt = 0
     print(f'{len(daten)} Seiten geprüft ({ROOT})')

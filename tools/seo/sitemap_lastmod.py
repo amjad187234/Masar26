@@ -1,8 +1,14 @@
 """<lastmod> in sitemap.xml ehrlich halten: Datum der letzten Änderung am *Inhalt* einer Seite.
 
 Google nutzt lastmod nur, wenn es „durchgehend und nachprüfbar stimmt“. Seitenweite Technik-Änderungen
-(Farben, Skripte, Fußzeile, Kopfbereich) zählen deshalb nicht – verglichen wird nur der sichtbare Haupttext
-(Überschriften, Absätze, Listen, Tabellen, Bildunterschriften, Bild-alt; ohne nav/footer/script/style/form).
+(Farben, Skripte, Fußzeile, CSS) zählen deshalb nicht – verglichen werden:
+- der sichtbare Haupttext (Überschriften, Absätze, Listen, Tabellen, Bildunterschriften, Bild-alt;
+  ohne nav/footer/script/style/form),
+- FAQ-Fragen und -Antworten (<button class="faq-q">, <div class="faq-a"> – auch Antworten ohne <p>),
+- <title>, Meta-Beschreibung und der Text aller JSON-LD-Blöcke (ohne „dateModified“, das datemod_sync.py
+  aus diesem Datum setzt). Laut Google gelten auch Änderungen an strukturierten Daten als wesentlich.
+Umstellung 14.12.2026 (Masar 2027, SEO-07): Gespeicherte Werte der alten Berechnung (nur Haupttext) werden
+übernommen, wenn der Haupttext gleich geblieben ist – das Datum bleibt dann stehen (keine falschen „heute“-Daten).
 
     python3 tools/seo/sitemap_lastmod.py          lastmod aktualisieren (Inhalt geändert → heute)
     python3 tools/seo/sitemap_lastmod.py --dry    nur anzeigen
@@ -49,14 +55,55 @@ class Text(HTMLParser):
         if not self.skip and self.inhalt: self.teile.append(d)
 
 
-def inhalt_hash(s):
-    # sitzenweite Technik-Blöcke vorher entfernen
+class TextFaq(Text):
+    """Wie Text, zählt aber FAQ-Fragen (<button class="faq-q">) und FAQ-Antworten (<div class="faq-a">) mit –
+    auch wenn die Antwort direkt im div steht (ohne <p>)."""
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        kl = a.get('class') or ''
+        if tag not in LEER and re.search(r'\bfaq-[qa]\b', kl) and not self.skip:
+            self.stack.append((tag, False, True)); self.inhalt += 1
+            return
+        super().handle_starttag(tag, attrs)
+
+
+def _ohne_datum(o):
+    if isinstance(o, dict): return {k: _ohne_datum(v) for k, v in o.items() if k != 'dateModified'}
+    if isinstance(o, list): return [_ohne_datum(x) for x in o]
+    return o
+
+
+def kopf_text(s):
+    """<title>, Meta-Beschreibung und JSON-LD (normalisiert, ohne dateModified) – für den Inhalts-Hash."""
+    teile = []
+    m = re.search(r'<title>(.*?)</title>', s, re.S)
+    if m: teile.append(m.group(1))
+    m = re.search(r'<meta name="description" content="([^"]*)"', s)
+    if m: teile.append(m.group(1))
+    for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', s, re.S):
+        try: teile.append(json.dumps(_ohne_datum(json.loads(m.group(1))), ensure_ascii=False, sort_keys=True))
+        except ValueError: teile.append(re.sub(r'"dateModified"\s*:\s*"[^"]*"', '', m.group(1)))
+    return '\n'.join(teile)
+
+
+def _haupttext(s, parser):
+    # seitenweite Technik-Blöcke vorher entfernen
     s = re.sub(r'<!-- (\w+):start -->.*?<!-- \1:ende -->', '', s, flags=re.S)
-    p = Text()
+    p = parser()
     try: p.feed(s)
     except Exception: pass
     # ohne Leerraum und weiche Trennstriche: <span class="nw"> oder entfernte &shy; sind keine Inhaltsänderung
-    t = re.sub(r'\s+', '', ''.join(p.teile)).replace('­', '')
+    return re.sub(r'\s+', '', ''.join(p.teile)).replace('­', '')
+
+
+def inhalt_hash_v1(s):
+    """Alte Berechnung (bis 14.12.2026): nur der sichtbare Haupttext – nur noch für die Übernahme gespeicherter Werte."""
+    return hashlib.sha1(_haupttext(s, Text).encode('utf-8')).hexdigest()[:16]
+
+
+def inhalt_hash(s):
+    t = _haupttext(s, TextFaq) + '\x00' + re.sub(r'\s+', '', kopf_text(s)).replace('­', '')
     return hashlib.sha1(t.encode('utf-8')).hexdigest()[:16]
 
 
@@ -109,7 +156,10 @@ def main():
             if kopf and inhalt_hash(kopf) != h: d = heute
             sp[rel] = [h, d]
         elif sp[rel][0] != h:
-            sp[rel] = [h, heute]
+            if sp[rel][0] == inhalt_hash_v1(open(p, encoding='utf-8').read()):
+                sp[rel] = [h, sp[rel][1]]      # gespeichert mit der alten Berechnung, Haupttext unverändert → Datum bleibt
+            else:
+                sp[rel] = [h, heute]
         d = sp[rel][1]
         if alt and alt[:10] > d: d = alt[:10]   # späteres Handdatum behalten
         if d == (alt or '')[:10]: return m.group(0)

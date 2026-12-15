@@ -12,12 +12,11 @@ header('Cache-Control: no-store');
 header('X-Frame-Options: DENY');
 header('Referrer-Policy: no-referrer');
 
-session_set_cookie_params(['lifetime' => 0, 'path' => '/admin/', 'secure' => !empty($_SERVER['HTTPS']), 'httponly' => true, 'samesite' => 'Strict']);
-session_name('masar_anf');
-session_start();
-if (empty($_SESSION['ok'])) { header('Location: /admin/anfragen.php'); exit; }
+require_once dirname(__DIR__) . '/inc/ki_generator.php';   // bindet inc/schutz.php ein
 
-require_once dirname(__DIR__) . '/inc/ki_generator.php';
+// gleiche Sitzung wie /admin/anfragen.php (inkl. Abmeldung nach 30 Min. ohne Aktivität)
+masar_admin_sitzung();
+if (empty($_SESSION['ok'])) { header('Location: /admin/anfragen.php'); exit; }
 
 function h($s): string { return htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8'); }
 
@@ -43,17 +42,18 @@ if (function_exists('curl_init')) {
 }
 $z[] = ['Verbindung zu api.anthropic.com', $api[0], $api[1]];
 $z[] = ['Schlüssel in kontakt-config.php (anthropic_key)', $c['key'] !== '' ? 'eingetragen (…' . substr($c['key'], -4) . ')' : 'fehlt – Generator bleibt unsichtbar', $c['key'] !== ''];
-$z[] = ['Modell', $c['model'] . (isset(KG_PREISE[$c['model']]) ? '' : ' (Preis unbekannt – wird wie das teuerste gerechnet)'), true];
+$z[] = ['Modell', $c['model'] . (kg_modell_ok($c['model']) ? '' : ' – nicht unterstützt, Generator bleibt aus. Erlaubt: ' . implode(', ', array_keys(KG_PREISE))), kg_modell_ok($c['model'])];
 $verbraucht = kg_db() ? kg_kosten_monat() : 0.0;
 $z[] = ['Monatsbudget', number_format($verbraucht, 4, ',', '.') . ' von ' . number_format($c['budget'], 2, ',', '.') . ' (ca. Euro)', $verbraucht < $c['budget']];
 $z[] = ['Notschalter (ki_generator_aus)', $c['aus'] ? 'AN – Generator abgeschaltet' : 'aus', !$c['aus']];
 
 $test = '';
-if (isset($_GET['test']) && $c['key'] !== '' && function_exists('curl_init')) {
+if (isset($_GET['test']) && $c['key'] !== '' && function_exists('curl_init') && kg_modell_ok($c['model'])) {
     $ch = curl_init(KG_API);
     curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 30,
         CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'x-api-key: ' . $c['key'], 'anthropic-version: ' . KG_API_VERSION],
-        CURLOPT_POSTFIELDS => json_encode(['model' => $c['model'], 'max_tokens' => 50, 'thinking' => ['type' => 'disabled'], 'messages' => [['role' => 'user', 'content' => 'Antworte nur mit dem Wort: bereit']]])]);
+        // Denk-Einstellung je Modell wie im Generator (kg_modell_parameter)
+        CURLOPT_POSTFIELDS => json_encode(['model' => $c['model'], 'messages' => [['role' => 'user', 'content' => 'Antworte nur mit dem Wort: bereit']]] + kg_modell_parameter($c['model'], 50))]);
     $roh = (string) curl_exec($ch); $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE); curl_close($ch);
     $a = json_decode($roh, true);
     $txt = ''; foreach (($a['content'] ?? []) as $b) { if (($b['type'] ?? '') === 'text') $txt .= $b['text']; }

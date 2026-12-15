@@ -7,12 +7,11 @@ from PIL import Image
 
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
 A, Z = '<!-- referenzen:start -->', '<!-- referenzen:ende -->'
-LR = [('leuchtlogo-rund-bside-montiert-01', 'Runder Leuchtausleger an der Fassade, montiert'), ('leuchtreklame-berlin-08', 'Leuchtreklame, montiert am Eröffnungstag'), ('leuchtreklame-berlin-09', 'Fassadenschrift über einem Ladengeschäft'), ('leuchtkasten-rund-werkstatt-01', 'Runder Leuchtkasten beim Testlauf in der Werkstatt')]
+LR = [('leuchtlogo-rund-bside-montiert-01', 'Runder Leuchtausleger an der Fassade, montiert'), ('leuchtreklame-berlin-08', 'Leuchtreklame, montiert am Eröffnungstag'), ('leuchtreklame-berlin-09', 'Fassadenschrift über einem Ladengeschäft'), ('leuchtkasten-rund-werkstatt-01', 'Runder Leuchtkasten beim Testlauf vor der Montage')]
 FZ = [('fahrzeugbeschriftung-berlin-04', 'Transporter mit Seitenbeschriftung, fertig'), ('fahrzeugfolierung-berlin-01', 'Vollfolierung eines Imbisswagens'), ('fahrzeugbeschriftung-berlin-01', 'Folie wird auf die Schiebetür aufgezogen')]
-SF = [('schaufensterfolie-store-hamburg-01', 'Store-Front vor der Eröffnung: Oscar Jacobson, Hamburg'), ('schaufensterbeschriftung-showroom-berlin-02', 'Folienschrift für LAUFEN Berlin Gallery'), ('schaufensterfolie-fahrschule-01', 'Bedruckte Schaufensterfolie mit freiem Sichtfenster')]
+SF = [('schaufensterfolie-store-hamburg-01', 'Store-Front vor der Eröffnung: Oscar Jacobson, Hamburg'), ('schaufensterbeschriftung-showroom-berlin-02', 'Folienschrift für den Showroom einer Badmarke'), ('schaufensterfolie-fahrschule-01', 'Bedruckte Schaufensterfolie mit freiem Sichtfenster')]
 DR = [('grossformatdruck-werkstatt-01', 'Großformatdruck in unserer Partnerwerkstatt'), ('imbisswagen-menuetafeln-01', 'Menütafel, Aufsteller und Blenden für einen Imbisswagen'), ('menuetafel-imbiss-montiert-01', 'Menütafel über der Theke eines Imbisses')]
-MIX = [('leuchtreklame-berlin-08', 'Leuchtreklame am Eröffnungstag'), ('fahrzeugbeschriftung-berlin-04', 'Transporter mit Seitenbeschriftung'), ('schaufensterbeschriftung-showroom-berlin-02', 'Schaufensterbeschriftung für LAUFEN Berlin Gallery')]
-HH = [('schaufensterfolie-store-hamburg-01', 'Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung'), ('schaufensterfolie-store-hamburg-02', 'Logo und „Opening Soon“ als Folienplott'), ('schaufensterfolie-store-hamburg-03', 'Folie wird von innen verklebt')]
+MIX = [('leuchtreklame-berlin-08', 'Leuchtreklame am Eröffnungstag'), ('fahrzeugbeschriftung-berlin-04', 'Transporter mit Seitenbeschriftung'), ('schaufensterbeschriftung-showroom-berlin-02', 'Schaufensterbeschriftung für den Showroom einer Badmarke')]
 SEITEN = {
     'leuchtreklame-berlin.html': ('Leuchtreklame aus unseren Projekten', LR),
     'aussenwerbung-berlin.html': ('Außenwerbung aus unseren Projekten', LR),
@@ -23,10 +22,11 @@ SEITEN = {
     'fensterfolie-berlin.html': ('Fensterfolie aus unseren Projekten', SF),
     'print.html': ('Druck aus unseren Projekten', DR),
     'pvc-banner-berlin.html': ('Großformatdruck aus unseren Projekten', DR),
-    'werbeagentur-nrw.html': ('Beispiele aus unseren Projekten in Berlin', MIX),
-    'werbeagentur-hamburg.html': ('Aus unserem Projekt in Hamburg', HH),
-    'leuchtreklame-nrw.html': ('Leuchtreklame aus unseren Projekten in Berlin', LR),
-    'fahrzeugbeschriftung-nrw.html': ('Fahrzeuge aus unseren Projekten in Berlin', FZ),
+    # Überschriften ohne „in Berlin“: die erste Karte ist immer das Hamburger Projekt (Audit H-08)
+    'werbeagentur-nrw.html': ('Beispiele aus unseren Projekten in Berlin und Hamburg', MIX),
+    # werbeagentur-hamburg.html: Projekt steht dort als eigener Abschnitt direkt nach dem Kopf (tools/folien/hamburg_page.py)
+    'leuchtreklame-nrw.html': ('Leuchtreklame aus unseren Projekten', LR),
+    'fahrzeugbeschriftung-nrw.html': ('Fahrzeuge aus unseren Projekten', FZ),
 }
 
 
@@ -38,16 +38,18 @@ def vorschau(name):
     return f'/referenzen/{name}-480.webp', w, h
 
 
-PROJEKT = ('schaufensterfolie-store-hamburg-01', 'Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung')   # auf jeder Seite an erster Stelle (Inhaber, 23.11.2026)
+PROJEKT = ('schaufensterfolie-store-hamburg-01', 'Projekt im Fokus: Schaufensterfolie zur Store-Eröffnung, Hamburg')   # auf jeder Seite an erster Stelle (Inhaber, 23.11.2026)
+PROJEKT_LINK = '/projekt-schaufensterfolie-hamburg.html'   # Projektseite (Fallstudie); alle anderen Karten führen zu /referenzen.html
 
 
 def block(titel, bilder):
     karten = ''
-    if all(n != PROJEKT[0] for n, _ in bilder): bilder = [PROJEKT] + list(bilder)[:3]   # höchstens vier Karten, damit keine einzelne umbricht
+    bilder = [PROJEKT] + [b for b in bilder if b[0] != PROJEKT[0]][:3]   # Projekt immer zuerst, höchstens vier Karten
     for name, cap in bilder:
         url, w, h = vorschau(name)
+        ziel = PROJEKT_LINK if name == PROJEKT[0] else '/referenzen.html'
         karten += (f'<figure style="margin:0;background:#fff;border:1px solid var(--border,#e0eaea);border-radius:12px;overflow:hidden">'
-                   f'<a href="/referenzen.html" style="display:block"><img src="{url}" width="{w}" height="{h}" alt="{cap}" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"></a>'
+                   f'<a href="{ziel}" style="display:block"><img src="{url}" width="{w}" height="{h}" alt="{cap}" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"></a>'
                    f'<figcaption style="padding:.7rem .9rem;font-size:14px;color:var(--muted,#5a7070);line-height:1.5">{cap}</figcaption></figure>')
     return (f'{A}\n<section class="section" id="arbeiten" style="padding:3rem 0">\n  <div class="container">\n'
             f'    <div class="sec-head reveal" style="margin-bottom:1.2rem;text-align:center"><span class="eyebrow">Aus unserer Arbeit</span>'

@@ -8,11 +8,13 @@
  *
  * Ablauf: sitemap.xml lesen, nur URLs melden, deren <lastmod> sich seit der
  * letzten Meldung geändert hat, Stand in data/indexnow.json merken.
- * ?alle=1 meldet einmalig alle URLs (z. B. beim ersten Mal).
- * ?test=1 zeigt nur an, was gemeldet würde, ohne zu senden.
+ * ?alle=1&k=SCHLÜSSEL meldet einmalig alle URLs (z. B. nach einer großen Umstellung);
+ *   SCHLÜSSEL = Cron-Schlüssel aus /admin/anfragen.php → Einstellungen. Ohne Schlüssel wird nichts gesendet,
+ *   damit Fremde keine Vollmeldungen auslösen (SEO-08, 14.12.2026).
+ * ?test=1 zeigt nur an, was gemeldet würde, ohne zu senden (auch mit ?alle=1, ohne Schlüssel).
  *
- * Schutz: höchstens ein Versand alle 10 Minuten; doppelte Aufrufe melden
- * nichts doppelt. Der Schlüssel ist öffentlich (so verlangt es IndexNow).
+ * Schutz: höchstens ein Versand alle 10 Minuten, nach Fehlantworten 1 h, 6 h, 24 h; doppelte Aufrufe melden
+ * nichts doppelt. Der IndexNow-Schlüssel ist öffentlich (so verlangt es IndexNow).
  */
 
 declare(strict_types=1);
@@ -37,7 +39,18 @@ function seite(string $titel, string $inhalt): void
     exit;
 }
 
-$e = indexnow_melden(isset($_GET['alle']), isset($_GET['test']));
+$alle = isset($_GET['alle']);
+$test = isset($_GET['test']);
+if ($alle && !$test && PHP_SAPI !== 'cli') {
+    require_once __DIR__ . '/inc/sekretaer.php';
+    if (!sek_cron_schluessel_ok((string) ($_GET['k'] ?? ''))) {
+        http_response_code(403);
+        seite('IndexNow', '<h1>Vollmeldung nur mit Schlüssel</h1><p>Eine Meldung aller Seiten (<code>?alle=1</code>) braucht den Cron-Schlüssel: '
+            . '<code>indexnow.php?alle=1&amp;k=SCHLÜSSEL</code>. Den Schlüssel zeigt <code>/admin/anfragen.php</code> → Einstellungen.</p>'
+            . '<p class="m">Ohne <code>?alle=1</code> meldet diese Seite wie gewohnt nur geänderte Seiten. Es wurde nichts gesendet.</p>');
+    }
+}
+$e = indexnow_melden($alle, $test);
 $liste = '<ul>' . implode('', array_map(fn($u) => '<li>' . h($u) . '</li>', array_slice($e['urls'], 0, 200))) . '</ul>';
 $n = count($e['urls']);
 
@@ -50,7 +63,9 @@ switch ($e['status']) {
     case 'test':
         seite('IndexNow – Test', '<h1>Test: ' . $n . ' Seite(n) würden gemeldet</h1>' . $liste . '<p class="m">Nichts gesendet. Ohne <code>?test=1</code> aufrufen, um wirklich zu melden.</p>');
     case 'pause':
-        seite('IndexNow', '<h1>Bitte kurz warten</h1><p>Die letzte Meldung ist weniger als 10 Minuten her. Bitte später noch einmal öffnen.</p>');
+        seite('IndexNow', '<h1>Bitte später noch einmal</h1><p>Die letzte Meldung ist zu kurz her'
+            . ($e['fehler'] > 0 ? ' (nach ' . $e['fehler'] . ' Fehlantwort(en) wartet IndexNow länger)' : '') . '. '
+            . 'Nächster Versuch in etwa ' . max(1, (int) ceil($e['warten'] / 60)) . ' Minuten.</p>');
     case 'gemeldet':
         seite('IndexNow', '<h1>Gemeldet ✓</h1><p class="ok">' . $n . ' Seite(n) an IndexNow gesendet (Antwort ' . $e['code'] . ').</p>' . $liste
             . '<p class="m">Bing, Yandex und weitere Suchmaschinen erhalten die Meldung. Läuft der Cronjob (cron.php), geschieht das nach jedem „Bereitstellen“ von selbst.</p>');

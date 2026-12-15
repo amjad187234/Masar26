@@ -129,7 +129,7 @@ def build(c):
     n, s = c['name'], c['short']
     NRW = c.get('nrw')
     f = f'werbeagentur-{c["slug"]}.html'; url = BASE + f
-    nah = 'im Einsatzgebiet unseres Teams in NRW' if NRW else ('direkt an der Berliner Stadtgrenze' if c['km'] == 0 else f'rund {c["km"]} km von unserem Studio in Berlin-Wedding')
+    nah = 'im Einsatzgebiet unserer Partnerbetriebe in NRW' if NRW else ('direkt an der Berliner Stadtgrenze' if c['km'] == 0 else f'rund {c["km"]} km von unserem Studio in Berlin-Wedding')
     title = f'Werbeagentur {s}: Schilder, Werbetechnik & Design | Masar'
     if len(title) > 60: title = f'Werbeagentur {s}: Werbetechnik & Design | Masar'
     if len(title) > 60: title = f'Werbeagentur {s} – Schilder & Design | Masar'
@@ -137,7 +137,7 @@ def build(c):
     desc = f'Werbeagentur für {s}: Schilder ab {"59" if NRW else "45"} €, Leuchtreklame, Schaufenster, Fahrzeugbeschriftung, Banner, Logo und Website – Montage vor Ort, Angebot in 24 h.'
     if len(desc) > 158: desc = f'Werbeagentur für {s}: Schilder, Leuchtreklame, Schaufenster, Fahrzeuge, Banner, Logo und Website – Montage vor Ort, Angebot in 24 h.'
     faq = [
-     (f'Kommen Sie für die Montage nach {n}?', (f'Ja. Unser Team in NRW kommt zu Ihnen nach {n}, misst auf und montiert Schilder, Leuchtreklame, Folien und Banner vor Ort. Unser Firmensitz ist in Berlin.' if c.get('nrw') else f'Ja. {n} liegt {nah}. Wir messen vor Ort auf und montieren Schilder, Leuchtreklame, Folien und Banner bei Ihnen.')),
+     (f'Kommen Sie für die Montage nach {n}?', (f'Ja. Unsere Partnerbetriebe in NRW kommen zu Ihnen nach {n}, messen auf und montieren Schilder, Leuchtreklame, Folien und Banner vor Ort. Unser Firmensitz ist in Berlin.' if c.get('nrw') else f'Ja. {n} liegt {nah}. Aufmaß und Montage von Schildern, Leuchtreklame, Folien und Banner organisieren wir bei Ihnen vor Ort.')),
      ('Was kostet die Anfahrt?', 'Die Anfahrt ist im Festpreis enthalten und dort einzeln ausgewiesen – Sie wissen vorher genau, was Sie zahlen. Für reine Druck- und Designaufträge fällt keine Anfahrt an.'),
      ('Wie schnell bekomme ich ein Angebot?', 'In der Regel innerhalb von 24 Stunden. Ein Foto vom Ort und Ihr Logo reichen für ein erstes Angebot.'),
      ('Brauche ich eine Genehmigung für mein Schild?', 'Das hängt von Größe, Lage und Gemeinde ab. Wir prüfen vor dem Auftrag, was an Ihrer Fassade erlaubt ist, und sagen Ihnen, ob ein Antrag nötig ist.'),
@@ -156,7 +156,7 @@ def build(c):
           <a href="#leistungen" class="btn btn-teal">Leistung wählen ↓</a>
           <a href="{w}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">{I['wa']}WhatsApp schreiben</a>
         </div>
-        <div class="hero-trust"><span class="hero-trust-txt">{'Team vor Ort in NRW' if NRW else (nah.capitalize() if c['km'] == 0 else 'Studio in Berlin-Wedding · ' + str(c['km']) + ' km entfernt')} · Montage vor Ort · Angebot in 24 h</span></div>
+        <div class="hero-trust"><span class="hero-trust-txt">{'Partnerbetriebe vor Ort in NRW' if NRW else (nah.capitalize() if c['km'] == 0 else 'Studio in Berlin-Wedding · ' + str(c['km']) + ' km entfernt')} · Montage vor Ort · Angebot in 24 h</span></div>
       </div>
       <div class="hero-visual">
         <img class="hero-shot" src="/aussenwerbung-720.webp" srcset="/aussenwerbung-360.webp 360w, /aussenwerbung-540.webp 540w, /aussenwerbung-720.webp 720w, /aussenwerbung.webp 1080w" sizes="360px" width="1080" height="1350" alt="Außenwerbung, Schilder und Leuchtreklame von Masar Werbeagentur" loading="eager" fetchpriority="high">
@@ -205,7 +205,7 @@ def build(c):
     <div class="ua-steps">
       <div><h4>Anfragen</h4><p>Leistung wählen, kurz beschreiben, Foto oder Logo mitschicken – per Formular oder WhatsApp.</p></div>
       <div><h4>Festpreis</h4><p>Innerhalb von 24 Stunden bekommen Sie ein klares Angebot mit Entwurf, ohne Überraschungen.</p></div>
-      <div><h4>Umsetzung</h4><p>Wir produzieren und montieren bei Ihnen in {esc(n)} – oder liefern Druck und Design direkt zu Ihnen.</p></div>
+      <div><h4>Umsetzung</h4><p>Produktion und Montage koordinieren wir mit unseren Partnerbetrieben bei Ihnen in {esc(n)} – oder liefern Druck und Design direkt zu Ihnen.</p></div>
     </div>
     <p style="text-align:center;margin-top:1.4rem;font-size:15px;color:var(--muted)">Eigene Arbeiten ansehen: <a href="/referenzen.html" style="color:var(--teal-ink);font-weight:700">Referenzen →</a></p>
   </div>
@@ -239,25 +239,23 @@ def build(c):
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <div class="form-grid">
           <div class="fg"><label for="fo-name">Name *</label><input type="text" id="fo-name" name="name" autocomplete="name" placeholder="Vor- und Nachname" required></div>
-          <div class="fg"><label for="fo-telefon">Telefon / WhatsApp</label><input type="tel" id="fo-telefon" name="telefon" autocomplete="tel" placeholder="+49 ..."></div>
+          <div class="fg"><label for="fo-telefon">Telefon / WhatsApp</label><input type="tel" id="fo-telefon" name="telefon" autocomplete="tel" placeholder="+49 ..." aria-describedby="fo-email-oder"></div>
         </div>
         <div class="form-grid">
-          <div class="fg"><label for="fo-email">E-Mail *</label><input type="email" id="fo-email" name="email" autocomplete="email" placeholder="info@beispiel.de" required></div>
+          <div class="fg"><label for="fo-email">E-Mail</label><input type="email" id="fo-email" name="email" autocomplete="email" placeholder="info@beispiel.de" aria-describedby="fo-email-oder"></div>
           <div class="fg"><label for="betreffInput">Leistung *</label><input type="text" id="betreffInput" name="betreff" placeholder="z. B. Schild und Schaufenster in {esc(s)}" required></div>
         </div>
+        <p class="kontakt-oder" id="fo-email-oder">Telefon oder E-Mail – eines reicht.</p>
         <div class="fg"><label for="fo-nachricht">Ihre Nachricht</label><textarea id="fo-nachricht" name="nachricht" placeholder="Was soll es werden, ungefähre Größe, Wunschtermin – ein paar Stichworte reichen."></textarea></div>
         <div class="fg"><label for="fo-datei">Foto oder Logo (optional)</label><input type="file" id="fo-datei" name="attachment" accept="image/*,.pdf,.svg,.ai,.eps" style="background:#fff;border:1px dashed var(--border);border-radius:8px;padding:11px 14px;color:var(--muted);font-family:'Barlow',sans-serif;font-size:14px;width:100%;cursor:pointer;"></div>
-        <div class="consent-row">
-          <input type="checkbox" id="fo-consent" name="consent" required>
-          <label for="fo-consent">Ich habe die <a href="/datenschutz.html">Datenschutzerklärung</a> zur Kenntnis genommen und stimme der Verarbeitung meiner Daten zu (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO). *</label>
-        </div>
+        <p class="consent-note">Wir verarbeiten Ihre Angaben nur zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
         <button type="submit" class="submit-btn">✓ Anfrage senden – kostenlos &amp; unverbindlich</button>
         <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:.6rem;">Oder direkt per <a href="{w}" target="_blank" rel="noopener noreferrer">WhatsApp</a> · Antwort innerhalb von 24 Stunden.</p>
       </form>
     </div></noscript>
   </div>
 </section>
-{'' if 'assistent.js' in FOOT else '<script src="/assistent.js?v=14" defer></script>'}
+{'' if 'assistent.js' in FOOT else '<script src="/assistent.js?v=16" defer></script>'}
 <script>
 document.querySelectorAll('[data-betreff]').forEach(function(a){{a.addEventListener('click',function(){{var i=document.getElementById('betreffInput');var b=a.getAttribute('data-betreff');if(i){{i.value=b;}}var p=document.getElementById('uaPick');if(p){{p.textContent='Ausgewählt: '+b+' – ergänzen Sie einfach ein paar Stichworte.';p.className='ua-pick on';}}setTimeout(function(){{var n=document.getElementById('fo-name');if(n){{n.focus({{preventScroll:true}});}}}},450);}});}});
 </script>

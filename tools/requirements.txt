@@ -1,0 +1,8 @@
+# Python-Pakete für Pipeline und Prüfer (tools/build_all.py, tools/check_site.py, tools/seo/seo_check.py, tools/checks/).
+# Alles andere ist Standardbibliothek. Pillow liest Bildgrößen (nrw_pages.py, referenzen_slides.py, referenzen_einbau.py,
+# schnell.py, seo_check.py). Nicht nötig für die Pipeline: numpy (nur tools/video/musik.py).
+# Installieren:  python3.13 -m pip install --require-hashes -r tools/requirements.txt
+# Hashwerte: Wheel für CPython 3.13 / Linux x86_64 (GitHub-Runner ubuntu-24.04) und Quellpaket (geprüft 14.12.2026).
+pillow==13.0.0 \
+    --hash=sha256:5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582 \
+    --hash=sha256:cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510

@@ -1,0 +1,1115 @@
+{
+ "_hinweis": "Bestandsliste der Preisnennungen OHNE Leistungswort (Tabellenzellen, Paketkarten, umbrochene Texte) – gelesen von tools/checks/preise_check.py. Nur Seitentexte (öffentlich). Eine neue oder geänderte Nennung meldet der Prüfer als „neue Preisnennung … ohne PD-ID“ (auch mit --kurz). Neu schreiben (python3 tools/checks/preise_check.py --bestand-schreiben) erst, wenn jede gemeldete Nennung geprüft ist (aktiver Listenpreis, Rechenbeispiel oder PD-Eintrag); offene Preisfragen gehören in preise_offen.json, nicht hierher. „kontext“ = erste Fundstelle zum Lesen, nicht Teil des Schlüssels.",
+ "nennungen": [
+  {
+   "datei": "assistent.js",
+   "betrag": 1890,
+   "anzahl": 1,
+   "kontext": "belle grafikdesign-berlin.html (Corporate-Design-Paket dort ab 1.890 €"
+  },
+  {
+   "datei": "aussenwerbung-berlin.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "\"description\": \"Außenwerbung ab 290 € netto"
+  },
+  {
+   "datei": "blog/aussenwerbung-berlin-ratgeber.html",
+   "betrag": 119,
+   "anzahl": 1,
+   "kontext": "ab 119 €"
+  },
+  {
+   "datei": "blog/aussenwerbung-berlin-ratgeber.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "ab 149 €"
+  },
+  {
+   "datei": "blog/fahrzeugbeschriftung-kosten-berlin.html",
+   "betrag": 290,
+   "anzahl": 4,
+   "kontext": "Preise aus Berlin: Schriftzug ab 290 €"
+  },
+  {
+   "datei": "blog/fahrzeugbeschriftung-tipps.html",
+   "betrag": 79,
+   "anzahl": 1,
+   "kontext": "rnleistung – eine kurze Zeile: „Elektriker Berlin\", „Umzüge ab 79 €"
+  },
+  {
+   "datei": "blog/fahrzeugbeschriftung-tipps.html",
+   "betrag": 5000,
+   "anzahl": 1,
+   "kontext": "Vollfolierung LKW/Auflieger: ab 5.000 €"
+  },
+  {
+   "datei": "blog/firmenschild-kosten-berlin.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "nbeleuchtet (je Buchstabe) ab 119 € netto                   ab 139 € netto"
+  },
+  {
+   "datei": "blog/leasingrueckgabe-fahrzeugbeschriftung-entfernen.html",
+   "betrag": 340,
+   "anzahl": 1,
+   "kontext": "ng gibt es bei uns ab 290 €                   in Berlin und ab 340 €"
+  },
+  {
+   "datei": "blog/leuchtreklame-kosten-berlin.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "nbeleuchtet (je Buchstabe) ab 119 € netto                   ab 139 € netto"
+  },
+  {
+   "datei": "blog/leuchtreklame-kosten-berlin.html",
+   "betrag": 149,
+   "anzahl": 2,
+   "kontext": "\"text\": \"Bei uns ab 149 € netto"
+  },
+  {
+   "datei": "blog/leuchtreklame-kosten-berlin.html",
+   "betrag": 179,
+   "anzahl": 2,
+   "kontext": "ab 149 € netto                   je Buchstabe in Berlin und ab 179 € netto"
+  },
+  {
+   "datei": "blog/praxisschild-regeln-kosten.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "o                  , Sprechzeiten als Folie auf der Glastür ab 149 € netto"
+  },
+  {
+   "datei": "blog/reinigungsfirma-werbung.html",
+   "betrag": 729,
+   "anzahl": 2,
+   "kontext": "euge, Kleidung mit Logo, Aufkleber und Drucksachen – Pakete ab 729 € netto"
+  },
+  {
+   "datei": "blog/schaufensterbeschriftung-tipps.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "undschaft eher ab als sie anzuziehen. Professionelle Folien ab 149 € netto"
+  },
+  {
+   "datei": "blog/werbetechnik-trends-2026.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "Schriftzug + Logo PKW/Transporter ab 290 € netto"
+  },
+  {
+   "datei": "blog/werbetechnik-trends-2026.html",
+   "betrag": 2500,
+   "anzahl": 1,
+   "kontext": "Outdoor-Displays (wetterfest, IP65): ab 2.500 €"
+  },
+  {
+   "datei": "blog/werbetechnik-trends-2026.html",
+   "betrag": 8000,
+   "anzahl": 1,
+   "kontext": "LED-Videowand (modularer Aufbau): ab 8.000 €"
+  },
+  {
+   "datei": "blog/werbung-fahrschule.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "€ netto                   , das Design für den Preisaushang ab 290 € netto"
+  },
+  {
+   "datei": "blog/werbung-immobilienmakler.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "netto                   und das Design einer Exposé-Vorlage ab 290 € netto"
+  },
+  {
+   "datei": "blog/werbung-immobilienmakler.html",
+   "betrag": 699,
+   "anzahl": 2,
+   "kontext": "üro Objektschilder, Schaufenster, Exposé und Fotos – Pakete ab 699 € netto"
+  },
+  {
+   "datei": "blog/werbung-sprachschule-akademie.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "€ netto                   , das Design eines Kursprogramms ab 290 € netto"
+  },
+  {
+   "datei": "digital.html",
+   "betrag": 490,
+   "anzahl": 5,
+   "kontext": "kedIn, TikTok & YouTube, Reels, Meta Ads, monatliches Paket ab 490 € netto"
+  },
+  {
+   "datei": "fahrzeugbeschriftung-berlin.html",
+   "betrag": 290,
+   "anzahl": 4,
+   "kontext": "gn, Druck und Montage aus einer Hand. Firmenangebot in 24h! ab 290 € netto"
+  },
+  {
+   "datei": "fahrzeugbeschriftung-nrw.html",
+   "betrag": 340,
+   "anzahl": 4,
+   "kontext": "ontage durch Partnerbetriebe vor Ort. Firmenangebot in 24h! ab 340 € netto"
+  },
+  {
+   "datei": "grafikdesign-berlin.html",
+   "betrag": 90,
+   "anzahl": 1,
+   "kontext": "PDF/X-3 oder PDF/X-4. Damit die Druckerei nicht nachfragt. Ab 90 € netto"
+  },
+  {
+   "datei": "grafikdesign-berlin.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "eisekarten-Design Layout mehrseitig, Speisen- und Preissatz ab 290 € netto"
+  },
+  {
+   "datei": "grafikdesign-berlin.html",
+   "betrag": 390,
+   "anzahl": 2,
+   "kontext": "va-Vorlage, damit Ihr Team selbst posten kann. Template-Set ab 390 € netto"
+  },
+  {
+   "datei": "grafikdesign-berlin.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "n wir behutsam, ohne den Wiedererkennungswert zu verlieren. Ab 490 € netto"
+  },
+  {
+   "datei": "grafikdesign-berlin.html",
+   "betrag": 790,
+   "anzahl": 4,
+   "kontext": "ogo plus Basis-CI (Farbwelt, Typografie, Mini-Guide) kostet ab 790 € netto"
+  },
+  {
+   "datei": "grafikdesign-berlin.html",
+   "betrag": 1890,
+   "anzahl": 4,
+   "kontext": "o, Logo mit Basis-CI ab 790 € netto, Corporate-Design-Paket ab 1.890 € netto"
+  },
+  {
+   "datei": "index.html",
+   "betrag": 29,
+   "anzahl": 1,
+   "kontext": "Banner ab 29 €/m²"
+  },
+  {
+   "datei": "index.html",
+   "betrag": 45,
+   "anzahl": 1,
+   "kontext": "ab 45 €"
+  },
+  {
+   "datei": "index.html",
+   "betrag": 149,
+   "anzahl": 2,
+   "kontext": "ab 149 € je Buchstabe"
+  },
+  {
+   "datei": "index.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "ab 290 €"
+  },
+  {
+   "datei": "index.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "Logo ab 490 €"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 69,
+   "anzahl": 1,
+   "kontext": "ab 69 € netto"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 149,
+   "anzahl": 3,
+   "kontext": "anzleiname und Bürozeiten auf der Glastür, Logo am Empfang. Ab 149 € netto"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 190,
+   "anzahl": 2,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 240,
+   "anzahl": 1,
+   "kontext": "ab 240 € netto"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 290,
+   "anzahl": 3,
+   "kontext": "mit Namen, Berufsbezeichnungen und Tätigkeitsschwerpunkten. Ab 290 € netto"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 749,
+   "anzahl": 2,
+   "kontext": "uen schafft – sachlich gestaltet und aus einer Hand. Pakete ab 749 € netto"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 1890,
+   "anzahl": 4,
+   "kontext": "sign-Paket mit Logo, Visitenkarte, Briefpapier und CI-Guide ab 1.890 € netto"
+  },
+  {
+   "datei": "kanzleischild-berlin.html",
+   "betrag": 2090,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Kanzlei-Auftritt“"
+  },
+  {
+   "datei": "ki-demo.js",
+   "betrag": 9,
+   "anzahl": 1,
+   "kontext": "ot', 'Laut Preisliste des Betriebs beginnt Wohnungsanstrich ab 9 € pro m²"
+  },
+  {
+   "datei": "leistungen.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "Starter ab 490 €"
+  },
+  {
+   "datei": "leuchtreklame-berlin.html",
+   "betrag": 149,
+   "anzahl": 11,
+   "kontext": "Leuchtreklame Berlin: ab 149 € netto"
+  },
+  {
+   "datei": "leuchtreklame-koeln.html",
+   "betrag": 179,
+   "anzahl": 3,
+   "kontext": "Leuchtreklame Köln: ab 179 € netto"
+  },
+  {
+   "datei": "leuchtreklame-nrw.html",
+   "betrag": 179,
+   "anzahl": 1,
+   "kontext": "Anschluss übernehmen eingetragene Partnerbetriebe vor Ort. ab 179 € je Buchstabe"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 29,
+   "anzahl": 3,
+   "kontext": "Banner ab 29 €/m²"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 45,
+   "anzahl": 9,
+   "kontext": "ab 45 €"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 69,
+   "anzahl": 5,
+   "kontext": "Alu, UV-Druck oder Gravur, bündig oder auf Abstandshaltern. Ab 69 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 90,
+   "anzahl": 1,
+   "kontext": "PDF/X-3 oder PDF/X-4. Damit die Druckerei nicht nachfragt. Ab 90 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 99,
+   "anzahl": 2,
+   "kontext": "m oder 100×200 cm. Hochauflösender Druck, stabiles Gestell. Ab 99 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 119,
+   "anzahl": 2,
+   "kontext": "Fassade gesetzt. Wirkt hochwertiger als ein Plattenschild. Ab 119 € pro Buchstabe, netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 129,
+   "anzahl": 1,
+   "kontext": "ab 129 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 149,
+   "anzahl": 25,
+   "kontext": "ab 149 € je Buchstabe"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 179,
+   "anzahl": 1,
+   "kontext": "; in NRW und Hamburg bei 229 € netto                   und 179 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 190,
+   "anzahl": 11,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "bei 149 € netto                   ; in NRW und Hamburg bei 229 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 240,
+   "anzahl": 5,
+   "kontext": "edel und modern – ideal für Empfang, Foyer und Eingangstür. Ab 240 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 290,
+   "anzahl": 16,
+   "kontext": "ab 290 €"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 390,
+   "anzahl": 2,
+   "kontext": "va-Vorlage, damit Ihr Team selbst posten kann. Template-Set ab 390 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 490,
+   "anzahl": 5,
+   "kontext": "Logo ab 490 €"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 749,
+   "anzahl": 1,
+   "kontext": "uen schafft – sachlich gestaltet und aus einer Hand. Pakete ab 749 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 790,
+   "anzahl": 3,
+   "kontext": "itte (Druckerei, Agentur, Praktikant) markenkonform weiter. Ab 790 € netto"
+  },
+  {
+   "datei": "llms-full.txt",
+   "betrag": 1890,
+   "anzahl": 5,
+   "kontext": "Guide als Paket – für neue oder neu aufgestellte Kanzleien. Ab 1.890 € netto"
+  },
+  {
+   "datei": "messebeschriftung-berlin.html",
+   "betrag": 69,
+   "anzahl": 1,
+   "kontext": "ab 69 € netto"
+  },
+  {
+   "datei": "messebeschriftung-berlin.html",
+   "betrag": 99,
+   "anzahl": 3,
+   "kontext": "Messebeschriftung Berlin ab 99 € netto"
+  },
+  {
+   "datei": "messebeschriftung-berlin.html",
+   "betrag": 129,
+   "anzahl": 1,
+   "kontext": "ab 129 € netto"
+  },
+  {
+   "datei": "praxisbeschilderung-berlin.html",
+   "betrag": 69,
+   "anzahl": 1,
+   "kontext": "ab 69 € netto"
+  },
+  {
+   "datei": "praxisbeschilderung-berlin.html",
+   "betrag": 149,
+   "anzahl": 4,
+   "kontext": "nd Sprechzeiten als Folienschrift auf Glastür oder Fenster. Ab 149 € netto"
+  },
+  {
+   "datei": "praxisbeschilderung-berlin.html",
+   "betrag": 190,
+   "anzahl": 3,
+   "kontext": "Behandlungsräume, auf Wunsch mit Logo oder Streifenmuster. Ab 190 € netto"
+  },
+  {
+   "datei": "praxisbeschilderung-berlin.html",
+   "betrag": 240,
+   "anzahl": 1,
+   "kontext": "ab 240 € netto"
+  },
+  {
+   "datei": "praxisbeschilderung-berlin.html",
+   "betrag": 290,
+   "anzahl": 4,
+   "kontext": "Edelstahl – mit Name, Fachgebiet, Sprechzeiten und Kontakt. Ab 290 € netto"
+  },
+  {
+   "datei": "praxisbeschilderung-berlin.html",
+   "betrag": 699,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Praxis-Start“"
+  },
+  {
+   "datei": "praxisbeschilderung-berlin.html",
+   "betrag": 1149,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Praxis-Eröffnung“"
+  },
+  {
+   "datei": "preise.md",
+   "betrag": 79,
+   "anzahl": 1,
+   "kontext": "- Banner-Mindestpreis: 79 € netto"
+  },
+  {
+   "datei": "preise.md",
+   "betrag": 89,
+   "anzahl": 1,
+   "kontext": "- Banner-Mindestpreis: 79 € netto                  / 89 € netto"
+  },
+  {
+   "datei": "pvc-banner-berlin.html",
+   "betrag": 29,
+   "anzahl": 2,
+   "kontext": "n und hängen Ihr Banner auf Wunsch bei Ihnen in Berlin auf. ab 29 €/m² netto"
+  },
+  {
+   "datei": "pvc-banner-nrw.html",
+   "betrag": 34,
+   "anzahl": 2,
+   "kontext": "gen unsere Partnerbetriebe in NRW das Banner bei Ihnen auf. ab 34 €/m² netto"
+  },
+  {
+   "datei": "schaufenster-weihnachten-black-friday.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "ab 149 € netto"
+  },
+  {
+   "datei": "schaufenster-weihnachten-black-friday.html",
+   "betrag": 179,
+   "anzahl": 1,
+   "kontext": "ab 149 € netto                   · NRW & Hamburg ab 179 €"
+  },
+  {
+   "datei": "schaufenster-weihnachten-black-friday.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-berlin.html",
+   "betrag": 45,
+   "anzahl": 1,
+   "kontext": "ab 45 €/m² netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-berlin.html",
+   "betrag": 149,
+   "anzahl": 7,
+   "kontext": "schriftung Berlin (Logo + Öffnungszeiten + Kontakt) beginnt ab 149 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-berlin.html",
+   "betrag": 190,
+   "anzahl": 4,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-berlin.html",
+   "betrag": 240,
+   "anzahl": 1,
+   "kontext": "ab 240 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-bochum.html",
+   "betrag": 179,
+   "anzahl": 3,
+   "kontext": "riftung mit Logo, Öffnungszeiten und Kontakt beginnt in NRW ab 179 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-bochum.html",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "sfolie „Bald hier“, Sale, Saison – rückstandslos entfernbar ab 229 €"
+  },
+  {
+   "datei": "schaufensterbeschriftung-dortmund.html",
+   "betrag": 179,
+   "anzahl": 3,
+   "kontext": "riftung mit Logo, Öffnungszeiten und Kontakt beginnt in NRW ab 179 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-dortmund.html",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "sfolie „Bald hier“, Sale, Saison – rückstandslos entfernbar ab 229 €"
+  },
+  {
+   "datei": "schaufensterbeschriftung-duesseldorf.html",
+   "betrag": 179,
+   "anzahl": 3,
+   "kontext": "riftung mit Logo, Öffnungszeiten und Kontakt beginnt in NRW ab 179 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-duesseldorf.html",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "sfolie „Bald hier“, Sale, Saison – rückstandslos entfernbar ab 229 €"
+  },
+  {
+   "datei": "schaufensterbeschriftung-essen.html",
+   "betrag": 179,
+   "anzahl": 3,
+   "kontext": "riftung mit Logo, Öffnungszeiten und Kontakt beginnt in NRW ab 179 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-essen.html",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "sfolie „Bald hier“, Sale, Saison – rückstandslos entfernbar ab 229 €"
+  },
+  {
+   "datei": "schaufensterbeschriftung-koeln.html",
+   "betrag": 179,
+   "anzahl": 3,
+   "kontext": "riftung mit Logo, Öffnungszeiten und Kontakt beginnt in NRW ab 179 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-koeln.html",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "sfolie „Bald hier“, Sale, Saison – rückstandslos entfernbar ab 229 €"
+  },
+  {
+   "datei": "schaufensterbeschriftung-nrw.html",
+   "betrag": 179,
+   "anzahl": 1,
+   "kontext": "tagepartner in NRW kleben sie blasenfrei bei Ihnen vor Ort. ab 179 € netto"
+  },
+  {
+   "datei": "schaufensterbeschriftung-nrw.html",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "sfolie „Bald hier“, Sale, Saison – rückstandslos entfernbar ab 229 €"
+  },
+  {
+   "datei": "schaufensterfolie-store-eroeffnung.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "Beschriftung ab 149 € netto"
+  },
+  {
+   "datei": "schaufensterfolie-store-eroeffnung.html",
+   "betrag": 179,
+   "anzahl": 2,
+   "kontext": "ung bei 149 € netto; in NRW und Hamburg bei 229 € netto und 179 € netto"
+  },
+  {
+   "datei": "schaufensterfolie-store-eroeffnung.html",
+   "betrag": 229,
+   "anzahl": 1,
+   "kontext": "bei 149 € netto                   ; in NRW und Hamburg bei 229 € netto"
+  },
+  {
+   "datei": "schilder-berlin.html",
+   "betrag": 45,
+   "anzahl": 12,
+   "kontext": "ür Berliner Unternehmen. Alu-Dibond, Acrylglas, Edelstahl – ab 45 € netto"
+  },
+  {
+   "datei": "schilder-berlin.html",
+   "betrag": 69,
+   "anzahl": 2,
+   "kontext": "Alu, UV-Druck oder Gravur, bündig oder auf Abstandshaltern. Ab 69 € netto"
+  },
+  {
+   "datei": "schilder-berlin.html",
+   "betrag": 119,
+   "anzahl": 2,
+   "kontext": "Fassade gesetzt. Wirkt hochwertiger als ein Plattenschild. Ab 119 € pro Buchstabe, netto"
+  },
+  {
+   "datei": "schilder-berlin.html",
+   "betrag": 149,
+   "anzahl": 3,
+   "kontext": "it Logo, Schriftzug und Öffnungszeiten. Alu-Dibond bis 1 m² ab 149 € netto"
+  },
+  {
+   "datei": "schilder-berlin.html",
+   "betrag": 240,
+   "anzahl": 2,
+   "kontext": "edel und modern – ideal für Empfang, Foyer und Eingangstür. Ab 240 € netto"
+  },
+  {
+   "datei": "schilder-berlin.html",
+   "betrag": 290,
+   "anzahl": 3,
+   "kontext": "ten – berufsrechtskonform gestaltet. Hochwertige Ausführung ab 290 € netto"
+  },
+  {
+   "datei": "schilder-bochum.html",
+   "betrag": 59,
+   "anzahl": 1,
+   "kontext": "Hinweis- / Sicherheitsschild Alu oder Kunststoff, A4/A5 ab 59 €"
+  },
+  {
+   "datei": "schilder-bochum.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "ben (unbeleuchtet) Acryl, Alu oder Edelstahl, pro Buchstabe ab 139 €"
+  },
+  {
+   "datei": "schilder-dortmund.html",
+   "betrag": 59,
+   "anzahl": 1,
+   "kontext": "Hinweis- / Sicherheitsschild Alu oder Kunststoff, A4/A5 ab 59 €"
+  },
+  {
+   "datei": "schilder-dortmund.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "ben (unbeleuchtet) Acryl, Alu oder Edelstahl, pro Buchstabe ab 139 €"
+  },
+  {
+   "datei": "schilder-duesseldorf.html",
+   "betrag": 59,
+   "anzahl": 1,
+   "kontext": "Hinweis- / Sicherheitsschild Alu oder Kunststoff, A4/A5 ab 59 €"
+  },
+  {
+   "datei": "schilder-duesseldorf.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "ben (unbeleuchtet) Acryl, Alu oder Edelstahl, pro Buchstabe ab 139 €"
+  },
+  {
+   "datei": "schilder-essen.html",
+   "betrag": 59,
+   "anzahl": 1,
+   "kontext": "Hinweis- / Sicherheitsschild Alu oder Kunststoff, A4/A5 ab 59 €"
+  },
+  {
+   "datei": "schilder-essen.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "ben (unbeleuchtet) Acryl, Alu oder Edelstahl, pro Buchstabe ab 139 €"
+  },
+  {
+   "datei": "schilder-koeln.html",
+   "betrag": 59,
+   "anzahl": 1,
+   "kontext": "Hinweis- / Sicherheitsschild Alu oder Kunststoff, A4/A5 ab 59 €"
+  },
+  {
+   "datei": "schilder-koeln.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "ben (unbeleuchtet) Acryl, Alu oder Edelstahl, pro Buchstabe ab 139 €"
+  },
+  {
+   "datei": "schilder-nrw.html",
+   "betrag": 59,
+   "anzahl": 2,
+   "kontext": "eren Montagepartnern in NRW – gerade, sauber und dauerhaft. ab 59 € netto"
+  },
+  {
+   "datei": "schilder-nrw.html",
+   "betrag": 139,
+   "anzahl": 1,
+   "kontext": "ben (unbeleuchtet) Acryl, Alu oder Edelstahl, pro Buchstabe ab 139 €"
+  },
+  {
+   "datei": "sichtschutzfolie-berlin.html",
+   "betrag": 190,
+   "anzahl": 6,
+   "kontext": "der Dekor mit Logo – für Büro, Praxis, Bad und Erdgeschoss. Ab 190 € netto"
+  },
+  {
+   "datei": "werbeagentur-bochum.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbeagentur-dortmund.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbeagentur-duesseldorf.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbeagentur-essen.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbeagentur-hamburg.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbeagentur-koeln.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbeagentur-nrw.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbetechnik-brandenburg.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbetechnik-potsdam.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 €"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 69,
+   "anzahl": 1,
+   "kontext": "ab 69 € netto"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 99,
+   "anzahl": 1,
+   "kontext": "ab 99 € netto"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 149,
+   "anzahl": 5,
+   "kontext": "ngsbeschriftung mit Logo, Kursen und Öffnungszeiten beginnt ab 149 € netto"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "-Tipps, Einblicke in den Unterricht und Erfolgsgeschichten. Ab 490 € pro Monat netto"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 619,
+   "anzahl": 5,
+   "kontext": "hung für Akademien, Sprachschulen und Nachhilfe in Berlin – ab 619 € netto"
+  },
+  {
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "betrag": 1129,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Akademie-Auftritt“"
+  },
+  {
+   "datei": "werbung-fahrschule-berlin.html",
+   "betrag": 149,
+   "anzahl": 2,
+   "kontext": "Name, Klassen, Theoriezeiten und Anmeldung auf Glas. Ab 149 € netto"
+  },
+  {
+   "datei": "werbung-fahrschule-berlin.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-fahrschule-berlin.html",
+   "betrag": 290,
+   "anzahl": 2,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-fahrschule-berlin.html",
+   "betrag": 490,
+   "anzahl": 5,
+   "kontext": "eels und TikToks von Übungsfahrten, Prüfungstipps und Team, ab 490 € pro Monat netto"
+  },
+  {
+   "datei": "werbung-fahrschule-berlin.html",
+   "betrag": 790,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Fahrschul-Flotte“"
+  },
+  {
+   "datei": "werbung-fahrschule-berlin.html",
+   "betrag": 829,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Fahrschul-Start“"
+  },
+  {
+   "datei": "werbung-gastronomie-berlin.html",
+   "betrag": 29,
+   "anzahl": 1,
+   "kontext": "ab 29 € / m² netto"
+  },
+  {
+   "datei": "werbung-gastronomie-berlin.html",
+   "betrag": 149,
+   "anzahl": 4,
+   "kontext": "Name, Logo und Öffnungszeiten auf Glas ab 149 € netto"
+  },
+  {
+   "datei": "werbung-gastronomie-berlin.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-gastronomie-berlin.html",
+   "betrag": 249,
+   "anzahl": 1,
+   "kontext": "ab 249 € netto"
+  },
+  {
+   "datei": "werbung-gastronomie-berlin.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-gastronomie-berlin.html",
+   "betrag": 490,
+   "anzahl": 2,
+   "kontext": "ab 490 € netto"
+  },
+  {
+   "datei": "werbung-handwerker-berlin.html",
+   "betrag": 35,
+   "anzahl": 1,
+   "kontext": "ab 35 € netto"
+  },
+  {
+   "datei": "werbung-handwerker-berlin.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "ab 149 € netto"
+  },
+  {
+   "datei": "werbung-handwerker-berlin.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-handwerker-berlin.html",
+   "betrag": 290,
+   "anzahl": 3,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-handwerker-berlin.html",
+   "betrag": 490,
+   "anzahl": 1,
+   "kontext": "ab 490 € netto"
+  },
+  {
+   "datei": "werbung-handwerker-berlin.html",
+   "betrag": 699,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Baustellen-Auftritt“"
+  },
+  {
+   "datei": "werbung-handwerker-berlin.html",
+   "betrag": 790,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Handwerker-Flotte“"
+  },
+  {
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "betrag": 149,
+   "anzahl": 4,
+   "kontext": "efon und QR-Code – in Serie, mit Ösen oder Abstandshaltern. Ab 149 € netto"
+  },
+  {
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "betrag": 290,
+   "anzahl": 3,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "betrag": 490,
+   "anzahl": 2,
+   "kontext": "eels von Objekten und Stadtteilen, Posts zu Markt und Team. Ab 490 € pro Monat netto"
+  },
+  {
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "betrag": 699,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Makler-Start“"
+  },
+  {
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "betrag": 1229,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Makler-Auftritt“"
+  },
+  {
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "betrag": 149,
+   "anzahl": 6,
+   "kontext": "eschriftung mit Logo, Leistungen und Öffnungszeiten beginnt ab 149 € netto"
+  },
+  {
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "betrag": 190,
+   "anzahl": 2,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "betrag": 249,
+   "anzahl": 2,
+   "kontext": "r das Fenster – inkl. Entwurf, mit Netzteil zum Einstecken. Ab 249 € netto"
+  },
+  {
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "betrag": 290,
+   "anzahl": 1,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "betrag": 490,
+   "anzahl": 4,
+   "kontext": "Wir planen, gestalten und veröffentlichen Posts und Reels – ab 490 € pro Monat netto"
+  },
+  {
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "betrag": 529,
+   "anzahl": 5,
+   "kontext": "für Kosmetik-, Beauty- und Nagelstudios in Berlin – Pakete ab 529 € netto"
+  },
+  {
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "betrag": 1290,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Studio-Komplett“"
+  },
+  {
+   "datei": "werbung-pflegedienst-berlin.html",
+   "betrag": 69,
+   "anzahl": 1,
+   "kontext": "ab 69 € netto"
+  },
+  {
+   "datei": "werbung-pflegedienst-berlin.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "ab 149 € netto"
+  },
+  {
+   "datei": "werbung-pflegedienst-berlin.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-pflegedienst-berlin.html",
+   "betrag": 290,
+   "anzahl": 2,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-pflegedienst-berlin.html",
+   "betrag": 490,
+   "anzahl": 2,
+   "kontext": "Team zeigen – damit Bewerber sehen, wo sie arbeiten würden. Ab 490 € pro Monat netto"
+  },
+  {
+   "datei": "werbung-pflegedienst-berlin.html",
+   "betrag": 790,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Flotten-Start“"
+  },
+  {
+   "datei": "werbung-pflegedienst-berlin.html",
+   "betrag": 829,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Pflege-Auftritt“"
+  },
+  {
+   "datei": "werbung-reinigungsfirma-berlin.html",
+   "betrag": 35,
+   "anzahl": 1,
+   "kontext": "ab 35 € netto"
+  },
+  {
+   "datei": "werbung-reinigungsfirma-berlin.html",
+   "betrag": 149,
+   "anzahl": 1,
+   "kontext": "ab 149 € netto"
+  },
+  {
+   "datei": "werbung-reinigungsfirma-berlin.html",
+   "betrag": 190,
+   "anzahl": 1,
+   "kontext": "ab 190 € netto"
+  },
+  {
+   "datei": "werbung-reinigungsfirma-berlin.html",
+   "betrag": 290,
+   "anzahl": 2,
+   "kontext": "ab 290 € netto"
+  },
+  {
+   "datei": "werbung-reinigungsfirma-berlin.html",
+   "betrag": 490,
+   "anzahl": 3,
+   "kontext": "und Reels aus dem Arbeitsalltag – für Kunden und Bewerber. Ab 490 € pro Monat netto"
+  },
+  {
+   "datei": "werbung-reinigungsfirma-berlin.html",
+   "betrag": 729,
+   "anzahl": 6,
+   "kontext": "r und Angebotsmappe für Reinigungsfirmen in Berlin – Pakete ab 729 € netto"
+  },
+  {
+   "datei": "werbung-reinigungsfirma-berlin.html",
+   "betrag": 790,
+   "anzahl": 1,
+   "kontext": "JSON-LD minPrice „Reinigungs-Flotte“"
+  }
+ ]
+}

@@ -5,7 +5,7 @@ Ladenbau – mit englischem Abschnitt für internationale Marken. Referenz Oscar
 Aufruf: python3 tools/folien/store_eroeffnung_page.py"""
 import html, json, os, re
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))).rstrip('/')
 VORLAGE = os.path.join(ROOT, 'schaufenster-weihnachten-black-friday.html')
 ZIEL = 'schaufensterfolie-store-eroeffnung.html'
 URL = 'https://masar-werbeagentur.de/' + ZIEL
@@ -29,16 +29,16 @@ KARTEN = [
   'Transparente Farbfolie in Ihrem Markenton auf allen Scheiben: Von außen wirkt die Front wie eine farbige Fläche, innen bleibt es hell. Geklebt wird von innen, geschützt vor Wetter und Passanten.',
   'Farbton nach Muster'),
  ('auge', 'Blickdicht während des Umbaus',
-  'Wenn niemand die Baustelle sehen soll, decken wir die Scheiben mit blickdichter, bedruckter oder einfarbiger Folie ab. Der Laden wirbt schon, während drinnen noch gebaut wird.',
+  'Wenn niemand die Baustelle sehen soll, werden die Scheiben mit blickdichter, bedruckter oder einfarbiger Folie abgedeckt. Der Laden wirbt schon, während drinnen noch gebaut wird.',
   'Aktionsfolie ab 190 € netto (Berlin)'),
  ('schrift', 'Logo &amp; „Opening Soon“',
-  'Logo, Schriftzug und Webadresse schneiden wir als Folienplott aus Ihren Vektordaten und setzen sie von außen auf die Scheibe – maßgenau nach Ihrem Layout, auf einer Linie über mehrere Fenster und die Tür.',
+  'Logo, Schriftzug und Webadresse werden als Folienplott aus Ihren Vektordaten geschnitten und von außen auf die Scheibe gesetzt – maßgenau nach Ihrem Layout, auf einer Linie über mehrere Fenster und die Tür.',
   'Beschriftung ab 149 € netto (Berlin)'),
  ('wechsel', 'Entfernen in Etappen',
-  'Zur Eröffnung nehmen wir den Schriftzug ab, die Farbfläche bleibt auf Wunsch noch einige Wochen. Beide Termine planen wir von Anfang an mit ein, damit am Eröffnungstag nichts offen ist.',
+  'Zur Eröffnung wird der Schriftzug abgenommen, die Farbfläche bleibt auf Wunsch noch einige Wochen. Beide Termine planen wir von Anfang an mit ein, damit am Eröffnungstag nichts offen ist.',
   'Termine im Angebot'),
  ('muster', 'Muster &amp; Mockup vorab',
-  'Bevor wir produzieren, sehen Sie den Farbton als Muster auf Glas – bei Tag und mit Licht von innen – und ein maßstäbliches Mockup mit allen Maßen und Höhen zur Freigabe.',
+  'Bevor produziert wird, sehen Sie den Farbton als Muster auf Glas – bei Tag und mit Licht von innen – und ein maßstäbliches Mockup mit allen Maßen und Höhen zur Freigabe.',
   'Freigabe vor der Produktion'),
  ('chat', 'Ein Ansprechpartner',
   'Abstimmung mit Visual Merchandising, Store-Team und Zentrale – auf Deutsch, Englisch, Arabisch oder Türkisch. Rechnung mit Ihrer Bestell- oder Projektnummer.',
@@ -46,10 +46,10 @@ KARTEN = [
 ]
 
 SCHRITTE = [
- ('Maße &amp; Fotos', 'Sie schicken die Maße jeder Scheibe, Fotos von innen und außen und Ihr Layout. Fehlen Maße, nehmen wir sie vor Ort auf.'),
+ ('Maße &amp; Fotos', 'Sie schicken die Maße jeder Scheibe, Fotos von innen und außen und Ihr Layout. Fehlen Maße, werden sie vor Ort aufgenommen.'),
  ('Muster &amp; Mockup', 'Sie erhalten Angebot, Farbmuster und ein maßstäbliches Mockup. Erst nach Ihrer Freigabe bestellen wir das Material.'),
- ('Montage', 'Unser Team reinigt die Klebeflächen, klebt die Fläche von innen und setzt Logo und Schrift von außen – in Berlin, Hamburg oder NRW.'),
- ('Eröffnung', 'Am vereinbarten Tag nehmen wir den Schriftzug ab, später die Fläche. Das Glas ist danach wieder frei.'),
+ ('Montage', 'Unsere Montagepartner reinigen die Klebeflächen, kleben die Fläche von innen und setzen Logo und Schrift von außen – in Berlin, Hamburg oder NRW.'),
+ ('Eröffnung', 'Am vereinbarten Tag wird der Schriftzug abgenommen, später die Fläche. Das Glas ist danach wieder frei.'),
 ]
 
 BRAUCHEN = [
@@ -63,27 +63,27 @@ BRAUCHEN = [
 
 FAQ = [
  ('Was kostet eine Schaufensterfolie zur Eröffnung?',
-  'Das hängt von der Glasfläche, der Folie und der Zahl der Termine ab – Montage, Abnahme des Schriftzugs und Entfernen der Fläche. Als Orientierung: Aktionsfolie beginnt in Berlin bei 190 € netto, Schaufensterbeschriftung bei 149 € netto; in NRW und Hamburg bei 229 € und 179 € netto. Für eine ganze Front erhalten Sie nach Maßen und Fotos ein festes Angebot.'),
+  'Das hängt von der Glasfläche, der Folie und der Zahl der Termine ab – Montage, Abnahme des Schriftzugs und Entfernen der Fläche. Als Orientierung: Aktionsfolie beginnt in Berlin bei 190 € netto, Schaufensterbeschriftung bei 149 € netto; in NRW und Hamburg bei 229 € netto und 179 € netto. Für eine ganze Front erhalten Sie nach Maßen und Fotos ein festes Angebot.'),
  ('Wie früh sollten wir anfragen?',
   'So früh wie möglich. Farbmuster, Mockup und Freigabe brauchen einige Tage, und farbige Transparentfolie in der passenden Breite ist nicht immer ab Lager lieferbar – die Beschaffung kann mehrere Werktage bis rund zwei Wochen dauern. Den Montagetermin bestätigen wir, sobald das Material sicher ist.'),
  ('Bleibt es im Laden hell?',
   'Mit transparenter Farbfolie ja: Sie färbt das Licht, lässt es aber durch. Bei Tageslicht sieht man von außen kaum hinein, abends leuchtet die Front in Ihrer Farbe, wenn innen Licht brennt. Blickdichte Folie nimmt dagegen Licht weg – welche Variante passt, zeigen wir mit einem Muster auf Glas.'),
  ('Sieht man bei großen Scheiben Stöße?',
-  'Farbige Folie kommt auf Rollen mit begrenzter Breite. Breite Scheiben kleben wir deshalb in Bahnen mit feinen, geraden Stößen, die wir symmetrisch setzen. Aus der Nähe sind sie zu erkennen, aus dem üblichen Abstand von der Straße kaum. Im Mockup zeichnen wir die Stöße vorher ein.'),
+  'Farbige Folie kommt auf Rollen mit begrenzter Breite. Breite Scheiben werden deshalb in Bahnen mit feinen, geraden Stößen geklebt, die symmetrisch sitzen. Aus der Nähe sind sie zu erkennen, aus dem üblichen Abstand von der Straße kaum. Im Mockup zeichnen wir die Stöße vorher ein.'),
  ('Lässt sich die Folie wieder entfernen?',
-  'Ja. Für befristete Einsätze verwenden wir Folien, die sich in der Regel ohne Kleberreste vom Glas lösen. Das Entfernen übernehmen wir und planen es gleich mit ein. Schäden, die schon im Glas sind – etwa alte Kratzer – halten wir vor der Montage mit Fotos fest.'),
+  'Ja. Für befristete Einsätze verwenden wir Folien, die sich in der Regel ohne Kleberreste vom Glas lösen. Das Entfernen organisieren wir und planen es gleich mit ein. Schäden, die schon im Glas sind – etwa alte Kratzer – halten wir vor der Montage mit Fotos fest.'),
  ('Können Sie die alte Beschriftung des Vormieters entfernen?',
   'Ja, das berechnen wir nach Aufwand. Folienschrift ist schnell ab; aufgeklebte Platten oder alte Klebebänder brauchen spezielle Reiniger und mehr Zeit. Ein Foto vorab hilft uns, das richtig einzuschätzen.'),
  ('Montieren Sie auch fertige Buchstaben-Logos auf dem Glas?',
-  'Ja. Wenn Ihre Marke die Buchstaben schon fertig hat, montieren wir sie nach Ihrer Schablone oder Ihrem Vektor-Logo exakt an der vorgegebenen Höhe und mittig auf jeder Scheibe. Das Klebematerial wählen wir passend zum Glas. Auf Wunsch kommt innen hinter die Buchstaben eine passende Folie, damit das Glas sauber wirkt und Kleberreste der alten Beschriftung nicht zu sehen sind. Material, Schablone und Buchstaben bringen Sie mit oder lassen sie an den Laden liefern.'),
+  'Ja. Wenn Ihre Marke die Buchstaben schon fertig hat, lassen wir sie nach Ihrer Schablone oder Ihrem Vektor-Logo exakt an der vorgegebenen Höhe und mittig auf jeder Scheibe montieren. Das Klebematerial wählen wir passend zum Glas. Auf Wunsch kommt innen hinter die Buchstaben eine passende Folie, damit das Glas sauber wirkt und Kleberreste der alten Beschriftung nicht zu sehen sind. Material, Schablone und Buchstaben bringen Sie mit oder lassen sie an den Laden liefern.'),
  ('Montieren Sie auch in mehreren Städten?',
-  'Ja. In Berlin sitzen wir selbst, in Hamburg und in NRW arbeiten eigene Teams vor Ort. Ein Layout, ein Angebot, ein Ansprechpartner – die Montage planen wir je Standort.'),
+  'Ja. Unser Studio ist in Berlin; montiert wird in Berlin, Hamburg und NRW von Partnerbetrieben vor Ort. Ein Layout, ein Angebot, ein Ansprechpartner – die Montage planen wir je Standort.'),
 ]
 
 EN_TEXT = [
- 'Opening a store in Germany? We cover your shop windows before the opening: full-surface coloured or opaque film on the inside, your logo and “Opening Soon” lettering on the outside.',
- 'You send us the pane sizes, photos and your artwork. We send film samples on glass, a to-scale mockup with all dimensions for approval, install on site and remove the film again after the opening – in one step or in stages.',
- 'Our teams install in Berlin, Hamburg and North Rhine-Westphalia. Communication, quotation and invoice in English, with your PO or project reference.',
+ 'Opening a store in Germany? We plan and coordinate the covering of your shop windows before the opening: full-surface coloured or opaque film on the inside, your logo and “Opening Soon” lettering on the outside.',
+ 'You send us the pane sizes, photos and your artwork. We send film samples on glass, a to-scale mockup with all dimensions for approval, coordinate the installation on site and the removal of the film after the opening – in one step or in stages.',
+ 'Installation in Berlin, Hamburg and North Rhine-Westphalia is carried out by our local partner installers – you keep one contact. Communication, quotation and invoice in English, with your PO or project reference.',
 ]
 
 
@@ -109,7 +109,7 @@ def main():
         {"@type": "ListItem", "position": 3, "name": "Schaufensterfolie zur Store-Eröffnung", "item": URL}]}
     svc = {"@context": "https://schema.org", "@type": "Service",
            "name": "Schaufensterfolie zur Store-Eröffnung (Opening Soon)",
-           "description": "Befristete Schaufensterfolierung vor der Eröffnung eines Ladens: vollflächige farbige oder blickdichte Folie innen, Logo und Schriftzug außen, Muster und Mockup vorab, Montage und Entfernung durch Teams in Berlin, Hamburg und NRW.",
+           "description": "Befristete Schaufensterfolierung vor der Eröffnung eines Ladens: vollflächige farbige oder blickdichte Folie innen, Logo und Schriftzug außen, Muster und Mockup vorab, Montage und Entfernung durch Partnerbetriebe in Berlin, Hamburg und NRW.",
            "serviceType": "Befristete Schaufensterfolierung zur Neueröffnung",
            "audience": {"@type": "BusinessAudience", "audienceType": "Einzelhandel, Filialisten, Marken, Visual Merchandising, Ladenbau"},
            "provider": {"@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://masar-werbeagentur.de/#identity",
@@ -168,7 +168,7 @@ def main():
       <div>
         <div class="hero-badge" aria-hidden="true"><svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{IC['flaeche']}</svg>Neueröffnung · Umbau · Pop-up</div>
         <h1 id="hero-heading">Schaufensterfolie zur Store-Eröffnung<span style="position:absolute;left:-9999px"> – </span><em>Opening Soon, bis Sie öffnen.</em></h1>
-        <p class="hero-sub">Für Marken, Filialisten, Visual Merchandising und Ladenbau: Wir bekleben Ihre Schaufenster vor der Eröffnung vollflächig, setzen Logo und Schriftzug darauf und nehmen alles wieder ab, wenn der Laden öffnet – in Berlin, Hamburg und NRW.</p>
+        <p class="hero-sub">Für Marken, Filialisten, Visual Merchandising und Ladenbau: Wir planen und koordinieren das vollflächige Bekleben Ihrer Schaufenster vor der Eröffnung, gestalten Logo und Schriftzug und organisieren die Abnahme, wenn der Laden öffnet – in Berlin, Hamburg und NRW.</p>
         <div class="kopf-preis"><b>Festes Angebot nach Maßen und Fotos</b><span>Muster auf Glas und maßstäbliches Mockup vor der Produktion</span></div>
         <ul class="kopf-checks">
           <li>Farbige oder blickdichte Folie auf der ganzen Front</li>
@@ -202,12 +202,13 @@ def main():
     <div class="svc-grid" role="list">{karten}
     </div>
     <figure class="ideen-foto ideen-foto--breit">
-      <a href="/referenzen.html" style="display:block"><img src="/referenzen/schaufensterfolie-store-hamburg-01-720.webp" srcset="/referenzen/schaufensterfolie-store-hamburg-01-720.webp 720w, /referenzen/schaufensterfolie-store-hamburg-01.webp 1600w" sizes="(max-width:700px) 100vw, 500px" width="720" height="540" alt="Rot leuchtende Schaufensterfront eines Stores in Hamburg bei Nacht mit schwarzem Logo „Oscar Jacobson“ und „Opening Soon“" loading="lazy"></a>
+      <a href="/projekt-schaufensterfolie-hamburg.html" style="display:block"><img src="/referenzen/schaufensterfolie-store-hamburg-01-720.webp" srcset="/referenzen/schaufensterfolie-store-hamburg-01-720.webp 720w, /referenzen/schaufensterfolie-store-hamburg-01.webp 1600w" sizes="(max-width:700px) 100vw, 500px" width="720" height="540" alt="Rot leuchtende Schaufensterfront eines Stores in Hamburg bei Nacht mit schwarzem Logo „Oscar Jacobson“ und „Opening Soon“" loading="lazy"></a>
       <figcaption>
         <span class="eyebrow" style="margin-bottom:.6rem">Aus unserer Arbeit</span>
         <strong>Oscar Jacobson, Hamburg</strong>
-        Vor der Eröffnung des Stores haben wir die komplette Front foliert: rote, lichtdurchlässige Folie von innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Abends leuchtet der ganze Laden in Rot.
-        <a href="/referenzen.html" style="display:block;margin-top:.8rem;color:var(--teal-ink);font-weight:700">Weitere Referenzen ansehen →</a>
+        Vor der Eröffnung des Stores wurde die komplette Front foliert: rote, lichtdurchlässige Folie von innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Abends leuchtet der ganze Laden in Rot.
+        <a href="/projekt-schaufensterfolie-hamburg.html" style="display:block;margin-top:.8rem;color:var(--teal-ink);font-weight:700">Zum Projekt: Ablauf, Fotos, Video →</a>
+        <a href="/werbeagentur-hamburg.html" style="display:block;margin-top:.4rem;color:var(--teal-ink);font-weight:700">Werbeagentur Hamburg →</a>
       </figcaption>
     </figure>
     <figure class="ideen-foto" style="grid-template-columns:minmax(0,240px) minmax(0,1fr)">
@@ -215,7 +216,7 @@ def main():
       <figcaption>
         <span class="eyebrow" style="margin-bottom:.6rem">Video · 14 Sekunden</span>
         <strong>So kommt die Schrift aufs Glas</strong>
-        Logo und „Opening Soon“ schneiden wir als Folienplott und setzen sie von außen auf die Scheibe. Im Video ziehen wir die Übertragungsfolie ab – die Buchstaben bleiben exakt ausgerichtet stehen.
+        Logo und „Opening Soon“ werden als Folienplott geschnitten und von außen auf die Scheibe gesetzt. Im Video wird die Übertragungsfolie abgezogen – die Buchstaben bleiben exakt ausgerichtet stehen.
       </figcaption>
     </figure>
   </div>
@@ -234,7 +235,7 @@ def main():
       <img src="/opening-soon-phasen-720.webp" srcset="/opening-soon-phasen-720.webp 720w, /opening-soon-phasen.webp 1600w" sizes="(max-width:700px) 100vw, 400px" width="720" height="432" alt="Illustration in drei Schritten: vor der Eröffnung Farbfläche mit Logo und Schriftzug, zur Eröffnung nur noch die Farbfläche, danach freies Glas" loading="lazy">
       <figcaption>
         <strong>Eine Front, drei Phasen</strong>
-        Vor der Eröffnung trägt die Front Ihre Farbe, Ihr Logo und den Schriftzug. Am Eröffnungstag nehmen wir die Schrift ab, die Farbfläche kann bleiben. Später entfernen wir auch sie. Illustration mit Beispielmarke.
+        Vor der Eröffnung trägt die Front Ihre Farbe, Ihr Logo und den Schriftzug. Am Eröffnungstag wird die Schrift abgenommen, die Farbfläche kann bleiben. Später wird auch sie entfernt. Illustration mit Beispielmarke.
       </figcaption>
     </figure>
   </div>
@@ -251,7 +252,7 @@ def main():
     <div class="zeit-grid">{brauchen}
     </div>
     <div class="zeit-hinweis">
-      <strong>Gut zu wissen:</strong> Von innen kleben wir das ganze Jahr. Für Logo und Schrift <strong>von außen</strong> muss die Scheibe trocken sein und die Temperatur zur Folie passen – im Winter legen wir den Außentermin deshalb auf einen geeigneten Tag. Eine Lieferzeit nennen wir <strong>verbindlich mit dem Angebot</strong>.
+      <strong>Gut zu wissen:</strong> Von innen wird das ganze Jahr geklebt. Für Logo und Schrift <strong>von außen</strong> muss die Scheibe trocken sein und die Temperatur zur Folie passen – im Winter legen wir den Außentermin deshalb auf einen geeigneten Tag. Eine Lieferzeit nennen wir <strong>verbindlich mit dem Angebot</strong>.
     </div>
   </div>
 </section>
@@ -294,6 +295,7 @@ def main():
       <a href="#kontakt" class="btn btn-teal" data-as-open="schaufenster:3">Anfrage-Assistent starten →</a>
       <a href="{WA}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp schreiben</a>
     </div>
+    <p style="margin:1.4rem 0 0;font-size:15px">Mehrere Stores oder Filialen auf einmal? <a href="/werbeprojekte-filialisten.html" style="color:var(--teal-ink);font-weight:700">So koordinieren wir Werbeprojekte für Filialisten und Marken →</a></p>
   </div>
 </div>
 

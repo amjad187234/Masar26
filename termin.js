@@ -2,6 +2,8 @@
  * Masar – Kostenlose Beratung buchen
  * Ablauf: Art → Sprache → Tag & Uhrzeit → Kontakt → Bestätigung
  * Server: /termin.php (freie Zeiten, Buchung). Container: <div data-termin></div>
+ * Freiwillig (Dezember 2026): „Wie sind Sie auf uns aufmerksam geworden?“ (Feld quelle_kunde, Werte wie ANF_QUELLEN_KUNDE).
+ * Nach der Buchung: „Status ansehen“ mit persönlichem Link (Schlüssel hinter „#“, nie im Server-Protokoll).
  */
 (function () {
   'use strict';
@@ -19,6 +21,8 @@
   var TAGE = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
   var MON = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'];
   var STEPS = ['Art', 'Sprache', 'Termin', 'Kontakt'];
+  var QUELLEN = [['google', 'Google'], ['chatgpt', 'ChatGPT'], ['ki_andere', 'Gemini / Perplexity / andere KI'], ['social', 'Instagram / Facebook'],
+    ['empfehlung', 'Persönliche Empfehlung'], ['bestandskunde', 'Bestandskunde'], ['sonstiges', 'Sonstiges'], ['keine_angabe', 'Keine Angabe']];
 
   var css = ''
     + '.tm{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--border,#e0eaea);border-radius:16px;padding:1.6rem;box-shadow:0 10px 30px rgba(19,46,80,.07);text-align:left;scroll-margin-top:96px}'
@@ -44,22 +48,27 @@
     + '.tm-in:focus{outline:2px solid var(--navy,#132e50);outline-offset:1px;box-shadow:0 0 0 4px rgba(88,208,189,.6)}.tm-in[aria-invalid="true"]{border-color:#b3261e;box-shadow:0 0 0 1px #b3261e}.tm-chk input[aria-invalid="true"]{outline:2px solid #b3261e;outline-offset:2px}textarea.tm-in{min-height:84px;resize:vertical}'
     + '.tm-two{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}'
     + '.tm-chk{display:flex;gap:.55rem;align-items:flex-start;font-size:14px;line-height:1.45;color:var(--muted,#5a7070);margin-top:1rem}.tm-chk input{margin-top:3px;width:18px;height:18px}'
+    + '.tm-ds{font-size:13.5px;line-height:1.5;color:var(--muted,#5a7070);margin:.8rem 0 0}.tm-ds a,.tm-chk a{color:var(--teal-ink,#177567)}'
     + '.tm-err{color:#b3261e;font-size:14px;margin:.6rem 0 0;min-height:1em}.tm-ferr{display:block;color:#b3261e;font:600 13.5px/1.4 Barlow,sans-serif;margin:.35rem 0 0}.tm-ferr:empty{display:none}'
     + '.tm-sum{background:#e8f8f5;border:1px solid var(--teal,#58d0bd);border-radius:10px;padding:.8rem 1rem;font-size:15px;color:var(--navy,#132e50);margin-bottom:1rem}'
     + '.tm-nav{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-top:1.4rem;flex-wrap:wrap}'
     + '.tm-back{background:none;border:0;color:var(--muted,#5a7070);font:600 14px Barlow,sans-serif;cursor:pointer;padding:.6rem 0;text-decoration:underline}'
     + '.tm-go{background:var(--navy,#132e50);color:#fff;border:0;border-radius:8px;padding:13px 22px;font:700 15px Barlow,sans-serif;cursor:pointer}.tm-go[disabled]{opacity:.4;cursor:not-allowed}'
     + '.tm-ok{border-radius:12px;background:linear-gradient(135deg,#132e50,#0e2340);color:#fff;padding:1.5rem}'
-    + '.tm-ok h4{font:900 1.7rem/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:.2rem 0 .6rem;color:#fff}'
+    + '.tm-ok h3,.tm-ok h4{font:900 1.7rem/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:.2rem 0 .6rem;color:#fff}'
     + '.tm-ok p{color:rgba(255,255,255,.85);line-height:1.6;margin:0 0 .7rem;font-size:15px}'
     + '.tm-ok .tm-big{font:700 19px Barlow,sans-serif;color:#58d0bd}'
     + '.tm-btns{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}'
     + '.tm-btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;padding:12px 18px;font:700 15px Barlow,sans-serif;text-decoration:none;cursor:pointer;background:#fff;color:#132e50}.tm-btn.tm-wa{background:#25d366;color:#08331a}'
-    + '.tm-load{color:var(--muted,#5a7070);font-size:14px;margin:.6rem 0}'
+    + '.tm-load{color:var(--muted,#5a7070);font-size:14px;margin:.6rem 0}.tm-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}'
     + '@media(max-width:620px){.tm{padding:1.1rem}.tm-two{grid-template-columns:1fr}.tm-nav .tm-go{margin-right:64px}}';
   css += '.tm-ok{animation:masarIn .45s ease both}@keyframes masarIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.tm-ok{animation:none}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
+  // Barrierefreiheit (WCAG 2.2): Bewegung nur ohne „weniger Bewegung“; Ladehinweise und Ergebnisse
+  // werden über eine eigene Statuszeile vorgelesen (4.1.3), die beim Neuzeichnen der Schritte erhalten bleibt.
+  var RUHIG = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var WEICH = RUHIG ? 'auto' : 'smooth';
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function txt(tag, cls, t) { var e = el(tag, cls); e.textContent = t; return e; }
   function ico(d) { return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (d.charAt(0) === '<' ? d : '<path d="' + d + '"/>') + '</svg>'; }
@@ -70,7 +79,7 @@
   function sprName(k) { for (var i = 0; i < SPRACHEN.length; i++) if (SPRACHEN[i][0] === k) return SPRACHEN[i][1]; return k; }
 
   var t0 = Date.now();
-  var s = { art: null, sprache: null, tag: null, zeit: null, name: '', tel: '', mail: '', firma: '', adresse: '', ort: '', thema: '', info: '' };
+  var s = { art: null, sprache: null, tag: null, zeit: null, name: '', tel: '', mail: '', firma: '', adresse: '', ort: '', thema: '', info: '', quelle: '' };
   // Kunde auf diesem Gerät merken (nur mit Häkchen; localStorage)
   var KUNDE = 'masar-kunde';
   function kLesen() { try { return JSON.parse(localStorage.getItem(KUNDE) || 'null'); } catch (e) { return null; } }
@@ -95,6 +104,8 @@
   } catch (e) {}
   var step = 0, tageCache = {};
   var box = el('div', 'tm'); root.innerHTML = ''; root.appendChild(box);
+  var ansage = el('p'); ansage.setAttribute('role', 'status'); ansage.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap'; root.appendChild(ansage);
+  function sagen(t) { ansage.textContent = ''; setTimeout(function () { ansage.textContent = t; }, 60); }
 
   function opt(cls, html, on, fn) {
     var b = el('button', cls, html); b.type = 'button'; b.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -134,7 +145,7 @@
       }));
     });
     box.appendChild(g);
-    box.appendChild(el('p', 'tm-load', s.nrw ? 'Kostenlos und unverbindlich · 30 Minuten · für ' + (s.gebiet || 'NRW') + ' per Telefon oder WhatsApp-Video – Aufmaß und Montage macht unser Team vor Ort'
+    box.appendChild(el('p', 'tm-load', s.nrw ? 'Kostenlos und unverbindlich · 30 Minuten · für ' + (s.gebiet || 'NRW') + ' per Telefon oder WhatsApp-Video – Aufmaß und Montage übernehmen unsere Partnerbetriebe vor Ort'
                                             : 'Kostenlos und unverbindlich · 30 Minuten (vor Ort 60) · Vor-Ort-Termine nur in Berlin'));
   }
 
@@ -152,8 +163,8 @@
 
   function stepTermin() {
     frage('Wann passt es Ihnen?');
-    box.appendChild(el('span', 'tm-sub', 'Tag <small>(' + artName(s.art) + ', ' + (s.art === 'vorort' ? '60' : '30') + ' Min.)</small>'));
-    var days = el('div', 'tm-days'); box.appendChild(days);
+    var tagL = el('span', 'tm-sub', 'Tag <small>(' + artName(s.art) + ', ' + (s.art === 'vorort' ? '60' : '30') + ' Min.)</small>'); tagL.id = 'tm-l-tag'; box.appendChild(tagL);
+    var days = el('div', 'tm-days'); days.setAttribute('role', 'group'); days.setAttribute('aria-labelledby', 'tm-l-tag'); box.appendChild(days);
     var zeitWrap = el('div'); box.appendChild(zeitWrap);
     var err = el('p', 'tm-err'); err.setAttribute('role', 'alert'); box.appendChild(err);
     nav('Weiter zu Ihren Daten', function () {
@@ -166,35 +177,35 @@
     function zeiten() {
       zeitWrap.innerHTML = '';
       if (!s.tag) return;
-      zeitWrap.appendChild(el('span', 'tm-sub', 'Uhrzeit <small>am ' + tagText(s.tag) + '</small>'));
-      var lade = txt('p', 'tm-load', 'Freie Zeiten werden geladen …'); zeitWrap.appendChild(lade);
+      var zeitL = el('span', 'tm-sub', 'Uhrzeit <small>am ' + tagText(s.tag) + '</small>'); zeitL.id = 'tm-l-zeit'; zeitWrap.appendChild(zeitL);
+      var lade = txt('p', 'tm-load', 'Freie Zeiten werden geladen …'); zeitWrap.appendChild(lade); sagen('Freie Zeiten werden geladen …');
       fetch('/termin.php?tag=' + s.tag + '&art=' + s.art, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
         lade.remove();
         var z = (j && j.zeiten) || [];
-        if (!z.length) { zeitWrap.appendChild(txt('p', 'tm-load', 'An diesem Tag ist leider nichts mehr frei.')); return; }
-        var g = el('div', 'tm-times');
+        if (!z.length) { zeitWrap.appendChild(txt('p', 'tm-load', 'An diesem Tag ist leider nichts mehr frei.')); sagen('An diesem Tag ist leider nichts mehr frei.'); return; }
+        var g = el('div', 'tm-times'); g.setAttribute('role', 'group'); g.setAttribute('aria-labelledby', 'tm-l-zeit');
+        sagen(z.length + (z.length === 1 ? ' freie Uhrzeit' : ' freie Uhrzeiten') + ' am ' + tagText(s.tag));
         z.forEach(function (u) {
           g.appendChild(opt('tm-time', u, s.zeit === u, function () {
             s.zeit = u; Array.prototype.forEach.call(g.children, function (c) { c.setAttribute('aria-pressed', c.textContent === u ? 'true' : 'false'); }); err.textContent = '';
-            go.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+            go.scrollIntoView({ block: 'nearest', behavior: WEICH });
           }));
         });
         zeitWrap.appendChild(g);
         // Am Handy liegen die Uhrzeiten oft unterhalb des Bildschirms: sichtbar machen
-        if (window.innerWidth < 700) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-      }).catch(function () { lade.textContent = 'Die Zeiten konnten nicht geladen werden. Bitte später erneut versuchen oder anrufen: 0178 514 3918.'; });
+        if (window.innerWidth < 700) g.scrollIntoView({ block: 'nearest', behavior: WEICH });
+      }).catch(function () { lade.textContent = 'Die Zeiten konnten nicht geladen werden. Bitte später erneut versuchen oder anrufen: 0178 514 3918.'; sagen(lade.textContent); });
     }
 
     function tage(liste) {
       days.innerHTML = '';
       liste.forEach(function (t) {
         var d = datum(t.tag);
-        var b = opt('tm-day', TAGE[d.getDay()] + '<b>' + d.getDate() + '</b><small>' + MON[d.getMonth()] + '</small>', s.tag === t.tag, function () {
+        var b = opt('tm-day', TAGE[d.getDay()] + ' <b>' + d.getDate() + '</b> <small>' + MON[d.getMonth()] + '</small><span class="tm-sr">, ' + tagText(t.tag) + (t.frei ? ', ' + t.frei + ' Zeiten frei' : ', ausgebucht oder geschlossen') + '</span>', s.tag === t.tag, function () {
           s.tag = t.tag; s.zeit = null; err.textContent = '';
           Array.prototype.forEach.call(days.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
           zeiten();
         });
-        b.setAttribute('aria-label', tagText(t.tag) + (t.frei ? ', ' + t.frei + ' Zeiten frei' : ', ausgebucht oder geschlossen'));
         if (!t.frei) b.disabled = true;
         days.appendChild(b);
       });
@@ -203,9 +214,11 @@
 
     if (tageCache[s.art]) tage(tageCache[s.art]);
     else {
-      days.appendChild(txt('p', 'tm-load', 'Kalender wird geladen …'));
+      days.appendChild(txt('p', 'tm-load', 'Kalender wird geladen …')); sagen('Kalender wird geladen …');
       fetch('/termin.php?tage=1&art=' + s.art, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
         tageCache[s.art] = (j && j.tage) || []; tage(tageCache[s.art]);
+        var frei = tageCache[s.art].filter(function (t) { return t.frei; }).length;
+        sagen(frei ? 'Kalender geladen: ' + frei + (frei === 1 ? ' Tag' : ' Tage') + ' mit freien Zeiten.' : 'Zurzeit sind keine Termine frei. Bitte rufen Sie uns an: 0178 514 3918.');
       }).catch(function () { days.innerHTML = ''; err.textContent = 'Der Kalender konnte nicht geladen werden. Bitte rufen Sie uns an: 0178 514 3918.'; });
     }
   }
@@ -219,7 +232,7 @@
     if (ac) i.autocomplete = ac;
     i.id = 'tm-' + key; i.name = key;
     if (pflicht) i.setAttribute('aria-required', 'true');
-    if (typ === 'email' || typ === 'tel') { i.spellcheck = false; i.setAttribute('autocapitalize', 'off'); }
+    if (typ === 'email' || typ === 'tel') { i.spellcheck = false; i.setAttribute('autocapitalize', 'off'); i.setAttribute('inputmode', typ); }
     i.addEventListener('input', function () { if (i.getAttribute('aria-invalid') === 'true') { i.removeAttribute('aria-invalid'); var e = box.querySelector('.tm-err[role=alert]'); if (e) e.textContent = ''; var fe = i.nextElementSibling; if (fe && fe.classList.contains('tm-ferr')) fe.textContent = ''; } });
     i.placeholder = ph || ''; i.value = s[key] || '';
     i.addEventListener('input', function () { s[key] = i.value; });
@@ -242,17 +255,22 @@
     (s.thema && THEMEN.indexOf(s.thema) < 0 ? [s.thema].concat(THEMEN) : THEMEN).forEach(function (t) { var o = txt('option', '', t); o.value = t; if (s.thema === t) o.selected = true; sel.appendChild(o); });
     sel.addEventListener('change', function () { s.thema = sel.value; }); tw.appendChild(sel); box.appendChild(tw);
     box.appendChild(feld('Nachricht', 'info', 'area', 'z. B. Maße, Wunschtermin für die Umsetzung, Fragen …', false));
+    // Freiwillig, nie Pflicht: Herkunft laut Kunde
+    var qw = el('label'); qw.style.display = 'block'; qw.htmlFor = 'tm-quelle';
+    qw.appendChild(el('span', 'tm-sub', 'Wie sind Sie auf uns aufmerksam geworden? <small>(freiwillig)</small>'));
+    var qs = el('select', 'tm-in'); qs.id = 'tm-quelle'; qs.name = 'quelle_kunde';
+    var q0 = txt('option', '', 'Bitte wählen (optional)'); q0.value = ''; qs.appendChild(q0);
+    QUELLEN.forEach(function (q) { var o = txt('option', '', q[1]); o.value = q[0]; if (s.quelle === q[0]) o.selected = true; qs.appendChild(o); });
+    qs.addEventListener('change', function () { s.quelle = qs.value; }); qw.appendChild(qs); box.appendChild(qw);
     var hp = el('input'); hp.type = 'text'; hp.name = 'website'; hp.tabIndex = -1; hp.autocomplete = 'off'; hp.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px'; hp.setAttribute('aria-hidden', 'true'); box.appendChild(hp);
     var mk = el('label', 'tm-chk', '<input type="checkbox"' + (s.merken ? ' checked' : '') + '> <span>Meine Kontaktdaten <b>auf diesem Gerät</b> merken – für die nächste Buchung und den <a href="/status.html" target="_blank" rel="noopener">Anfrage-Status</a>. Jederzeit löschbar.</span>');
     mk.querySelector('input').addEventListener('change', function (e) { s.merken = e.target.checked; });
     box.appendChild(mk);
-    var ck = el('label', 'tm-chk', '<input type="checkbox"> <span>Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung gespeichert und verarbeitet werden (<a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>).</span>');
-    ck.querySelector('input').id = 'tm-consent';
-    ck.querySelector('input').addEventListener('change', function (e) { if (e.target.checked) { e.target.removeAttribute('aria-invalid'); err.textContent = ''; } });
-    box.appendChild(ck);
+    // Kein Pflicht-Häkchen: Die Buchung ist eine vorvertragliche Anfrage (Art. 6 Abs. 1 lit. b DSGVO) – Hinweis statt „Zustimmung“
+    box.appendChild(el('p', 'tm-ds', 'Wir verarbeiten Ihre Angaben nur zur Vereinbarung und Durchführung der Beratung und speichern sie mit einer Terminnummer (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.'));
     var err = el('p', 'tm-err'); err.setAttribute('role', 'alert'); box.appendChild(err);
     var n = el('div', 'tm-nav');
-    var b = txt('button', 'tm-back', '← Zurück'); b.type = 'button'; b.addEventListener('click', function () { step--; render(); }); n.appendChild(b);
+    var b = txt('button', 'tm-back', '← Zurück'); b.type = 'button'; b.addEventListener('click', function () { step--; render(); box.querySelector('.tm-q').focus(); }); n.appendChild(b);
     var go = txt('button', 'tm-go', 'Kostenlosen Termin buchen'); go.type = 'button'; n.appendChild(go);
     box.appendChild(n);
 
@@ -276,12 +294,12 @@
       if (s.tel.replace(/\D/g, '').length < 6) return fehler('#tm-tel', 'Bitte eine Telefonnummer angeben – darüber erreichen wir Sie zum Termin.');
       if (s.mail.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.mail.trim())) return fehler('#tm-mail', 'Die E-Mail-Adresse scheint unvollständig – bitte im Format name@firma.de eingeben oder das Feld leer lassen.');
       if (s.art === 'vorort' && !/\b1[0-4]\d{3}\b/.test(s.adresse)) return fehler('#tm-adresse', 'Bitte Straße, Hausnummer und Berliner Postleitzahl angeben (z. B. Bristolstraße 19, 13349).');
-      if (!ck.querySelector('input').checked) return fehler('#tm-consent', 'Bitte der Datenschutzerklärung zustimmen.');
       go.disabled = true; go.textContent = 'Wird gebucht …';
       var fx = window.MasarFertig ? MasarFertig.start({ titel: 'Termin wird gebucht' }) : null;
       fetch('/termin.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify({
         _t: Date.now() - t0, _honey: hp.value, art: s.art, sprache: s.sprache, tag: s.tag, zeit: s.zeit,
-        name: s.name.trim(), telefon: s.tel.trim(), email: s.mail.trim(), firma: s.firma.trim(), adresse: s.adresse.trim(), ort: s.ort.trim(), thema: s.thema, nachricht: s.info.trim(), consent: true
+        name: s.name.trim(), telefon: s.tel.trim(), email: s.mail.trim(), firma: s.firma.trim(), adresse: s.adresse.trim(), ort: s.ort.trim(), thema: s.thema, nachricht: s.info.trim(),
+        quelle_kunde: s.quelle || ''
       }) }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); }).then(function (x) {
         if (x.ok && x.j.nr) {
           if (fx) fx.done({ nr: x.j.nr, titel: 'Danke!', text: 'Ihr Termin ist gebucht: ' + x.j.termin, knopf: 'Weiter', weiter: function () { fertig(x.j); } });
@@ -310,25 +328,28 @@
     try {
       if (s.merken) {
         var k = kLesen() || {}; k.name = s.name.trim(); k.tel = s.tel.trim(); k.mail = s.mail.trim(); k.firma = s.firma.trim(); if (s.ort) k.ort = s.ort.trim();
-        k.anfragen = [{ nr: j.nr, leistung: 'Beratung' + (s.thema ? ': ' + s.thema : '') + ' · ' + j.termin, datum: new Date().toLocaleDateString('de-DE') }].concat((k.anfragen || []).filter(function (a) { return a.nr !== j.nr; })).slice(0, 10);
+        var e = { nr: j.nr, leistung: 'Beratung' + (s.thema ? ': ' + s.thema : '') + ' · ' + j.termin, datum: new Date().toLocaleDateString('de-DE') };
+        if (j.t && /^[a-f0-9]{40}$/.test(j.t)) e.t = j.t;   // persönlicher Status-Schlüssel (nur in diesem Browser)
+        k.anfragen = [e].concat((k.anfragen || []).filter(function (a) { return a.nr !== j.nr; })).slice(0, 10);
         kSchreiben(k);
       } else if (kunde) localStorage.removeItem(KUNDE);
     } catch (e) {}
     box.innerHTML = '';
     var ok = el('div', 'tm-ok');
-    ok.appendChild(txt('h4', '', 'Termin gebucht – danke!'));
+    var okH = txt('h3', '', 'Termin gebucht – danke!'); okH.tabIndex = -1; okH.style.outline = 'none'; ok.appendChild(okH);   // Überschriftenfolge wie die Schritte (h3)
     ok.appendChild(txt('p', 'tm-big', j.termin));
     ok.appendChild(txt('p', '', artName(s.art) + ' · ' + sprName(s.sprache) + ' · Terminnummer ' + j.nr));
     ok.appendChild(txt('p', '', (s.art === 'vorort' ? 'Wir kommen zu Ihnen: ' + s.adresse + '.' : 'Wir melden uns zum Termin unter ' + s.tel + '.')
       + (s.mail ? ' Eine Bestätigung ist per E-Mail unterwegs.' : '')));
     var btns = el('div', 'tm-btns');
     var cal = txt('a', 'tm-btn', 'In Kalender eintragen'); cal.href = ics(j); cal.download = 'Termin-Masar-' + j.nr + '.ics'; btns.appendChild(cal);
-    var stl = txt('a', 'tm-btn', 'Status ansehen'); stl.href = '/status.html?nr=' + encodeURIComponent(j.nr); btns.appendChild(stl);
+    var stl = txt('a', 'tm-btn', 'Status ansehen'); stl.href = '/status.html?nr=' + encodeURIComponent(j.nr) + (j.t && /^[a-f0-9]{40}$/.test(j.t) ? '#t=' + j.t : ''); btns.appendChild(stl);
     var wa = txt('a', 'tm-btn tm-wa', 'Verschieben per WhatsApp'); wa.href = 'https://wa.me/' + (s.waNr || '491785143918') + '?text=' + encodeURIComponent('Hallo, ich möchte meinen Beratungstermin ' + j.nr + ' (' + j.termin + ') verschieben.');
     wa.target = '_blank'; wa.rel = 'noopener noreferrer'; btns.appendChild(wa);
     ok.appendChild(btns);
     box.appendChild(ok);
-    box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    try { okH.focus({ preventScroll: true }); } catch (e) {}
+    box.scrollIntoView({ behavior: WEICH, block: 'start' });
   }
 
   render();

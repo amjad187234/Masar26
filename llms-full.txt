@@ -1,38 +1,41 @@
 # Masar Werbeagentur
 
-> Full-Service-Werbeagentur aus Berlin-Wedding für Unternehmen: Werbetechnik (Leuchtreklame, Schilder, Schaufenster- und Fahrzeugbeschriftung, LKW-Beschriftung), Fensterfolien (Sonnenschutz, Sichtschutz, Sicherheit), Messebau, Druck, Grafikdesign, Webdesign, Social Media und KI-Lösungen. Gestaltung und Projektsteuerung aus einer Hand; die Fertigung (Druck, Plott, Schilder, Folien) übernimmt eine Partnerwerkstatt, beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe. Sitz in Berlin-Wedding, Einsatzgebiete Berlin, Brandenburg, Nordrhein-Westfalen (Köln, Düsseldorf, Dortmund, Essen, Bochum) und Hamburg (siehe Abschnitt „Einsatzgebiete“). Angebot in der Regel innerhalb von 24 Stunden.
+> MASAR – Full-Service-Werbeagentur für Design, Werbeprojekte und professionelle Projektkoordination. Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe.
+
+Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Leistungen: Werbetechnik (Leuchtreklame, Schilder, Schaufenster- und Fahrzeugbeschriftung, LKW-Beschriftung), Fensterfolien (Sonnenschutz, Sichtschutz, Sicherheit), Messebau, Druck, Grafikdesign, Webdesign, Social Media und KI-Lösungen. Druck, Plott, Schilder und Folien fertigt eine Partnerwerkstatt in Berlin; beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe. Sitz in Berlin-Wedding (einziger Standort), Einsatzgebiete Berlin, Brandenburg, Nordrhein-Westfalen (Köln, Düsseldorf, Dortmund, Essen, Bochum) und Hamburg (siehe Abschnitt „Einsatzgebiete“). Angebot in der Regel innerhalb von 24 Stunden.
 
 - Adresse: Bristolstraße 19E, 13349 Berlin (Wedding)
 - Google-Unternehmensprofil (Karte, Bewertungen): https://maps.app.goo.gl/kZ53GHfQ9HxUvxHg8
 - Telefon / WhatsApp: +49 178 514 3918 (0178 514 3918)
 - E-Mail: info@masar-werbeagentur.de
-- Erreichbarkeit: Montag bis Samstag, 08:00–20:00 Uhr (Telefon/WhatsApp/E-Mail)
+- Erreichbarkeit: Montag bis Samstag, 08:00–20:00 Uhr (Telefon/WhatsApp/E-Mail); Besuche im Studio nach Terminvereinbarung
 - Kostenlose Beratungstermine: Montag bis Freitag 09:00–18:00, Samstag 10:00–14:00 Uhr (Telefon, WhatsApp-Video oder vor Ort in Berlin)
 - Inhaber: Amjad Alblili, Mediengestalter
 - Standort: einziger Standort ist das Studio in Berlin-Wedding – keine Filialen oder Niederlassungen in anderen Städten.
-- Leistungserbringung: Masar plant, gestaltet, koordiniert und steuert Projekte. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist (Bau und Montage beleuchteter Werbeanlagen, elektrische Anschlüsse durch einen eingetragenen Elektrofachbetrieb, Montagen mit Hubarbeitsbühne, Messestand-Bauteile), führen qualifizierte Partnerbetriebe im Auftrag von Masar aus. Keine Eintragung in die Handwerksrolle. Details: https://masar-werbeagentur.de/impressum.html#leistungserbringung
-- Einsatzgebiet: Berlin, Potsdam, Brandenburg und Dresden (betreut aus Berlin); Werbetechnik, Druck und Design auch in Nordrhein-Westfalen und Hamburg über eigene Teams vor Ort (ohne Niederlassung). Messebau und Expressdruck nur in Berlin; Foto und Video in Berlin; in NRW nur Content und Video in Essen nach Absprache, nicht in Hamburg. Übersicht: https://masar-werbeagentur.de/einsatzgebiete.html
+- Leistungserbringung: Masar Werbeagentur ist eine Werbeagentur und kein Handwerksbetrieb (keine Eintragung in die Handwerksrolle). Masar übernimmt Beratung, Gestaltung, Planung und Projektkoordination. Druck, Plott, Schilder und Folien fertigt eine Partnerwerkstatt in Berlin, die Montage übernehmen qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Werbeanlagen und elektrische Anschlüsse führen in die Handwerksrolle eingetragene Fachbetriebe aus; Montagen mit Hubarbeitsbühne und Messestand-Bauteile übernehmen spezialisierte Partnerbetriebe im Auftrag von Masar. Details: https://masar-werbeagentur.de/impressum.html#leistungserbringung
+- Einsatzgebiet: Berlin, Potsdam, Brandenburg und Dresden (betreut aus Berlin); Werbetechnik, Druck und Design auch in Nordrhein-Westfalen und Hamburg mit Partnerbetrieben vor Ort (ohne Niederlassung). Messebau, Expressdruck, Foto, Video und Content Day nur in Berlin. Übersicht: https://masar-werbeagentur.de/einsatzgebiete.html
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
+- Stand: 15.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
 
 ## Einsatzgebiete – wo Masar Werbeagentur arbeitet
 
-Masar arbeitet nicht nur in Berlin. Der Firmensitz (einziger Standort, keine Niederlassungen) ist das Studio in Berlin-Wedding; Projekte führen wir in diesen Regionen aus:
+Masar arbeitet nicht nur in Berlin. Der Firmensitz (einziger Standort, keine Niederlassungen) ist das Studio in Berlin-Wedding; Projekte setzen wir in diesen Regionen um:
 
 - **Berlin:** alle zwölf Bezirke.
 - **Brandenburg und Berliner Umland:** Potsdam, Brandenburg an der Havel, Frankfurt (Oder), Bernau bei Berlin, Königs Wusterhausen, Eberswalde, Falkensee, Teltow, Kleinmachnow, Fürstenwalde, Hennigsdorf, Neuruppin, Rathenow, Zossen, Luckenwalde, Jüterbog, Beelitz – betreut aus Berlin, Montage vor Ort, Anfahrt im Festpreis enthalten und einzeln ausgewiesen.
-- **Nordrhein-Westfalen:** Köln, Düsseldorf, Dortmund, Essen, Bochum, Herne, Mülheim an der Ruhr, Bottrop – eigenes Montageteam vor Ort (Aufmaß, Montage, Beschriftung), keine Niederlassung. Leistungen: Schilder, Leuchtreklame, Schaufensterbeschriftung und Fensterfolien, Fahrzeug- und LKW-Beschriftung, PVC-Banner und Druck, Grafikdesign, Webdesign, Social Media. Nicht in NRW: Messebau, Expressdruck, Foto/Video (Ausnahme: Content und Video in Essen nach Absprache).
-- **Hamburg:** alle sieben Bezirke – eigenes Team vor Ort, keine Niederlassung; Leistungen und Preise wie in NRW (ohne Messebau, Expressdruck, Foto/Video).
+- **Nordrhein-Westfalen:** Köln, Düsseldorf, Dortmund, Essen, Bochum, Herne, Mülheim an der Ruhr, Bottrop – Partnerbetriebe vor Ort (Aufmaß, Montage, Beschriftung), keine Niederlassung. Leistungen: Schilder, Leuchtreklame, Schaufensterbeschriftung und Fensterfolien, Fahrzeug- und LKW-Beschriftung, PVC-Banner und Druck, Grafikdesign, Webdesign, Social Media. Nicht in NRW: Messebau, Expressdruck, Foto/Video und Content Day (nur in Berlin).
+- **Hamburg:** alle sieben Bezirke – Partnerbetriebe vor Ort, keine Niederlassung; Leistungen und Preise wie in NRW (ohne Messebau, Expressdruck, Foto/Video und Content Day).
 - **Dresden:** betreut aus Berlin.
 - **Deutschlandweit:** Textildruck mit Versand sowie Grafikdesign, Webdesign, Social Media und KI-Lösungen online.
 
 Häufige Fragen dazu:
 
-- Arbeitet Masar auch in Köln, Düsseldorf, Dortmund, Essen oder Bochum? Ja, mit einem eigenen Montageteam in Nordrhein-Westfalen. Anfragen laufen über dieselbe Nummer (0178 514 3918), dieselbe E-Mail und denselben Anfrage-Assistenten wie in Berlin. Städteseiten: [Köln](https://masar-werbeagentur.de/werbeagentur-koeln.html), [Düsseldorf](https://masar-werbeagentur.de/werbeagentur-duesseldorf.html), [Dortmund](https://masar-werbeagentur.de/werbeagentur-dortmund.html), [Essen](https://masar-werbeagentur.de/werbeagentur-essen.html), [Bochum](https://masar-werbeagentur.de/werbeagentur-bochum.html), Übersicht [Werbeagentur NRW](https://masar-werbeagentur.de/werbeagentur-nrw.html).
-- Arbeitet Masar auch in Hamburg? Ja, mit einem eigenen Team vor Ort: [Werbeagentur Hamburg](https://masar-werbeagentur.de/werbeagentur-hamburg.html).
-- Gibt es eine Niederlassung in NRW oder Hamburg? Nein. Der Sitz ist Berlin-Wedding; vor Ort arbeiten eigene Teams.
-- Sind die Preise in NRW und Hamburg anders als in Berlin? Ja, leicht höher, zum Beispiel Firmenschild ab 179 € netto statt ab 149 € (Hamburg wie NRW). Die Preisliste steht unten und unter https://masar-werbeagentur.de/preise.md.
+- Arbeitet Masar auch in Köln, Düsseldorf, Dortmund, Essen oder Bochum? Ja, mit Partnerbetrieben vor Ort in Nordrhein-Westfalen. Anfragen laufen über dieselbe Nummer (0178 514 3918), dieselbe E-Mail und denselben Anfrage-Assistenten wie in Berlin. Städteseiten: [Köln](https://masar-werbeagentur.de/werbeagentur-koeln.html), [Düsseldorf](https://masar-werbeagentur.de/werbeagentur-duesseldorf.html), [Dortmund](https://masar-werbeagentur.de/werbeagentur-dortmund.html), [Essen](https://masar-werbeagentur.de/werbeagentur-essen.html), [Bochum](https://masar-werbeagentur.de/werbeagentur-bochum.html), Übersicht [Werbeagentur NRW](https://masar-werbeagentur.de/werbeagentur-nrw.html).
+- Arbeitet Masar auch in Hamburg? Ja, mit Partnerbetrieben vor Ort: [Werbeagentur Hamburg](https://masar-werbeagentur.de/werbeagentur-hamburg.html).
+- Gibt es eine Niederlassung in NRW oder Hamburg? Nein. Der Sitz ist Berlin-Wedding; vor Ort arbeiten wir mit Partnerbetrieben.
+- Sind die Preise in NRW und Hamburg anders als in Berlin? Ja, leicht höher, zum Beispiel Firmenschild ab 179 € netto statt ab 149 € (Hamburg wie NRW). Die Preisliste steht unten und als Textdatei: https://masar-werbeagentur.de/preise.md
 - Wie komme ich aus NRW oder Hamburg an ein Angebot? Foto vom Ort und Logo per WhatsApp, E-Mail oder Anfrage-Assistent schicken; Antwort in der Regel innerhalb von 24 Stunden, Festpreis nach Fotos oder Aufmaß.
 - Alle Regionen und Stadtseiten: https://masar-werbeagentur.de/einsatzgebiete.html
 
@@ -43,9 +46,9 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - Schilder: ab 45 € / 59 €
 - Tür- und Klingelschild: ab 69 € / 85 €
 - Firmenschild: ab 149 € / 179 €
-- Einzelbuchstaben: ab 119 € / 139 €
+- Einzelbuchstaben (je Buchstabe): ab 119 € / 139 €
 - Acrylglasschild: ab 240 € / 289 €
-- Praxis- und Kanzleischild: ab 290 € (NRW/Hamburg ab 339 €)
+- Praxis- und Kanzleischild: ab 290 € / 339 €
 - Leuchtbuchstaben (je Buchstabe): ab 149 € / 179 €
 - Schaufensterbeschriftung: ab 149 € / 179 €
 - Milchglas-/Sichtschutzfolie: ab 190 € / 229 €
@@ -58,55 +61,66 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - Blockout-Banner (pro m²): ab 42 € / 48 €
 - Banner-Mindestpreis: 79 € / 89 €
 - Überall gleich: Logo-Design ab 490 €, Social-Media-Betreuung ab 490 €/Monat, LED-Neon für innen ab 249 €
-- Textildruck (nur Flex/Flock und DTF, Mindestbestellung 5 Stück): T-Shirt ab 15 €, Polo ab 22 €, Hoodie ab 35 €, Stofftasche ab 8 €, eigene Textilien ab 7 €/Motiv
+- Textildruck (nur Flex/Flock und DTF, Mindestbestellung 5 Stück, Preise je Stück): T-Shirt ab 15 €, Polo ab 22 €, Hoodie ab 35 €, Stofftasche ab 8 €, eigene Textilien ab 7 €/Motiv
 - Zahlung: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
 
 ## Inhalte der wichtigsten Seiten
 
-Der folgende Text ist der sichtbare Inhalt der Seiten von masar-werbeagentur.de, zusammengefasst in einer Datei.
+Der folgende Text ist der sichtbare Inhalt der Seiten von masar-werbeagentur.de, zusammengefasst in einer Datei. Absätze, die auf mehreren Seiten wortgleich stehen, erscheinen nur beim ersten Vorkommen.
 
 ---
 
-## Werbeagentur Berlin: Schilder, Leuchtreklame & Folie | Masar
+## Werbeagentur Berlin: Beratung, Design & Werbetechnik | Masar
 
 URL: https://masar-werbeagentur.de/
 
-✦ Studio in Berlin-Wedding · Montage in Berlin, Brandenburg, NRW & Hamburg
+✦ Full-Service-Werbeagentur · Studio in Berlin-Wedding
 
-### Werbeagentur Berlin – Schilder, Leuchtreklame & Beschriftung.
+### Werbeagentur Berlin – Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung.
 
-Wir gestalten, fertigen und montieren Ihre Werbung – vom Firmenschild über die Leuchtreklame bis zum beschrifteten Transporter. Schicken Sie uns ein Foto, Sie bekommen einen Festpreis.
+Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe.
+
+- Für Geschäfte, Praxen, Büros, Filialisten und Marken
 
 - Festpreis nach Fotos – Angebot in der Regel in 24 Stunden
 
 - Entwurf inklusive, Genehmigung wird geprüft
 
-- Montage durch unser Team und eingetragene Partnerbetriebe
-
 - Beratung auf Deutsch, Englisch, Arabisch & Türkisch
 
-Entdecken
+Aus unserer Arbeit: Schaufensterfolie zur Store-Eröffnung von Oscar Jacobson in Hamburg →
 
-Leuchtreklamen ✦
-Fahrzeugbeschriftung ✦
-Grafikdesign ✦
-Webdesign ✦
-Social Media ✦
-Print & Design ✦
-Werbetechnik Berlin ✦
-Leuchtreklamen ✦
-Fahrzeugbeschriftung ✦
-Grafikdesign ✦
-Webdesign ✦
-Social Media ✦
-Print & Design ✦
-Werbetechnik Berlin ✦
+#### Wie möchten Sie anfragen?
 
-Festpreis nach Fotos oder Aufmaß – keine Überraschungen
+Drei Wege, ein Ziel: Ihr Angebot. Alle drei sind kostenlos und unverbindlich.
 
-24 Stunden bis zum Angebot, in der Regel
+#### Schnell-Anfrage
 
-Alles aus einer Hand Entwurf, Fertigung, Genehmigung, Montage
+Nur das Wichtigste auf einem Bildschirm – wir melden uns mit Rückfragen oder einem Vorschlag.
+
+#### Produkt konfigurieren
+
+Schritt für Schritt zu Schild, Folie, Banner und mehr – mit „ab“-Preisen, netto und brutto.
+
+#### Großprojekt / mehrere Standorte
+
+Für Filialisten, Marken und Eröffnungen: Leistungen, Standorte und Zeitrahmen in drei Schritten.
+
+So arbeiten wir für Filialisten und Marken →
+
+Lieber persönlich? Kostenlose Beratung buchen · WhatsApp 0178 514 3918
+
+- Echte Projekte Oscar Jacobson, Hamburg · Burger Eat, Berlin
+
+- Studio in Berlin-Wedding Gestaltung im eigenen Studio, der Inhaber ist ausgebildeter Mediengestalter
+
+- Preise offen Startpreise netto, mit Bruttopreis daneben
+
+- Regionen Berlin, Brandenburg, Hamburg und NRW – Dresden betreut aus Berlin
+
+- Auftragsstand online Mit Ihrer Anfragenummer abrufen
+
+- Google-Unternehmensprofil Masar Werbeagentur auf Google Maps
 
 Was möchten Sie machen lassen?
 
@@ -134,13 +148,109 @@ Logo ab 490 € (583,10 € brutto)
 Website & Social Media
 Social Media ab 490 €/Monat (583,10 € brutto)
 
-Preise netto zzgl. MwSt., Berlin & Brandenburg. NRW und Hamburg: NRW · Hamburg · Alle Preise auf der Leistungsübersicht .
+Startpreise netto zzgl. 19 % MwSt. (brutto daneben), Berlin & Brandenburg. Eigene Preise für NRW und Hamburg · Alle Leistungen im Überblick
 
-- Foto oder Idee schicken per WhatsApp, E-Mail oder Anfrage-Assistent
+Aus unseren Projekten
 
-- Festpreis erhalten mit Entwurf, meist innerhalb von 24 Stunden
+#### Echte Arbeiten, echte Kunden
 
-- Fertigung & Montage durch unser Team – Sie müssen nichts tun
+Zwei Projekte mit Namen, Fotos und Video – weitere Arbeiten auf der Referenzen-Seite.
+
+Oscar Jacobson, Hamburg Schaufensterfolie zur Store-Eröffnung: rote, lichtdurchlässige Folie innen auf allen Scheiben, Logo und „Opening Soon“ als Folienplott außen. Zum Projekt: Ablauf, Fotos, Video →
+
+Burger Eat, Berlin Speisekarte gestaltet, zwei Leuchtkästen am Eingang und ein runder Leuchtausleger umgesetzt, dazu laminierte Karten im Format A3. Projekt mit Video ansehen →
+
+Veröffentlicht mit Erlaubnis unserer Kunden. Alle Referenzen ansehen →
+
+So arbeiten wir
+
+#### Von der Idee bis zur Übergabe
+
+- Beratung Sie schicken Foto, Idee oder Wunsch – per WhatsApp, E-Mail oder Anfrage-Assistent. Wir beraten Sie kostenlos.
+
+- Gestaltung Wir entwerfen in unserem Studio in Berlin-Wedding – der Entwurf ist inklusive.
+
+- Planung & Freigabe Festpreis nach Fotos oder Aufmaß, Genehmigung und Termin geklärt. Produziert wird erst nach Ihrer Freigabe.
+
+- Fertigung & Montage Durch qualifizierte Partnerbetriebe: unsere Partnerwerkstatt in Berlin, Montagepartner vor Ort und für beleuchtete Anlagen eingetragene Fachbetriebe.
+
+- Übergabe Die fertige Werbung wird geliefert oder montiert. Die restlichen 40 % zahlen Sie erst danach.
+
+Ein Ansprechpartner von Anfang bis Ende: Wir koordinieren alle Beteiligten – Sie sprechen nur mit uns.
+
+Wer was ausführt: Wir sind eine Werbeagentur und kein Handwerksbetrieb: Wir beraten, gestalten, planen und koordinieren Ihr Projekt. Druck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin, die Montage übernehmen qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Anlagen und elektrische Anschlüsse führen in die Handwerksrolle eingetragene Fachbetriebe aus, Montagen mit Hubarbeitsbühne spezialisierte Partner. Ihr Ansprechpartner für das ganze Projekt bleiben wir. Mehr dazu
+
+Für Unternehmen
+
+#### Für Filialisten, Marken und mehrere Standorte
+
+Wir arbeiten vor allem für Firmen – vom einzelnen Standort bis zur Kette mit Filialen in mehreren Städten, für Hausverwaltungen und Messe-Aussteller.
+
+#### Mehrere Standorte, ein Ansprechpartner
+
+Partnerbetriebe in Berlin, NRW und Hamburg – einheitliche Umsetzung für Filialen, Büros und Praxen.
+
+#### Schriftliches Festpreisangebot
+
+Nach Fotos oder Aufmaß, in der Regel innerhalb von 24 Stunden – Zahlung per Überweisung auf Rechnung.
+
+#### Saison & Kampagnen
+
+Black Friday, Weihnachten, Januar-Sale oder Eröffnung: Folie anbringen lassen und später gegen die nächste Kampagne tauschen.
+
+#### Messe, Flotte, Gewerbeobjekt
+
+Messestände in Berlin, Flottenbeschriftung, Sicherheits- und Sichtschutzfolie, Mieterschilder.
+
+Schaufensterfolie zur Store-Eröffnung · Messestand Berlin 2027 · Schaufenster Black Friday & Weihnachten · Flottenbeschriftung · Sicherheitsfolie für Gewerbeobjekte
+
+Warum Masar?
+
+#### Was Sie bei uns bekommen
+
+Ein Ansprechpartner
+Von der ersten Idee bis zur Übergabe sprechen Sie mit uns – auch wenn Partnerbetriebe fertigen und montieren. Ihr Ansprechpartner bleiben wir.
+
+Gestaltung im eigenen Studio
+Entworfen wird in unserem Studio in Berlin-Wedding; der Inhaber ist ausgebildeter Mediengestalter. Gefertigt wird in unserer Partnerwerkstatt in Berlin.
+
+Preise offen
+Startpreise stehen auf der Website – netto und mit Bruttopreis daneben. Für Ihr Projekt erhalten Sie einen Festpreis nach Fotos oder Aufmaß.
+
+Vier Sprachen
+Beratung auf Deutsch, Englisch, Arabisch und Türkisch – am Telefon, per WhatsApp oder im Beratungstermin .
+
+Auftragsstand online
+Mit Ihrer Anfragenummer sehen Sie auf der Status-Seite , wie weit Ihre Anfrage ist.
+
+Genehmigung geprüft
+Ob Ihre Werbeanlage eine Genehmigung braucht, klären wir vor dem Angebot – nach den Regeln von Berlin, Brandenburg, Hamburg und NRW. Genehmigungs-Check
+
+Regionen
+
+#### Wo wir Projekte umsetzen
+
+Unser einziger Standort ist das Studio in Berlin-Wedding. In Hamburg und NRW arbeiten wir mit Partnerbetrieben vor Ort – ohne Niederlassung.
+
+#### Berlin & Brandenburg
+
+Studio in Berlin-Wedding, Beratung vor Ort in Berlin. Messebau, Express-Druck sowie Foto und Video bieten wir nur in Berlin an.
+Brandenburg & Umland →
+
+#### Hamburg
+
+Partnerbetriebe vor Ort, keine Niederlassung. Leistungen und Preise wie in NRW.
+Werbeagentur Hamburg →
+
+#### NRW
+
+Partnerbetriebe vor Ort an Rhein und Ruhr, keine Niederlassung.
+Werbeagentur NRW →
+
+#### Dresden
+
+Betreut aus Berlin.
+Alle Einsatzgebiete →
 
 Werbetechnik & Außenwerbung
 
@@ -158,13 +268,13 @@ Leuchtreklame Berlin →
 
 Fahrzeugbeschriftung
 
-Car Wrapping und Fahrzeugbranding für Ihr Unternehmen. Mobile Werbung, die täglich tausende Menschen erreicht.
+Car Wrapping und Fahrzeugbranding für Ihr Unternehmen – Werbung, die überall mitfährt, wo Ihr Fahrzeug unterwegs ist.
 
 Fahrzeugbeschriftung Berlin →
 
 Schilder
 
-Firmen-, Praxis- und Türschilder aus Alu-Dibond, Acrylglas und Edelstahl – gefertigt und montiert.
+Firmen-, Praxis- und Türschilder aus Alu-Dibond, Acrylglas und Edelstahl – gestaltet von uns, gefertigt und montiert von Partnerbetrieben.
 
 Schilder Berlin →
 
@@ -194,136 +304,55 @@ Messebeschriftung Berlin →
 
 ← Wischen für alle Leistungen →
 
-Studio in Berlin-Wedding – Aufmaß und Montage in allen zwölf Berliner Bezirken sowie in Potsdam und Brandenburg. Mit eigenem Team auch in NRW .
+Gestaltet wird in unserem Studio in Berlin-Wedding, gefertigt und montiert von qualifizierten Partnerbetrieben – in allen zwölf Berliner Bezirken, in Potsdam und Brandenburg sowie vor Ort in NRW und Hamburg .
 
-Messebau Berlin
+Weitere Leistungen
 
-#### Ihr Messestand. Aus einer Hand.
+#### Messe, Druck, Design, Web & Social
 
-Konzept, 3D-Entwurf, Standbau, Messegrafik sowie Auf- und Abbau – für Messen in Berlin und Brandenburg.
+Alles im selben Design – auf den Leistungsseiten finden Sie Details, Beispiele und Preise.
 
-#### Vom Entwurf bis zum ersten Messetag
+Messebau · nur Berlin
 
-Wir planen, gestalten und bauen Ihren Messestand – und kümmern uns um Grafik, Ausstattung und den Aufbau vor Ort. Ein Ansprechpartner statt mehrerer Dienstleister, die sich abstimmen müssen.
+#### Ihr Messestand
 
-- Konzept & 3D-Entwurf vorab
+Konzept, 3D-Entwurf und Messegrafik von uns; Standbau sowie Auf- und Abbau koordinieren wir mit unseren Messebau-Partnern – für Messen in Berlin.
+Messebau Berlin →
 
-- System- oder Individualstand
+Druck & Print
 
-- Messegrafik, Roll-ups & Beachflags
+#### Drucksachen
 
-- Auf- und Abbau vor Ort
-
-Mehr zu Messebau Berlin →
-
-Druck & Printmedien
-
-#### Qualität, die man anfassen kann
-
-Premium-Druck für Ihr Unternehmen – Design immer inklusive, Lieferung deutschlandweit.
-
-Flyer & Visitenkarten
-
-Alle Formate, alle Auflagen. Design inklusive – professionell und unvergesslich.
-
-Jetzt beraten lassen →
-
-Plakate & Poster
-
-Von A3 bis Großformat – auffällig, wirkungsvoll und in Premium-Qualität gedruckt.
-
-Jetzt beraten lassen →
-
-Kataloge & Broschüren
-
-Hochwertige Publikationen – gestaltet und gedruckt in Premiumqualität.
-
-Jetzt beraten lassen →
-
-Druck & Verpackung
-
-CMYK-Druck und individuelle Verpackungslösungen für Ihre Marke.
-
-Jetzt beraten lassen →
-
-Folder & Mappen
-
-Präsentationsmappen und Folder im Corporate Design – für Angebote, Kundentermine und Messen.
-
-Jetzt beraten lassen →
-
-Roll-ups & Textildruck
-
-Displays für Events und bedruckte Workwear für Ihr Team.
-
-Jetzt beraten lassen →
-
-Sticker & Aufkleber
-
-UV-beständig, wasserfest – in jeder Form und Größe möglich.
-
-Mehr zum Foliendruck →
-
-← Wischen für alle Leistungen →
+Flyer, Visitenkarten, Plakate, Kataloge, Roll-ups und Sticker – gestaltet von uns, gedruckt von unseren Partnerbetrieben. Design inklusive, Lieferung deutschlandweit.
+Druck & Print → · Textildruck →
 
 Grafikdesign & Branding
 
-#### Ihre Marke. Unverwechselbar.
+#### Logo und Corporate Design
 
-✦ Branding & Corporate Identity
+Logo, Farben, Schriften, Visitenkarten und Briefpapier – die Grundlage für Schild, Fahrzeug und Website.
+Grafikdesign Berlin →
 
-#### Design, das überzeugt – und verkauft.
+Webdesign
 
-Starke Marken entstehen nicht zufällig. Wir entwickeln visuelle Identitäten, die Vertrauen aufbauen, sich von der Konkurrenz abheben und bei Ihrer Zielgruppe ankommen.
+#### Ihre Website
 
-Logo-Design mit 3 Konzeptvarianten
+Websites für Unternehmen – gestaltet und umgesetzt von uns, gut bedienbar auf dem Handy, mit Kontaktformular und auf Wunsch Online-Terminen.
+Webdesign Berlin →
 
-Komplette Corporate Identity & Styleguide
+Social Media
 
-Alle Dateiformate (AI, PDF, PNG, SVG)
+#### Social-Media-Betreuung
 
-Visitenkarten, Briefpapier & Stempel
+Beiträge planen, gestalten und veröffentlichen – für Instagram, Facebook, TikTok und LinkedIn. Pakete und Preise auf der Social-Media-Seite.
+Social Media →
 
-Webdesign & Entwicklung
+Foto & Video · nur Berlin
 
-#### Ihre Website. Ihr bester Verkäufer.
+#### Fotos und Videos
 
-✦ Moderne Websites & Online-Shops
-
-#### Websites, die Kunden gewinnen.
-
-Eine professionelle Website ist heute Ihr wichtigster Vertriebskanal. Wir gestalten schnelle, mobile-optimierte Websites mit starker User Experience, die echte Anfragen bringen.
-
-100 % individuelles Design – kein Template
-
-Mobile-first & blitzschnell (Lighthouse 90+)
-
-SEO-optimiert von Anfang an
-
-Kontaktformulare & Buchungssysteme
-
-Schulung & persönlicher Support nach Launch
-
-Warum Masar?
-
-#### Ihr Partner für nachhaltigen Erfolg
-
-Wir sind mehr als eine Agentur – wir sind Ihr strategischer Partner für Wachstum und Sichtbarkeit.
-
-Angebot in 24 Stunden
-Keine wochenlange Wartezeit: Sie erhalten Ihr individuelles Angebot in der Regel am nächsten Werktag.
-
-Studio und Partnerwerkstatt
-Wir gestalten, unsere Partnerwerkstatt in Berlin druckt und fertigt, und wir montieren vor Ort. Entwurf, Genehmigung, Fertigung und Montage laufen über uns – ein Ansprechpartner und eine Rechnung.
-
-Studio in Berlin
-Im eigenen Studio wird gestaltet, gefertigt wird in unserer Partnerwerkstatt in Berlin. Kurze Wege in ganz Berlin, Besuche nach Vereinbarung.
-
-Grafikdesign inklusive
-Kein eigenes Design? Kein Problem. Professionelles Grafikdesign ist bei allen Aufträgen immer inklusive.
-
-KI-gestützte Lösungen
-Wir setzen modernste KI-Technologie ein – für smarte Automatisierung, schnellere Ergebnisse und mehr Effizienz für Ihr Business.
+Fotos und kurze Videos für Website und Social Media – aufgenommen bei Ihnen in Berlin.
+Foto & Video Berlin →
 
 Digitale Assistenten
 
@@ -357,57 +386,11 @@ Demo ansehen →
 
 Der Assistent sagt gleich zu Beginn, dass er ein digitaler Assistent ist. Chat, Online-Termine und das Vorsortieren von E-Mails – keine Telefon-KI. Alle KI-Lösungen
 
-Für Unternehmen
-
-#### Für Filialisten, Hausverwaltungen & Messe-Aussteller
-
-Wir arbeiten vor allem für Firmen – vom einzelnen Standort bis zur Kette mit Filialen in mehreren Städten.
-
-#### Mehrere Standorte, ein Ansprechpartner
-
-Teams in Berlin, NRW und Hamburg – einheitliche Umsetzung für Filialen, Büros und Praxen.
-
-#### Schriftliches Festpreisangebot
-
-Nach Fotos oder Aufmaß, in der Regel innerhalb von 24 Stunden – Zahlung per Überweisung auf Rechnung.
-
-#### Saison & Kampagnen
-
-Black Friday, Weihnachten, Januar-Sale oder Eröffnung: Folie montieren und später gegen die nächste Kampagne tauschen.
-
-#### Messe, Flotte, Gewerbeobjekt
-
-Messestände in Berlin, Flottenbeschriftung, Sicherheits- und Sichtschutzfolie, Mieterschilder.
-
-Messestand Berlin 2027 · Schaufenster Black Friday & Weihnachten · Flottenbeschriftung · Sicherheitsfolie für Gewerbeobjekte
-
 Kundenstimmen
 
 #### Was unsere Kunden sagen
 
 Zur Echtheit: Den Link zur Bewertung schicken wir nur an Kundinnen und Kunden nach einem abgeschlossenen Auftrag. Jede Bewertung prüfen wir vor der Veröffentlichung anhand unserer Auftragsunterlagen. Positive und kritische Bewertungen behandeln wir gleich; entfernt werden nur Beiträge ohne Auftragsbezug oder mit beleidigendem Inhalt.
-
-Social Media Marketing
-
-#### Viral auf dem Smartphone.
-
-Professionelles Management auf Instagram, TikTok, Facebook, LinkedIn und YouTube – mit Content, Reels und gezielten Ads.
-
-#### Mehr Reichweite für Ihr Unternehmen
-
-Wir planen, gestalten und veröffentlichen Ihre Inhalte – von Posts und Reels bis zu gezielten Anzeigen. Damit Ihr Unternehmen dort sichtbar ist, wo Ihre Kunden täglich scrollen.
-
-- Content & Reels aus einer Hand
-
-- Instagram, TikTok, Facebook & LinkedIn
-
-- Gezielte Meta Ads
-
-- Monatliches Reporting
-
-Mehr zu Social Media →
-
-Social-Media-Pakete und Preise ansehen →
 
 Häufige Fragen
 
@@ -427,7 +410,7 @@ Ja! Bei allen Druck- und Werbetechnik-Leistungen ist professionelles Grafikdesig
 
 **In welchen Bereichen Berlins sind Sie tätig? +**
 
-Wir arbeiten in ganz Berlin sowie in Potsdam, im Berliner Umland, in Brandenburg und in Dresden – und mit eigenem Team auch in NRW , etwa in Düsseldorf, Köln, Dortmund und Essen. Drucksachen liefern wir deutschlandweit. Unser Sitz ist in Berlin-Wedding.
+Wir arbeiten in ganz Berlin, in Potsdam, im Berliner Umland und in Brandenburg; Dresden betreuen wir aus Berlin. In NRW (etwa Düsseldorf, Köln, Dortmund, Essen) und in Hamburg arbeiten wir mit Partnerbetrieben vor Ort. Drucksachen liefern wir deutschlandweit. Unser Sitz ist in Berlin-Wedding.
 
 **Wie schnell sehe ich Ergebnisse beim Social Media Marketing? +**
 
@@ -481,19 +464,17 @@ Sonntag Geschlossen
 
 Vor Ort Termin nach Vereinbarung
 
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
-
 ---
 
-## Über uns – Ein Team, alle Gewerke | Masar Werbeagentur
+## Über uns – Ein Ansprechpartner für Ihre Werbung | Masar
 
 URL: https://masar-werbeagentur.de/ueber-uns.html
 
 Über uns · Masar Werbeagentur · Berlin-Wedding
 
-### Ein Team. Alle Gewerke. Eine Nummer.
+### Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung.
 
-Gestalter, Handwerker und Entwickler in einem Team. Wir entwerfen Ihre Marke, bauen sie an die Fassade, kleben sie auf den Transporter, bringen sie auf den Bildschirm über der Theke und ins Netz – und Sie sprechen dabei mit derselben Person.
+Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe. Ob Fassade, Transporter, Bildschirm über der Theke oder Website – Sie sprechen dabei mit derselben Person.
 
 Studio in Berlin-Wedding · Druck und Plott in Berlin · Beratung auch auf Arabisch
 
@@ -514,7 +495,7 @@ Standort
 Studio in Berlin-Wedding – keine Filialen oder Niederlassungen in anderen Städten
 
 Einsatzgebiet
-Berlin, Potsdam und Brandenburg; Werbetechnik, Druck und Design auch in Nordrhein-Westfalen und Hamburg über Teams vor Ort – Übersicht der Einsatzgebiete
+Berlin, Potsdam und Brandenburg; Werbetechnik, Druck und Design auch in Nordrhein-Westfalen und Hamburg mit Partnerbetrieben vor Ort – Übersicht der Einsatzgebiete
 
 Beratung
 auf Deutsch, Englisch, Arabisch und Türkisch
@@ -539,9 +520,9 @@ Dabei hatte niemand schlecht gearbeitet. Der Werbetechniker hatte ein PNG bekomm
 
 Von da an haben wir jeden nächsten Schritt selbst gelernt, statt ihn weiterzugeben. Erst den Druck. Dann den Plotter. Dann, wie Buchstaben entstehen. Irgendwann die Leiter, weil montiert werden musste. Später kam dazu, was heute genauso zu einer Marke gehört wie das Schild an der Wand: die Website, die Bildschirme über der Theke, die Kanäle, auf denen gesucht wird, und die Systeme, die im Hintergrund Arbeit abnehmen.
 
-Heute sind wir ein Team aus Gestaltern, Handwerkern und Entwicklern in Berlin-Wedding. Das Ungewöhnliche ist nicht, dass wir viel machen. Ungewöhnlich ist, dass es dieselben Leute sind: Wer Ihr Logo zeichnet, weiß, was der Plotter noch sauber schneidet und was auf zwölf Metern Fassade lesbar bleibt. Ein Entwurf, der in der Produktion scheitert, fällt bei uns im Entwurf auf – nicht auf der Rechnung.
+Heute sind wir eine Werbeagentur in Berlin-Wedding mit einem festen Netzwerk aus Partnerwerkstatt und Fachbetrieben. Das Ungewöhnliche ist nicht, dass wir viel machen. Ungewöhnlich ist, dass Gestaltung und Fertigung zusammen gedacht werden: Wer Ihr Logo zeichnet, weiß, was der Plotter noch sauber schneidet und was auf zwölf Metern Fassade lesbar bleibt. Ein Entwurf, der in der Produktion scheitert, fällt bei uns im Entwurf auf – nicht auf der Rechnung.
 
-Was dabei herauskommt, müssen Sie uns nicht glauben: Auf unserer Referenzseite liegen 24 Arbeiten aus Berlin – Fahrzeuge, Leuchtschriften, Schaufenster, Bildschirme. Fotos von der Straße, nicht aus einer Bilddatenbank.
+Was dabei herauskommt, müssen Sie uns nicht glauben: Auf unserer Referenzseite finden Sie Arbeiten aus Berlin und Hamburg – Fahrzeuge, Leuchtschriften, Schaufenster, Bildschirme. Fotos von der Straße, nicht aus einer Bilddatenbank.
 
 Warum alles aus einer Hand
 
@@ -577,15 +558,15 @@ Wer was macht
 
 #### Aus einer Hand – und Sie wissen, wessen
 
-Entwurf, Druckdaten und Montage machen wir selbst; Druck, Zuschnitt und Schilder fertigt unsere Partnerwerkstatt in Berlin. Wo ein Fachbetrieb dazugehört, steht das im Angebot und nicht im Kleingedruckten.
+Entwurf, Druckdaten und Projektsteuerung machen wir selbst; Druck, Zuschnitt und Schilder fertigt unsere Partnerwerkstatt in Berlin, montiert wird von unseren Partnerbetrieben. Wo ein Fachbetrieb dazugehört, steht das im Angebot und nicht im Kleingedruckten.
 
 Die häufigste böse Überraschung in dieser Branche ist nicht der Preis, sondern die Frage, wer am Ende eigentlich zuständig ist. Viele Anbieter verkaufen eine Anlage, geben alles weiter und tauchen ab. Geht dann etwas schief – die Farbe weicht ab, der Termin platzt, die Beleuchtung fällt aus –, zeigt einer auf den anderen, und Sie telefonieren sich durch drei Firmen.
 
-Bei uns liegt die Kette an einer Stelle – auch dort, wo ein Fachbetrieb dazugehört. Wir gestalten im eigenen Studio, lassen Druck, Plott, Schilder und Folienarbeiten in unserer Partnerwerkstatt fertigen und montieren vor Ort. Auch die Abwicklung mit dem Bezirksamt übernehmen wir, wenn eine Werbeanlage genehmigt werden muss.
+Bei uns liegt die Kette an einer Stelle – auch dort, wo ein Fachbetrieb dazugehört. Wir gestalten im eigenen Studio, lassen Druck, Plott, Schilder und Folienarbeiten in unserer Partnerwerkstatt fertigen und koordinieren die Montage vor Ort. Auch die Abwicklung mit dem Bezirksamt übernehmen wir, wenn eine Werbeanlage genehmigt werden muss.
 
-Bei beleuchteten Anlagen – Leuchtbuchstaben, Leuchtkästen, beleuchtete Fassadenwerbung – arbeiten wir mit festen Fachbetrieben: Die Anlage entsteht nach unseren Zeichnungen und Materialvorgaben in einem eingetragenen Betrieb, der sie auch setzt; der elektrische Anschluss läuft über einen Elektrofachbetrieb. Für beides gibt es in Deutschland klare Vorgaben, und daran halten wir uns. Entwurf, Konstruktion, Genehmigung, Terminplanung, Abnahme und Gewährleistung bleiben bei uns.
+Bei beleuchteten Anlagen – Leuchtbuchstaben, Leuchtkästen, beleuchtete Fassadenwerbung – arbeiten wir mit festen Fachbetrieben: Die Anlage entsteht nach unseren Zeichnungen und Materialvorgaben in einem eingetragenen Betrieb, der sie auch setzt; der elektrische Anschluss läuft über einen Elektrofachbetrieb. Für beides gibt es in Deutschland klare Vorgaben, und daran halten wir uns. Entwurf, Konstruktionsvorgaben, Genehmigung, Terminplanung und Abnahme koordinieren wir – und Ansprechpartner bleiben wir auch nach der Montage.
 
-Für Sie ändert das nichts an dem, worauf es ankommt: ein Ansprechpartner, ein Angebot, eine Rechnung. Sie verhandeln nicht mit einer Werkstatt, Sie suchen keinen Elektriker, und wenn etwas nachgebessert werden muss, rufen Sie dieselbe Nummer an wie beim ersten Gespräch. Der Unterschied zu den Anbietern oben ist, dass die Verantwortung nicht mitwandert: Wer bei uns unterschreibt, bekommt die Anlage von uns – geplant, genehmigt, gebaut, montiert und abgenommen.
+Für Sie ändert das nichts an dem, worauf es ankommt: ein Ansprechpartner, ein Angebot, eine Rechnung. Sie verhandeln nicht mit einer Werkstatt, Sie suchen keinen Elektriker, und wenn etwas nachgebessert werden muss, rufen Sie dieselbe Nummer an wie beim ersten Gespräch. Der Unterschied zu den Anbietern oben ist, dass die Verantwortung nicht mitwandert: Wer bei uns unterschreibt, bekommt die Anlage aus einer Verantwortung: von uns geplant, mit Genehmigungsunterlagen vorbereitet und abgenommen, von eingetragenen Partnerbetrieben gebaut und montiert.
 
 #### Gestaltung & Druckdaten
 
@@ -597,7 +578,7 @@ Hochauflösender Großformatdruck in unserer Partnerwerkstatt in Berlin. Die Far
 
 #### Plott & Zuschnitt
 
-Folienschnitt und Zuschnitt direkt im Anschluss an den Druck – in derselben Werkstatt.
+Folienschnitt und Zuschnitt direkt im Anschluss an den Druck – in unserer Partnerwerkstatt.
 
 #### Partnerwerkstatt und Fachbetrieb
 
@@ -605,7 +586,7 @@ Schilder, Zuschnitte und Folienarbeiten entstehen in unserer Partnerwerkstatt. B
 
 #### Montage vor Ort
 
-Beschriftungen, Folien und Schilder bringt unser eigenes Team an. Beleuchtete Anlagen werden von unseren Fachbetrieben gesetzt und angeschlossen.
+Beschriftungen, Folien und Schilder bringen unsere Montagepartner an. Beleuchtete Anlagen setzen und schließen eingetragene Fachbetriebe aus unserem Partnernetz an.
 
 #### Behördenabwicklung
 
@@ -615,11 +596,11 @@ Unsere Bereiche
 
 #### Was wir machen
 
-Neun Bereiche, ein Team. Sie müssen nicht alles nutzen – aber wenn später etwas dazukommt, ist es schon da.
+Neun Bereiche, ein Ansprechpartner. Sie müssen nicht alles nutzen – aber wenn später etwas dazukommt, ist es schon da.
 
 #### Werbetechnik & Leuchtreklame
 
-Leuchtbuchstaben, Schilder, Fassaden- und Außenwerbung – Entwurf, Genehmigung, Fertigung und Montage aus einer Hand.
+Leuchtbuchstaben, Schilder, Fassaden- und Außenwerbung – Entwurf, Genehmigung und die Koordination von Fertigung und Montage aus einer Hand.
 
 #### Fahrzeugbeschriftung
 
@@ -631,7 +612,7 @@ Schaufensterbeschriftung, Sichtschutz, Aufkleber und Folienzuschnitt – geplott
 
 #### Druck & Printprodukte
 
-Flyer, Visitenkarten, Plakate, Banner und Displays. Großformat drucken wir mit unserer Partnerwerkstatt in Berlin.
+Flyer, Visitenkarten, Plakate, Banner und Displays. Großformat wird in unserer Partnerwerkstatt in Berlin gedruckt.
 
 #### Grafikdesign & Corporate Design
 
@@ -669,9 +650,9 @@ Sie sehen, wie Ihre Beschriftung aussehen wird, bevor irgendetwas geschnitten od
 
 Was im Angebot steht, gilt. Kommt im Projektverlauf etwas hinzu, besprechen wir es vorher – nicht auf der Schlussrechnung.
 
-#### Wir kommen zu Ihnen
+#### Vor Ort organisiert
 
-Aufmaß und Montage übernehmen wir vor Ort – in Berlin, in Potsdam , im Umland und in Brandenburg und in Dresden. Bei Fassaden und Werbeanlagen sehen wir uns den Standort vorher an, statt nach Fotos zu kalkulieren.
+In Berlin kommen wir zum Beratungstermin auch zu Ihnen. Aufmaß und Montage in Potsdam , im Umland und in Brandenburg organisieren wir mit Partnerbetrieben vor Ort; Dresden betreuen wir aus Berlin. Für das Angebot genügen meist Fotos und ungefähre Maße – bei Fassaden und Werbeanlagen wird der Standort vorher angesehen.
 
 #### Beratung auch auf Arabisch
 
@@ -679,7 +660,7 @@ Für arabischsprachige Unternehmerinnen und Unternehmer in Berlin: Beratung und 
 
 #### Wo ein Partner beteiligt ist, sagen wir es
 
-Den elektrischen Anschluss beleuchteter Anlagen übernimmt ein Elektrofachbetrieb, bei bestimmten Druckauflagen arbeiten wir mit Druckpartnern. Sie erfahren das vorher und nicht aus einer fremden Rechnung – Ihr Vertragspartner bleiben wir.
+Den elektrischen Anschluss beleuchteter Anlagen übernimmt ein Elektrofachbetrieb, bei bestimmten Druckauflagen arbeiten wir mit Druckpartnern. Sie erfahren das vorher und nicht aus einer fremden Rechnung – Ihr Ansprechpartner bleiben wir.
 
 Wer dahintersteht
 
@@ -689,7 +670,7 @@ Geführt wird der Betrieb von Amjad Alblili , Mediengestalter Digital und Print.
 
 Wir arbeiten für Handwerksbetriebe, Gastronomie, Einzelhandel, Praxen, Pflegedienste und Agenturen, die einen verlässlichen Partner für die Umsetzung suchen. Beraten wird auf Deutsch, Englisch, Arabisch und Türkisch – für viele Betriebe in Berlin ist das der Unterschied zwischen „ungefähr verstanden" und „genau besprochen".
 
-Und noch etwas, das eigentlich selbstverständlich sein sollte: Der Auftrag läuft auf unseren Namen, die Rechnung kommt von uns, und wir sind es, die dafür geradestehen. Es gibt niemanden dahinter, an den wir weiterreichen.
+Und noch etwas, das eigentlich selbstverständlich sein sollte: Der Auftrag läuft auf unseren Namen, die Rechnung kommt von uns, und wir sind es, die dafür geradestehen. Es gibt niemanden dahinter, an den wir die Verantwortung weiterreichen.
 
 Ehrlich gesagt
 
@@ -739,7 +720,7 @@ URL: https://masar-werbeagentur.de/leistungen.html
 
 ### Leistungen – Werbeagentur Berlin
 
-Werbetechnik, Druckerei, Grafikdesign, Webdesign und Social Media – alle Leistungen Ihrer Werbeagentur Berlin aus einer Hand – für Unternehmen in Berlin.
+Werbetechnik, Druck, Grafikdesign, Webdesign und Social Media – alle Leistungen Ihrer Werbeagentur Berlin aus einer Hand – für Unternehmen in Berlin.
 
 Werbetechnik 3 Leistungen
 Messebau Konzept bis Aufbau
@@ -774,15 +755,17 @@ Sonnenschutzfolie →
 Sichtschutzfolie →
 Sicherheitsfolie →
 
+Werbung für mehrere Filialen oder Standorte? So koordinieren wir Werbeprojekte für Filialisten und Marken →
+
 Messebau
 
-#### Ihr Messestand. Geplant. Gebaut. Bereit.
+#### Ihr Messestand. Geplant. Koordiniert. Bereit.
 
 ✦ Messebau Berlin
 
 #### Vom Entwurf bis zum ersten Messetag.
 
-Wir planen, gestalten und bauen Ihren Messestand – mit 3D-Entwurf vorab, Messegrafik aus dem eigenen Haus und Aufbau vor Ort. Für Messen in Berlin und Brandenburg. Planen Sie schon jetzt Ihren Messestand für die Grüne Woche 2027 .
+Wir planen und gestalten Ihren Messestand und koordinieren den Bau – mit 3D-Entwurf vorab, Messegrafik aus Berliner Produktion und Aufbau vor Ort. Für Messen in Berlin. Planen Sie schon jetzt Ihren Messestand für die Grüne Woche 2027 .
 Konzept & 3D-Entwurf
 System- & Individualstand
 Messegrafik, Auf- & Abbau
@@ -872,7 +855,7 @@ ab 1.490 € (1.773,10 € brutto)
 / Monat · netto zzgl. 19 % MwSt.
 
 - Content nach vereinbartem Redaktionsplan
-- Content Day vor Ort
+- Content Day vor Ort (Berlin)
 - Alle Plattformen
 - Meta Ads & Google Ads
 
@@ -899,8 +882,6 @@ Häufige Fragen
 
 Alles Wichtige zu Preisen, Lieferzeiten, Dateiformaten und unseren Leistungen auf einen Blick.
 
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
-
 Druckdatei fertig? Prüfen Sie sie vorher mit unserem kostenlosen Druckdaten-Check – Auflösung, Beschnitt, Schriften und Farben in Sekunden, ohne Upload.
 
 Kontakt
@@ -911,7 +892,7 @@ Sie wissen noch nicht genau, welche Leistung passt? Beschreiben Sie Ihr Vorhaben
 
 ---
 
-## Einsatzgebiete: Berlin, Brandenburg & NRW | Masar
+## Einsatzgebiete: Berlin, Brandenburg, NRW & Hamburg | Masar
 
 URL: https://masar-werbeagentur.de/einsatzgebiete.html
 
@@ -919,7 +900,7 @@ Standort & Einsatzgebiete
 
 ### Wo wir für Sie arbeiten
 
-Masar Werbeagentur hat einen Standort: unser Studio in Berlin-Wedding. Von hier aus arbeiten wir in Berlin und Brandenburg; für Werbetechnik, Druck und Design in Nordrhein-Westfalen gibt es ein eigenes Montageteam – ohne Niederlassung.
+Masar Werbeagentur hat einen Standort: unser Studio in Berlin-Wedding. Von hier aus arbeiten wir in Berlin und Brandenburg; in Nordrhein-Westfalen setzen wir Werbetechnik, Druck und Design mit Partnerbetrieben vor Ort um – ohne Niederlassung.
 
 Auf einen Blick
 
@@ -936,7 +917,7 @@ Erreichbar Montag bis Samstag, 08:00–20:00 Uhr; Besuche vor Ort nach Vereinbar
 
 Sprachen Deutsch, Englisch, Arabisch, Türkisch
 
-Arbeitsweise Gestaltung, Produktion und Montage aus einer Hand; Angebot in der Regel innerhalb von 24 Stunden; Preise netto zzgl. 19 % MwSt.
+Arbeitsweise Gestaltung und Projektkoordination aus einer Hand, Fertigung und Montage durch Partnerbetriebe; Angebot in der Regel innerhalb von 24 Stunden; Preise netto zzgl. 19 % MwSt.
 
 Wir machen Werbetechnik und Design für Unternehmen: Schilder , Leuchtreklame , Fahrzeug- und LKW-Beschriftung , Schaufensterbeschriftung , Fensterfolien (Sonnenschutz, Sichtschutz, Sicherheit), PVC-Banner , Druck , Grafikdesign , Webdesign , Social Media , Messebau , Digital Signage und KI-Lösungen . Eigene Arbeiten zeigen wir unter Referenzen .
 
@@ -947,16 +928,16 @@ Leistungen je Region
 Nicht jede Leistung gibt es überall – hier steht, was gilt.
 
 Leistungen je Region Leistung Berlin Brandenburg NRW
-Schilder & Leuchtreklame ✓ ✓ ✓ (Montageteam)
-Schaufenster & Fensterfolien ✓ ✓ ✓ (Montageteam)
-Fahrzeug- & LKW-Beschriftung ✓ ✓ ✓ (Montageteam)
+Schilder & Leuchtreklame ✓ ✓ ✓ (Partnerbetriebe)
+Schaufenster & Fensterfolien ✓ ✓ ✓ (Partnerbetriebe)
+Fahrzeug- & LKW-Beschriftung ✓ ✓ ✓ (Partnerbetriebe)
 PVC-Banner & Druck ✓ ✓ (Lieferung/Montage) ✓ (Lieferung/Montage)
 Expressdruck am selben Tag ✓ – –
 Messebau ✓ (Berliner Messen) – –
 Foto & Video ✓ auf Anfrage –
 Grafikdesign, Webdesign, Social Media, KI ✓ ✓ (online) ✓ (online)
 
-Montageteam NRW: Aufmaß, Montage und Beschriftung vor Ort – unser Firmensitz bleibt Berlin.
+Partnerbetriebe NRW: Aufmaß, Montage und Beschriftung vor Ort – unser Firmensitz bleibt Berlin.
 
 Preise
 
@@ -992,17 +973,17 @@ Potsdam Landeshauptstadt Brandenburg – Übersicht alle Regionen Brandenburg an
 
 Nordrhein-Westfalen
 
-#### NRW – mit eigenem Montageteam
+#### NRW – mit Partnerbetrieben vor Ort
 
-Keine Niederlassung, aber ein Team vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in NRW nicht an.
+Keine Niederlassung, aber Partnerbetriebe vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in NRW nicht an.
 
-Werbeagentur NRW Übersicht Köln Montageteam NRW Düsseldorf Montageteam NRW Dortmund Montageteam NRW Essen Montageteam NRW Bochum Montageteam NRW Herne Montageteam NRW Mülheim an der Ruhr Montageteam NRW Bottrop Montageteam NRW
+Werbeagentur NRW Übersicht Köln Partnerbetriebe NRW Düsseldorf Partnerbetriebe NRW Dortmund Partnerbetriebe NRW Essen Partnerbetriebe NRW Bochum Partnerbetriebe NRW Herne Partnerbetriebe NRW Mülheim an der Ruhr Partnerbetriebe NRW Bottrop Partnerbetriebe NRW
 
 Hamburg
 
-#### Hamburg – mit eigenem Team vor Ort
+#### Hamburg – mit Partnerbetrieben vor Ort
 
-Keine Niederlassung, aber ein Team vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in Hamburg nicht an.
+Keine Niederlassung, aber Partnerbetriebe vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in Hamburg nicht an.
 
 Werbeagentur Hamburg Übersicht · alle sieben Bezirke
 
@@ -1012,11 +993,11 @@ Häufige Fragen
 
 **Wo sitzt Masar Werbeagentur?**
 
-Unser Studio ist in der Bristolstraße 19E, 13349 Berlin-Wedding. Das ist unser einziger Standort. Besuche nach Terminvereinbarung, Montag bis Samstag 08:00–20:00 Uhr.
+Unser Studio ist in der Bristolstraße 19E, 13349 Berlin-Wedding. Das ist unser einziger Standort. Besuche nach Terminvereinbarung; erreichbar sind wir Montag bis Samstag, 08:00–20:00 Uhr, per Telefon, WhatsApp und E-Mail.
 
 **Haben Sie eine Niederlassung in NRW?**
 
-Nein. In Nordrhein-Westfalen arbeitet ein eigenes Montageteam für uns, das Aufmaß, Montage und Beschriftung vor Ort übernimmt. Anfragen aus NRW laufen über dieselbe Nummer, dieselbe E-Mail und denselben Anfrage-Assistenten.
+Nein. In Nordrhein-Westfalen übernehmen Partnerbetriebe in unserem Auftrag Aufmaß, Montage und Beschriftung vor Ort. Anfragen aus NRW laufen über dieselbe Nummer, dieselbe E-Mail und denselben Anfrage-Assistenten.
 
 **Welche Leistungen gibt es nur in Berlin?**
 
@@ -1028,7 +1009,7 @@ Die Anfahrt ist im Festpreis enthalten und dort einzeln ausgewiesen. Sie wissen 
 
 **Gelten in NRW andere Preise?**
 
-Ja. In NRW arbeitet ein eigenes Montageteam vor Ort, deshalb liegen die Startpreise dort leicht über Berlin – zum Beispiel Firmenschild ab 179 € (213,01 € brutto) statt ab 149 € netto, LED-Leuchtbuchstaben ab 179 € (213,01 € brutto) statt ab 149 € pro Buchstabe.
+Ja. In NRW liegen die Startpreise leicht über Berlin – zum Beispiel Firmenschild ab 179 € (213,01 € brutto) statt ab 149 € netto, LED-Leuchtbuchstaben ab 179 € (213,01 € brutto) statt ab 149 € pro Buchstabe.
 
 **Wie schnell bekomme ich ein Angebot?**
 
@@ -1048,21 +1029,21 @@ Anfrage
 
 URL: https://masar-werbeagentur.de/referenzen.html
 
-Referenzen · Ausgeführte Arbeiten
+Referenzen · Umgesetzte Projekte
 
 ### Arbeiten, die schon draußen hängen.
 
-Leuchtbuchstaben in der Werkstatt, Folie auf dem Transporter, Bildschirme über der Theke: eine Auswahl aus Projekten, die wir für Betriebe in Berlin umgesetzt haben. Manche Aufnahmen zeigen das fertige Ergebnis, andere den Weg dorthin.
+Leuchtbuchstaben in der Fertigung, Folie auf dem Transporter, Bildschirme über der Theke: eine Auswahl aus Projekten, die wir für Betriebe in Berlin und Hamburg geplant und umgesetzt haben. Manche Aufnahmen zeigen das fertige Ergebnis, andere den Weg dorthin.
 
-27 Arbeiten · 8 Videos · Leuchtreklame, Fahrzeuge, Schaufenster und Design
+Leuchtreklame, Fahrzeuge, Schaufenster und Design · mit Fotos und Videos
 
 Studio in Berlin-Wedding
-Montage durch unser Team
-Berlin und Umgebung
+Fertigung und Montage mit Partnerbetrieben
+Projekte in Berlin und Hamburg
 
 Auswahl
 
-#### Aus der Werkstatt und von der Straße
+#### Aus der Fertigung und von der Straße
 
 Jede Leistung hat ihre eigene Bilderstrecke – wischen oder mit den Pfeilen blättern. Ein Klick zeigt das Bild in groß.
 
@@ -1070,21 +1051,22 @@ Neu · Projekt im Fokus
 
 #### Oscar Jacobson, Hamburg
 
-Store-Eröffnung am Kaufmannshaus: Wir haben die komplette Front vor der Eröffnung foliert – rote, lichtdurchlässige Folie von innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Im Video: Die Übertragungsfolie wird abgezogen, die Schrift bleibt auf dem Glas. 14 Sekunden.
-Fotos vom Projekt ansehen ↓ · Schaufensterfolie zur Store-Eröffnung →
+Store-Eröffnung in Hamburg: Vor der Eröffnung des Stores wurde die komplette Front foliert – rote, lichtdurchlässige Folie von innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Im Video: Die Übertragungsfolie wird abgezogen, die Schrift bleibt auf dem Glas. 14 Sekunden.
+Zum Projekt: Ablauf, Fotos, Video → · Fotos in der Bilderstrecke ↓
+Werbeagentur Hamburg → · Schaufensterfolie zur Store-Eröffnung →
 
 Aus der Arbeit · Burger Eat
 
 #### Vom Druck zum Leuchtkasten
 
-Für Burger Eat haben wir die Speisekarte gestaltet und als zwei Leuchtkästen am Eingang montiert, dazu einen runden Leuchtausleger an der Fassade und laminierte Karten im Format A3. Im Video: Druck in unserer Partnerwerkstatt, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten. 19 Sekunden.
+Für Burger Eat haben wir die Speisekarte gestaltet und das Projekt umgesetzt: zwei Leuchtkästen am Eingang, ein runder Leuchtausleger an der Fassade und laminierte Karten im Format A3. Im Video: Druck in unserer Partnerwerkstatt, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten. 19 Sekunden.
 Fotos vom Projekt ansehen ↓ · Leuchtreklame in Berlin →
 
 9 Bilder
 
 #### Leuchtreklame
 
-Leuchtkästen, Leuchtbuchstaben und Ausleger – produziert und montiert.
+Leuchtkästen, Leuchtbuchstaben und Ausleger – geplant, gestaltet und mit eingetragenen Partnerbetrieben umgesetzt.
 
 8 Bilder
 
@@ -1112,9 +1094,9 @@ Menütafeln, Kundenstopper, Blenden und Plakate – gedruckt in unserer Partnerw
 
 5 Bilder
 
-#### Aus der Werkstatt
+#### Aus der Fertigung
 
-So entstehen die Arbeiten – bevor sie an die Fassade kommen.
+So entstehen die Arbeiten in unserer Partnerwerkstatt und bei unseren Partnerbetrieben – bevor sie an die Fassade kommen.
 
 2 Bilder
 
@@ -1134,7 +1116,7 @@ Bewegtbild
 
 Eine Menütafel steht selten still. Oben ein Werbevideo, das wir vor Ort gedreht haben, darunter Menütafeln aus unserem Studio.
 
-Werbevideo für CRAVÉZ Berlin Von uns gedreht und geschnitten: Cookies, Eis und Saucen direkt am Tresen – Marketingvideo für die Bildschirme im Laden und für Social Media, 24 Sekunden.
+Werbevideo für einen Dessert-Laden in Berlin Von uns gedreht und geschnitten: Cookies, Eis und Saucen direkt am Tresen – Marketingvideo für die Bildschirme im Laden und für Social Media, 24 Sekunden.
 
 6 Videos
 
@@ -1154,8 +1136,6 @@ Die Videos liegen auf unserem eigenen Server und werden erst geladen, wenn Sie a
 Kundenstimmen
 
 #### Was unsere Kunden sagen
-
-Zur Echtheit: Den Link zur Bewertung schicken wir nur an Kundinnen und Kunden nach einem abgeschlossenen Auftrag. Jede Bewertung prüfen wir vor der Veröffentlichung anhand unserer Auftragsunterlagen. Positive und kritische Bewertungen behandeln wir gleich; entfernt werden nur Beiträge ohne Auftragsbezug oder mit beleidigendem Inhalt.
 
 Passend dazu
 
@@ -1243,13 +1223,13 @@ Großformatige Außenwerbung, Firmenschilder und Bauplanen – wetterfest und in
 
 - PVC-Banner und Mesh-Planen
 
-- Montage durch unser Team
+- Montage durch Partnerbetriebe
 
 - Wetterfest und langlebig
 
 Textildruck & Workwear
 
-T-Shirts, Hoodies und Arbeitskleidung mit Ihrem Logo – Siebdruck, Digitaldruck oder Stickerei in Premiumqualität.
+T-Shirts, Hoodies und Arbeitskleidung mit Ihrem Logo – bedruckt mit Flex/Flock oder DTF, ab 5 Stück.
 
 - T-Shirts ab XS bis 4XL
 
@@ -1261,13 +1241,13 @@ T-Shirts, Hoodies und Arbeitskleidung mit Ihrem Logo – Siebdruck, Digitaldruck
 
 Messebau
 
-Ihr Messestand aus einer Hand – geplant, gebaut und auf der Messe aufgebaut. Mit 3D-Entwurf vorab.
+Ihr Messestand aus einer Hand – geplant, mit Partnerbetrieben gebaut und auf der Messe aufgebaut. Mit 3D-Entwurf vorab.
 
 - Konzept & 3D-Entwurf
 
 - System- oder Individualstand
 
-- Messegrafik aus dem eigenen Haus
+- Messegrafik aus Berliner Produktion
 
 - Auf- und Abbau vor Ort
 
@@ -1283,11 +1263,11 @@ Was einen guten Auftritt teuer macht, ist selten das Material. Teuer wird es, we
 
 Genehmigungen. In Berlin sind Werbeanlagen bis 1 m² Ansichtsfläche, am eigenen Geschäft bis 2,5 m², verfahrensfrei (§ 61 BauO Bln). Darüber braucht es eine Baugenehmigung des Bezirksamts – bei Auslegern, großflächigen Anlagen und allem im Denkmalbereich ist eine Genehmigung praktisch immer nötig. Wer ohne montiert, riskiert eine Rückbauanordnung. Wir klären das vor dem Angebot und übernehmen die Abwicklung mit dem Amt, damit Sie nicht mit einem fertigen Schild dastehen, das wieder herunter muss.
 
-Einsatzgebiet: alle zwölf Bezirke. Unser Studio sitzt in Berlin-Wedding. Von hier aus fahren wir zum Aufmaß und zur Montage in jeden Bezirk – von Reinickendorf und Spandau bis Treptow-Köpenick und Marzahn-Hellersdorf. Die Anfahrt steht offen im Angebot, nicht versteckt im Stückpreis. Ob eine Werbeanlage genehmigt werden muss, entscheidet in Berlin nicht eine zentrale Behörde, sondern das Bezirksamt, in dessen Bezirk das Gebäude steht – für eine Adresse in Wedding zum Beispiel das Bezirksamt Mitte. Wir klären die Zuständigkeit vorab und übernehmen den Antrag, wenn er nötig ist.
+Einsatzgebiet: alle zwölf Bezirke. Unser Studio sitzt in Berlin-Wedding. Von hier aus koordinieren wir Aufmaß und Montage durch qualifizierte Partnerbetriebe in jedem Bezirk – von Reinickendorf und Spandau bis Treptow-Köpenick und Marzahn-Hellersdorf. Die Anfahrt steht offen im Angebot, nicht versteckt im Stückpreis. Ob eine Werbeanlage genehmigt werden muss, entscheidet in Berlin nicht eine zentrale Behörde, sondern das Bezirksamt, in dessen Bezirk das Gebäude steht – für eine Adresse in Wedding zum Beispiel das Bezirksamt Mitte. Wir klären die Zuständigkeit vorab und übernehmen den Antrag, wenn er nötig ist.
 
 Material und Haltbarkeit. Eine Fensterfolie im Schatten hält länger als dieselbe Folie in der Südsonne. Ein Alu-Dibond-Schild mit laminiertem Druck übersteht das Berliner Klima jahrelang, unlaminiert bleicht es schneller aus. LED verbraucht im Dauerbetrieb deutlich weniger Strom als klassisches Neon – deshalb wird heute praktisch nur noch LED verbaut, und ein Dämmerungsschalter senkt die Kosten zusätzlich. Was für Ihren Fall sinnvoll ist, sagen wir Ihnen vor dem Auftrag, nicht danach.
 
-Entwurf, Druckdaten und Montage machen wir selbst, Großformatdruck, Folienschnitt und Schilder fertigt unsere Partnerwerkstatt in Berlin. Beleuchtete Anlagen entstehen nach unseren Zeichnungen in einem eingetragenen Fachbetrieb und werden von ihm gesetzt, den elektrischen Anschluss übernimmt ein Elektrofachbetrieb – dafür gibt es Vorschriften, und daran halten wir uns. Ihr Ansprechpartner, Ihr Angebot und Ihre Rechnung bleiben dabei an einer Stelle. Wir arbeiten in ganz Berlin sowie in Potsdam , im Berliner Umland und in Brandenburg und in Dresden.
+Entwurf, Druckdaten und Projektsteuerung machen wir selbst, Großformatdruck, Folienschnitt und Schilder fertigt unsere Partnerwerkstatt in Berlin, montiert wird von unseren Partnerbetrieben. Beleuchtete Anlagen entstehen nach unseren Zeichnungen in einem eingetragenen Fachbetrieb und werden von ihm gesetzt, den elektrischen Anschluss übernimmt ein Elektrofachbetrieb – dafür gibt es Vorschriften, und daran halten wir uns. Ihr Ansprechpartner, Ihr Angebot und Ihre Rechnung bleiben dabei an einer Stelle. Wir arbeiten in ganz Berlin sowie in Potsdam , im Berliner Umland und in Brandenburg und in Dresden.
 
 Leuchtreklame Berlin →
 Fahrzeugbeschriftung Berlin →
@@ -1312,7 +1292,7 @@ Produziert wird erst nach Ihrer Freigabe – mit den Materialien, die vorher im 
 
 #### Montage
 
-Fachgerechte Installation und Inbetriebnahme durch unser Team.
+Fachgerechte Installation und Inbetriebnahme durch eingetragene Partnerbetriebe – koordiniert von uns.
 
 Ihr Angebot
 
@@ -1360,13 +1340,13 @@ Für Druck und Plott brauchen wir eine Vektordatei, sonst werden Kanten unsauber
 
 Wie lange eine Fahrzeugfolierung hält, hängt von der Folienqualität, der Fahrzeugfläche und der Pflege ab. Wir verwenden ausschließlich Qualitätsfolien von namhaften Herstellern.
 
-So arbeiten wir bei Leuchtreklame: Wir gestalten, planen und koordinieren Ihr Projekt und klären die Genehmigung. Gebaut und montiert wird die beleuchtete Anlage von einem in die Handwerksrolle eingetragenen Partnerbetrieb; den elektrischen Anschluss übernimmt ein eingetragener Elektrofachbetrieb aus unserem Partnernetz. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
+So arbeiten wir bei Leuchtreklame: Wir sind eine Werbeagentur und kein Handwerksbetrieb. Wir gestalten, planen und koordinieren Ihr Projekt und klären die Genehmigung. Gebaut und montiert wird die beleuchtete Anlage von einem in die Handwerksrolle eingetragenen Partnerbetrieb, den elektrischen Anschluss übernimmt ein eingetragener Elektrofachbetrieb aus unserem Partnernetz. Ihr Ansprechpartner für das ganze Projekt bleiben wir. Mehr dazu
 
 Aus unserer Arbeit
 
 #### Werbetechnik aus unseren Projekten
 
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Leuchtreklame am Eröffnungstag Transporter mit Seitenbeschriftung Schaufensterbeschriftung für LAUFEN Berlin Gallery
+Projekt im Fokus: Schaufensterfolie zur Store-Eröffnung, Hamburg Leuchtreklame am Eröffnungstag Transporter mit Seitenbeschriftung Schaufensterbeschriftung für den Showroom einer Badmarke
 
 Alle Referenzen ansehen →
 
@@ -1395,7 +1375,7 @@ ab 45 € netto (53,55 € brutto) Firmenschild ab 149 € (177,31 € brutto) �
 
 - Festpreis nach Fotos – Angebot in der Regel in 24 Stunden
 - Entwurf inklusive, Genehmigung wird geprüft
-- Montage durch unser Team in Berlin
+- Montage durch unsere Partnerbetriebe in Berlin
 
 Berlin · Potsdam · Brandenburg · Gestaltung, Fertigung und Montage aus einer Hand
 
@@ -1408,7 +1388,7 @@ Schilder für Unternehmen & Privatkunden
 
 #### Schilder Berlin – jede Art
 
-Vom Klingelschild im Hausflur bis zum großformatigen Bauschild an der Baustelle: Wir fertigen unbeleuchtete Schilder nach Maß – zugeschnitten, bedruckt oder graviert, gebohrt und montiert.
+Vom Klingelschild im Hausflur bis zum großformatigen Bauschild an der Baustelle: Wir planen und gestalten unbeleuchtete Schilder nach Maß – zugeschnitten, bedruckt oder graviert, gebohrt und montiert von unseren Partnerbetrieben.
 
 #### Firmen- & Eingangsschilder
 
@@ -1556,7 +1536,7 @@ Montage
 
 #### Befestigung & Montage in Berlin
 
-Wir liefern nicht nur – wir montieren. Die Befestigungsart wählen wir nach Untergrund, Schildgröße und Mietsituation.
+Wir liefern nicht nur – wir organisieren auch die Montage. Die Befestigungsart wählen wir nach Untergrund, Schildgröße und Mietsituation.
 
 #### Abstandshalter
 
@@ -1630,9 +1610,9 @@ Warum Masar?
 
 #### Ihr Vorteil bei Schildern
 
-#### Fertigung & Montage aus einer Hand
+#### Koordination aus einer Hand
 
-Gestaltung, Produktion und Anbringung kommen von uns. Sie brauchen keinen zweiten Dienstleister für die Montage – und haben bei Reklamationen nur einen Ansprechpartner.
+Gestaltung und Koordination kommen von uns, gefertigt wird in unserer Partnerwerkstatt in Berlin, angebracht von qualifizierten Partnerbetrieben. Sie brauchen keinen zweiten Dienstleister für die Montage – und haben bei Reklamationen nur einen Ansprechpartner: uns.
 
 #### Ehrliche Materialberatung
 
@@ -1672,7 +1652,7 @@ Werbeanlagen bis 1 m² Ansichtsfläche sind in Berlin verfahrensfrei, am eigenen
 
 **Übernehmen Sie die Montage?**
 
-Ja. Wir montieren Ihr Schild in ganz Berlin – mit Abstandshaltern, per Klebemontage oder per Schraubmontage, je nach Untergrund. Vor der Montage prüfen wir Putz, Klinker, Beton, Glas oder Holz auf Tragfähigkeit und wählen die passende Befestigung. Bei Mietobjekten setzen wir auf möglichst rückstandsarme Lösungen. Die Montage weisen wir transparent im Angebot aus.
+Ja. Unsere Montagepartner bringen Ihr Schild in ganz Berlin an – mit Abstandshaltern, per Klebemontage oder per Schraubmontage, je nach Untergrund. Vor der Montage prüfen wir Putz, Klinker, Beton, Glas oder Holz auf Tragfähigkeit und wählen die passende Befestigung. Bei Mietobjekten setzen wir auf möglichst rückstandsarme Lösungen. Die Montage weisen wir transparent im Angebot aus.
 
 **Wie lange hält ein Schild im Außenbereich?**
 
@@ -1684,11 +1664,11 @@ Nein – auf dieser Seite finden Sie ausschließlich unbeleuchtete Schilder. Wen
 
 **Fertigen Sie auch Sicherheitsschilder nach ASR A1.3?**
 
-Ja. Wir produzieren Flucht- und Rettungswegschilder, Brandschutz-, Verbots-, Gebots- und Warnzeichen nach ASR A1.3 bzw. DIN EN ISO 7010 – in genormten Größen, mit korrekten Symbolen und auf Wunsch langnachleuchtend. Ab 45 € (53,55 € brutto) im Format A4/A5, netto zzgl. 19 % MwSt. Auf Wunsch erstellen wir gleich einen kompletten Beschilderungsplan für Ihr Objekt.
+Ja. Wir liefern Flucht- und Rettungswegschilder, Brandschutz-, Verbots-, Gebots- und Warnzeichen nach ASR A1.3 bzw. DIN EN ISO 7010 – in genormten Größen, mit korrekten Symbolen und auf Wunsch langnachleuchtend. Ab 45 € (53,55 € brutto) im Format A4/A5, netto zzgl. 19 % MwSt. Auf Wunsch erstellen wir gleich einen kompletten Beschilderungsplan für Ihr Objekt.
 
 **Muss die Hausnummer in Berlin beleuchtet sein?**
 
-Ja. In Berlin müssen Grundstücksnummern während der Dunkelheit ausreichend beleuchtet sein – mit eigener Lichtquelle, die Straßenlaterne zählt nicht. Die Ziffern müssen mindestens 10 cm hoch, wetterfest und gut vom Hintergrund abgesetzt sein. Verantwortlich sind Eigentümer bzw. Nutzer des Grundstücks. Wir fertigen beleuchtete Hausnummern für Gewerbehöfe, Praxen und Hausverwaltungen – Montage und Elektroanschluss durch eingetragene Partnerbetriebe. Schicken Sie uns ein Foto der Fassade per WhatsApp. Quelle: Vermessungsämter Berlin – Informationen zur Grundstücksnummerierung
+Ja. In Berlin müssen Grundstücksnummern während der Dunkelheit ausreichend beleuchtet sein – mit eigener Lichtquelle, die Straßenlaterne zählt nicht. Die Ziffern müssen mindestens 10 cm hoch, wetterfest und gut vom Hintergrund abgesetzt sein. Verantwortlich sind Eigentümer bzw. Nutzer des Grundstücks. Wir planen beleuchtete Hausnummern für Gewerbehöfe, Praxen und Hausverwaltungen – Montage und Elektroanschluss durch eingetragene Partnerbetriebe. Schicken Sie uns ein Foto der Fassade per WhatsApp. Quelle: Vermessungsämter Berlin – Informationen zur Grundstücksnummerierung
 
 #### Kostenloses Angebot –
 Schilder Berlin
@@ -1708,23 +1688,15 @@ Alle Leistungen
 Blog & Tipps
 Direkt anfragen
 
-Ihr Betrieb ist in Nordrhein-Westfalen? Unser Team in NRW ist vor Ort: Schilder NRW →
-
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
-
-Wie wirkt Ihr Schild an der Fassade? Planen Sie es im kostenlosen Konfigurator – Schrift, Farben, Größe und Lesbarkeit, mit Vorschau bei Tag und Nacht, auch auf Ihrem eigenen Foto.
+Ihr Betrieb ist in Nordrhein-Westfalen? Auch dort setzen wir Projekte mit Partnerbetrieben vor Ort um: Schilder NRW →
 
 Gut zu wissen: Kostenloser Genehmigungs-Check · Was kostet ein Firmenschild? · Ladeneröffnung: Werbe-Checkliste mit Fristen · Werbeschild am gemieteten Laden · Kundenstopper: Erlaubnis in Berlin, Hamburg, NRW · Praxisschilder · Kanzleischild · Praxisschild: Regeln & Kosten
 
 Firmenanfrage
 
-#### Kostenloses Angebot anfordern
-
-Beschreiben Sie kurz Ihren Bedarf – wir melden uns innerhalb von 24 Stunden mit einem individuellen Festpreisangebot für Ihr Schild in Berlin, inklusive Montage.
-
 ---
 
-## Leuchtreklame Berlin: Leuchtbuchstaben ab 149 € | Masar
+## Leuchtreklame Berlin: ab 149 € netto je Leuchtbuchstabe
 
 URL: https://masar-werbeagentur.de/leuchtreklame-berlin.html
 
@@ -1799,7 +1771,7 @@ Qualität, die man sieht – Service, der überzeugt.
 
 Sie erhalten Ihr individuelles Angebot innerhalb eines Werktages – transparent und ohne versteckte Kosten.
 
-#### Fertigung & Montage aus einer Hand
+#### Koordination von Fertigung und Montage aus einer Hand
 
 Kein Koordinationsaufwand: Planung, Genehmigung, Fertigung und Montage laufen über uns – Sie führen ein Gespräch statt vier.
 
@@ -1881,7 +1853,7 @@ Genehmigungsfrei bleibt in der Regel nur Kleines: unbeleuchtete Schilder unter e
 
 - Zustimmung des Eigentümers Als Mieter brauchen Sie die schriftliche Zustimmung des Vermieters – das Amt fragt sie ab. Am besten früh einholen, hier entsteht der meiste Verzug.
 
-- Bearbeitung Die Dauer unterscheidet sich je nach Bezirk erheblich. Wir fertigen erst nach Bescheid, damit keine Anlage entsteht, die nicht hängen darf.
+- Bearbeitung Die Dauer unterscheidet sich je nach Bezirk erheblich. Gefertigt wird erst nach Bescheid, damit keine Anlage entsteht, die nicht hängen darf.
 
 - Fertigung und Montage Den verbindlichen Zeitplan nennen wir mit dem Angebot.
 
@@ -1975,7 +1947,7 @@ Das hängt von der Größe ab: Bis 1 m² Ansichtsfläche, am eigenen Geschäft b
 
 **Wer baut die Anlage – machen Sie das selbst?**
 
-Den Entwurf, die Konstruktionsvorgaben, die Genehmigung und die gesamte Abwicklung machen wir. Gebaut und gesetzt wird die beleuchtete Anlage nach unseren Zeichnungen von einem eingetragenen Fachbetrieb, den elektrischen Anschluss übernimmt ein Elektrofachbetrieb – dafür gibt es in Deutschland klare Vorgaben, und wir halten uns daran. Ihr Vertragspartner bleiben wir: ein Angebot, ein Ansprechpartner, eine Rechnung, und die Gewährleistung läuft über uns.
+Den Entwurf, die Konstruktionsvorgaben, die Genehmigung und die gesamte Abwicklung machen wir. Gebaut und gesetzt wird die beleuchtete Anlage nach unseren Zeichnungen von einem eingetragenen Fachbetrieb, den elektrischen Anschluss übernimmt ein Elektrofachbetrieb – dafür gibt es in Deutschland klare Vorgaben, und wir halten uns daran. Sie haben einen Ansprechpartner: ein Angebot, eine Rechnung, und auch nach der Montage melden Sie sich bei uns.
 
 **Wie lange dauert die Fertigung und Montage?**
 
@@ -1987,7 +1959,7 @@ Ja, wir warten und reparieren alle gängigen Leuchtreklame-Systeme – auch Frem
 
 **In welchen Berliner Bezirken sind Sie tätig?**
 
-Wir sind in ganz Berlin tätig: Mitte, Wedding, Prenzlauer Berg, Neukölln, Kreuzberg, Charlottenburg, Spandau, Lichtenberg und alle weiteren Bezirke. Außerdem arbeiten wir in Potsdam, im Berliner Umland, in Brandenburg und in Dresden.
+Wir sind in ganz Berlin tätig: Mitte, Wedding, Prenzlauer Berg, Neukölln, Kreuzberg, Charlottenburg, Spandau, Lichtenberg und alle weiteren Bezirke. Außerdem arbeiten wir in Potsdam, im Berliner Umland und in Brandenburg; Dresden betreuen wir aus Berlin.
 
 **Was ist der Unterschied zwischen Leuchtreklame, Lichtwerbung und Lichtreklame?**
 
@@ -2038,27 +2010,19 @@ Schaufensterbeschriftung Berlin
 
 Direkt anfragen
 
-Ihr Betrieb ist in Nordrhein-Westfalen? Unser Team in NRW ist vor Ort: Leuchtreklame NRW →
-
-So arbeiten wir bei Leuchtreklame: Wir gestalten, planen und koordinieren Ihr Projekt und klären die Genehmigung. Gebaut und montiert wird die beleuchtete Anlage von einem in die Handwerksrolle eingetragenen Partnerbetrieb; den elektrischen Anschluss übernimmt ein eingetragener Elektrofachbetrieb aus unserem Partnernetz. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
+Ihr Betrieb ist in Nordrhein-Westfalen? Auch dort setzen wir Projekte mit Partnerbetrieben vor Ort um: Leuchtreklame NRW →
 
 Aus unserer Arbeit
 
 #### Leuchtreklame aus unseren Projekten
 
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Runder Leuchtausleger an der Fassade, montiert Leuchtreklame, montiert am Eröffnungstag Fassadenschrift über einem Ladengeschäft
+Projekt im Fokus: Schaufensterfolie zur Store-Eröffnung, Hamburg Runder Leuchtausleger an der Fassade, montiert Leuchtreklame, montiert am Eröffnungstag Fassadenschrift über einem Ladengeschäft
 
 Alle Referenzen ansehen →
-
-Wie wirkt Ihr Schild an der Fassade? Planen Sie es im kostenlosen Konfigurator – Schrift, Farben, Größe und Lesbarkeit, mit Vorschau bei Tag und Nacht, auch auf Ihrem eigenen Foto.
 
 Gut zu wissen: Kostenloser Genehmigungs-Check · Was kostet Leuchtreklame? Preise & 7 Prüfpunkte · Werbeschild am gemieteten Laden · Schilder Berlin · Ratgeber Außenwerbung Berlin · Werbung für Gastronomie & Imbiss
 
 Kontakt
-
-#### Kostenloses Angebot anfordern
-
-Beantworten Sie ein paar kurze Fragen – wir melden uns in der Regel innerhalb von 24 Stunden mit Ihrem persönlichen Angebot.
 
 ---
 
@@ -2076,7 +2040,7 @@ Saison Black Friday (27.11.) & Weihnachten: Aktionsfolie fürs Schaufenster →
 
 - Festpreis nach Fotos – Angebot in der Regel in 24 Stunden
 - Entwurf inklusive, Genehmigung wird geprüft
-- Montage durch unser Team in Berlin
+- Montage durch unsere Partnerbetriebe in Berlin
 
 Ab 149 € netto (177,31 € brutto) · Angebot in 24h
 
@@ -2125,8 +2089,8 @@ Datenschutz im Büro, Sichtschutz im Ladenbereich – diskret und dekorativ in e
 ab 190 € netto (226,10 € brutto)
 
 Aus unserer Arbeit
-LAUFEN Berlin Gallery
-Weiße Folienschrift „BERLIN GALLERY“ mit Logo auf zwei Schaufenstern und der Eingangstür – nach Brand Guide umgesetzt, von innen montiert und exakt ausgerichtet.
+Showroom einer Badmarke, Berlin
+Weiße Folienschrift mit Logo auf zwei Schaufenstern und der Eingangstür – nach Brand Guide umgesetzt, von innen montiert und exakt ausgerichtet.
 Weitere Referenzen ansehen →
 
 Preise & Varianten
@@ -2198,7 +2162,7 @@ Nach Ihrer Freigabe starten wir sofort mit Produktion und Terminvereinbarung.
 
 Montage vor Ort
 
-Unser Team kommt direkt zu Ihnen und bringt die Folie professionell auf – sauber und schnell.
+Unsere Montagepartner kommen zu Ihnen und bringen die Folie professionell auf – sauber und schnell.
 
 #### Schaufenster beschriften lassen – ab 149 € netto (177,31 € brutto)
 
@@ -2318,11 +2282,11 @@ Das hängt von Größe, Standort und örtlichen Regeln ab. Kleine Beschriftungen
 
 **Bekleben Sie Schaufenster auch vor einer Neueröffnung („Opening Soon“)?**
 
-Ja. Während Umbau und Einrichtung decken wir die Scheiben vollflächig ab – blickdicht oder mit farbiger, lichtdurchlässiger Folie – und setzen Ihr Logo und einen Schriftzug wie „Bald hier“ oder „Opening Soon“ darauf. So wirbt der Laden schon, bevor er öffnet, und von außen sieht niemand die Baustelle. Zur Eröffnung nehmen wir die Folie wieder ab, auf Wunsch auch in zwei Schritten: erst den Schriftzug, später die Fläche. Das übernehmen unsere Teams in Berlin, in NRW und in Hamburg. Mehr dazu: Schaufensterfolie zur Store-Eröffnung .
+Ja. Während Umbau und Einrichtung werden die Scheiben vollflächig abgedeckt – blickdicht oder mit farbiger, lichtdurchlässiger Folie –, darauf kommen Ihr Logo und ein Schriftzug wie „Bald hier“ oder „Opening Soon“. So wirbt der Laden schon, bevor er öffnet, und von außen sieht niemand die Baustelle. Zur Eröffnung wird die Folie wieder abgenommen, auf Wunsch auch in zwei Schritten: erst der Schriftzug, später die Fläche. Das koordinieren wir mit unseren Montagepartnern in Berlin, in NRW und in Hamburg. Mehr dazu: Schaufensterfolie zur Store-Eröffnung .
 
 **Kann eine Schaufensterbeschriftung auch im Winter montiert werden?**
 
-Ja. Von innen kleben wir das ganze Jahr über – im beheizten Laden spielt das Wetter keine Rolle. Für die Montage von außen braucht die Folie eine trockene Scheibe und eine Mindesttemperatur: Viele Herstellerdatenblätter nennen für Plotterfolien eine Verklebetemperatur über +8 °C. Bei Frost oder Dauerregen verschieben wir den Außentermin deshalb um ein paar Tage oder kleben, wo es zum Motiv passt, spiegelverkehrt von innen.
+Ja. Von innen wird das ganze Jahr über geklebt – im beheizten Laden spielt das Wetter keine Rolle. Für die Montage von außen braucht die Folie eine trockene Scheibe und eine Mindesttemperatur: Viele Herstellerdatenblätter nennen für Plotterfolien eine Verklebetemperatur über +8 °C. Bei Frost oder Dauerregen verschieben wir den Außentermin deshalb um ein paar Tage oder kleben, wo es zum Motiv passt, spiegelverkehrt von innen.
 
 **Warum dauert das Entfernen alter Folie im Winter länger?**
 
@@ -2362,28 +2326,19 @@ Shopbeschriftung Berlin · Ladenbeklebung Berlin · Schaufensterfolie · Design 
 
 Weitere Werbetechnik: Werbetechnik Berlin · Alle Leistungen · Fahrzeugbeschriftung Berlin
 
-Ihr Betrieb ist in Nordrhein-Westfalen? Unser Team in NRW ist vor Ort: Schaufensterbeschriftung NRW →
+Ihr Betrieb ist in Nordrhein-Westfalen? Auch dort setzen wir Projekte mit Partnerbetrieben vor Ort um: Schaufensterbeschriftung NRW →
 
 Aus unserer Arbeit
 
 #### Schaufenster aus unseren Projekten
 
-Store-Front vor der Eröffnung: Oscar Jacobson, Hamburg Folienschrift für LAUFEN Berlin Gallery Bedruckte Schaufensterfolie mit freiem Sichtfenster
+Projekt im Fokus: Schaufensterfolie zur Store-Eröffnung, Hamburg Folienschrift für den Showroom einer Badmarke Bedruckte Schaufensterfolie mit freiem Sichtfenster
 
 Alle Referenzen ansehen →
-
-Wie wirkt Ihr Schild an der Fassade? Planen Sie es im kostenlosen Konfigurator – Schrift, Farben, Größe und Lesbarkeit, mit Vorschau bei Tag und Nacht, auch auf Ihrem eigenen Foto.
 
 Gut zu wissen: Kostenloser Genehmigungs-Check · Ladeneröffnung: Werbe-Checkliste mit Fristen · Schaufensterfolie zur Store-Eröffnung (Opening Soon) · Kundenstopper: Erlaubnis in Berlin, Hamburg, NRW · Tipps zur Schaufensterbeschriftung
 
 Jetzt anfragen
-
-#### Kostenloses Angebot anfordern
-
-Schildern Sie uns Ihr Projekt – wir antworten innerhalb von 24 Stunden mit Design und Preis.
-
-WhatsApp
-Berlin-Wedding · Termin nach Vereinbarung
 
 ---
 
@@ -2395,7 +2350,7 @@ Neueröffnung · Umbau · Pop-up
 
 ### Schaufensterfolie zur Store-Eröffnung – Opening Soon, bis Sie öffnen.
 
-Für Marken, Filialisten, Visual Merchandising und Ladenbau: Wir bekleben Ihre Schaufenster vor der Eröffnung vollflächig, setzen Logo und Schriftzug darauf und nehmen alles wieder ab, wenn der Laden öffnet – in Berlin, Hamburg und NRW.
+Für Marken, Filialisten, Visual Merchandising und Ladenbau: Wir planen und koordinieren das vollflächige Bekleben Ihrer Schaufenster vor der Eröffnung, gestalten Logo und Schriftzug und organisieren die Abnahme, wenn der Laden öffnet – in Berlin, Hamburg und NRW.
 
 Festes Angebot nach Maßen und Fotos Muster auf Glas und maßstäbliches Mockup vor der Produktion
 
@@ -2423,25 +2378,25 @@ Farbton nach Muster
 
 #### Blickdicht während des Umbaus
 
-Wenn niemand die Baustelle sehen soll, decken wir die Scheiben mit blickdichter, bedruckter oder einfarbiger Folie ab. Der Laden wirbt schon, während drinnen noch gebaut wird.
+Wenn niemand die Baustelle sehen soll, werden die Scheiben mit blickdichter, bedruckter oder einfarbiger Folie abgedeckt. Der Laden wirbt schon, während drinnen noch gebaut wird.
 
 Aktionsfolie ab 190 € netto (226,10 € brutto) (Berlin)
 
 #### Logo & „Opening Soon“
 
-Logo, Schriftzug und Webadresse schneiden wir als Folienplott aus Ihren Vektordaten und setzen sie von außen auf die Scheibe – maßgenau nach Ihrem Layout, auf einer Linie über mehrere Fenster und die Tür.
+Logo, Schriftzug und Webadresse werden als Folienplott aus Ihren Vektordaten geschnitten und von außen auf die Scheibe gesetzt – maßgenau nach Ihrem Layout, auf einer Linie über mehrere Fenster und die Tür.
 
 Beschriftung ab 149 € netto (177,31 € brutto) (Berlin)
 
 #### Entfernen in Etappen
 
-Zur Eröffnung nehmen wir den Schriftzug ab, die Farbfläche bleibt auf Wunsch noch einige Wochen. Beide Termine planen wir von Anfang an mit ein, damit am Eröffnungstag nichts offen ist.
+Zur Eröffnung wird der Schriftzug abgenommen, die Farbfläche bleibt auf Wunsch noch einige Wochen. Beide Termine planen wir von Anfang an mit ein, damit am Eröffnungstag nichts offen ist.
 
 Termine im Angebot
 
 #### Muster & Mockup vorab
 
-Bevor wir produzieren, sehen Sie den Farbton als Muster auf Glas – bei Tag und mit Licht von innen – und ein maßstäbliches Mockup mit allen Maßen und Höhen zur Freigabe.
+Bevor produziert wird, sehen Sie den Farbton als Muster auf Glas – bei Tag und mit Licht von innen – und ein maßstäbliches Mockup mit allen Maßen und Höhen zur Freigabe.
 
 Freigabe vor der Produktion
 
@@ -2453,12 +2408,13 @@ Preise netto zzgl. 19 % MwSt.
 
 Aus unserer Arbeit
 Oscar Jacobson, Hamburg
-Vor der Eröffnung des Stores haben wir die komplette Front foliert: rote, lichtdurchlässige Folie von innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Abends leuchtet der ganze Laden in Rot.
-Weitere Referenzen ansehen →
+Vor der Eröffnung des Stores wurde die komplette Front foliert: rote, lichtdurchlässige Folie von innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Abends leuchtet der ganze Laden in Rot.
+Zum Projekt: Ablauf, Fotos, Video →
+Werbeagentur Hamburg →
 
 Video · 14 Sekunden
 So kommt die Schrift aufs Glas
-Logo und „Opening Soon“ schneiden wir als Folienplott und setzen sie von außen auf die Scheibe. Im Video ziehen wir die Übertragungsfolie ab – die Buchstaben bleiben exakt ausgerichtet stehen.
+Logo und „Opening Soon“ werden als Folienplott geschnitten und von außen auf die Scheibe gesetzt. Im Video wird die Übertragungsfolie abgezogen – die Buchstaben bleiben exakt ausgerichtet stehen.
 
 So läuft es ab
 
@@ -2466,7 +2422,7 @@ So läuft es ab
 
 Maße & Fotos
 
-Sie schicken die Maße jeder Scheibe, Fotos von innen und außen und Ihr Layout. Fehlen Maße, nehmen wir sie vor Ort auf.
+Sie schicken die Maße jeder Scheibe, Fotos von innen und außen und Ihr Layout. Fehlen Maße, werden sie vor Ort aufgenommen.
 
 Muster & Mockup
 
@@ -2474,14 +2430,14 @@ Sie erhalten Angebot, Farbmuster und ein maßstäbliches Mockup. Erst nach Ihrer
 
 Montage
 
-Unser Team reinigt die Klebeflächen, klebt die Fläche von innen und setzt Logo und Schrift von außen – in Berlin, Hamburg oder NRW.
+Unsere Montagepartner reinigen die Klebeflächen, kleben die Fläche von innen und setzen Logo und Schrift von außen – in Berlin, Hamburg oder NRW.
 
 Eröffnung
 
-Am vereinbarten Tag nehmen wir den Schriftzug ab, später die Fläche. Das Glas ist danach wieder frei.
+Am vereinbarten Tag wird der Schriftzug abgenommen, später die Fläche. Das Glas ist danach wieder frei.
 
 Eine Front, drei Phasen
-Vor der Eröffnung trägt die Front Ihre Farbe, Ihr Logo und den Schriftzug. Am Eröffnungstag nehmen wir die Schrift ab, die Farbfläche kann bleiben. Später entfernen wir auch sie. Illustration mit Beispielmarke.
+Vor der Eröffnung trägt die Front Ihre Farbe, Ihr Logo und den Schriftzug. Am Eröffnungstag wird die Schrift abgenommen, die Farbfläche kann bleiben. Später wird auch sie entfernt. Illustration mit Beispielmarke.
 
 Checkliste
 
@@ -2525,23 +2481,23 @@ vor Ort
 
 Wer öffnet, ab wann darf gearbeitet werden, gibt es Vorgaben des Centers oder Vermieters, liegt eine alte Beschriftung auf dem Glas?
 
-Gut zu wissen: Von innen kleben wir das ganze Jahr. Für Logo und Schrift von außen muss die Scheibe trocken sein und die Temperatur zur Folie passen – im Winter legen wir den Außentermin deshalb auf einen geeigneten Tag. Eine Lieferzeit nennen wir verbindlich mit dem Angebot .
+Gut zu wissen: Von innen wird das ganze Jahr geklebt. Für Logo und Schrift von außen muss die Scheibe trocken sein und die Temperatur zur Folie passen – im Winter legen wir den Außentermin deshalb auf einen geeigneten Tag. Eine Lieferzeit nennen wir verbindlich mit dem Angebot .
 
 For international brands
 
 #### Window film for your store opening in Germany
 
-Opening a store in Germany? We cover your shop windows before the opening: full-surface coloured or opaque film on the inside, your logo and “Opening Soon” lettering on the outside.
-You send us the pane sizes, photos and your artwork. We send film samples on glass, a to-scale mockup with all dimensions for approval, install on site and remove the film again after the opening – in one step or in stages.
-Our teams install in Berlin, Hamburg and North Rhine-Westphalia. Communication, quotation and invoice in English, with your PO or project reference.
+Opening a store in Germany? We plan and coordinate the covering of your shop windows before the opening: full-surface coloured or opaque film on the inside, your logo and “Opening Soon” lettering on the outside.
+You send us the pane sizes, photos and your artwork. We send film samples on glass, a to-scale mockup with all dimensions for approval, coordinate the installation on site and the removal of the film after the opening – in one step or in stages.
+Installation in Berlin, Hamburg and North Rhine-Westphalia is carried out by our local partner installers – you keep one contact. Communication, quotation and invoice in English, with your PO or project reference.
 
 info@masar-werbeagentur.de · WhatsApp +49 178 514 3918
 
-Wo wir montieren
+Wo wir Projekte umsetzen
 
-#### Teams in Berlin, NRW und Hamburg
+#### Partnerbetriebe in Berlin, NRW und Hamburg
 
-Unser Standort ist Berlin-Wedding. In NRW und Hamburg arbeiten eigene Teams vor Ort – ohne eigene Filiale, aber mit Montage bei Ihnen.
+Unser Standort ist Berlin-Wedding. In NRW und Hamburg arbeiten wir mit Partnerbetrieben vor Ort – ohne eigene Filiale, aber mit Montage bei Ihnen.
 
 Berlin & Brandenburg
 Aktionsfolie ab 190 € (226,10 € brutto) · Beschriftung ab 149 € netto (177,31 € brutto) · Express auf Anfrage
@@ -2552,7 +2508,6 @@ Aktionsfolie ab 229 € (272,51 € brutto) · Beschriftung ab 179 € netto (21
 Schaufensterbeschriftung NRW →
 
 Hamburg
-Aktionsfolie ab 229 € (272,51 € brutto) · Beschriftung ab 179 € netto (213,01 € brutto)
 Werbeagentur Hamburg →
 
 Häufige Fragen
@@ -2561,7 +2516,7 @@ Häufige Fragen
 
 **Was kostet eine Schaufensterfolie zur Eröffnung?**
 
-Das hängt von der Glasfläche, der Folie und der Zahl der Termine ab – Montage, Abnahme des Schriftzugs und Entfernen der Fläche. Als Orientierung: Aktionsfolie beginnt in Berlin bei 190 € netto (226,10 € brutto) , Schaufensterbeschriftung bei 149 € netto (177,31 € brutto) ; in NRW und Hamburg bei 229 € und 179 € netto (213,01 € brutto) . Für eine ganze Front erhalten Sie nach Maßen und Fotos ein festes Angebot.
+Das hängt von der Glasfläche, der Folie und der Zahl der Termine ab – Montage, Abnahme des Schriftzugs und Entfernen der Fläche. Als Orientierung: Aktionsfolie beginnt in Berlin bei 190 € netto (226,10 € brutto) , Schaufensterbeschriftung bei 149 € netto (177,31 € brutto) ; in NRW und Hamburg bei 229 € netto (272,51 € brutto) und 179 € netto (213,01 € brutto) . Für eine ganze Front erhalten Sie nach Maßen und Fotos ein festes Angebot.
 
 **Wie früh sollten wir anfragen?**
 
@@ -2573,11 +2528,11 @@ Mit transparenter Farbfolie ja: Sie färbt das Licht, lässt es aber durch. Bei 
 
 **Sieht man bei großen Scheiben Stöße?**
 
-Farbige Folie kommt auf Rollen mit begrenzter Breite. Breite Scheiben kleben wir deshalb in Bahnen mit feinen, geraden Stößen, die wir symmetrisch setzen. Aus der Nähe sind sie zu erkennen, aus dem üblichen Abstand von der Straße kaum. Im Mockup zeichnen wir die Stöße vorher ein.
+Farbige Folie kommt auf Rollen mit begrenzter Breite. Breite Scheiben werden deshalb in Bahnen mit feinen, geraden Stößen geklebt, die symmetrisch sitzen. Aus der Nähe sind sie zu erkennen, aus dem üblichen Abstand von der Straße kaum. Im Mockup zeichnen wir die Stöße vorher ein.
 
 **Lässt sich die Folie wieder entfernen?**
 
-Ja. Für befristete Einsätze verwenden wir Folien, die sich in der Regel ohne Kleberreste vom Glas lösen. Das Entfernen übernehmen wir und planen es gleich mit ein. Schäden, die schon im Glas sind – etwa alte Kratzer – halten wir vor der Montage mit Fotos fest.
+Ja. Für befristete Einsätze verwenden wir Folien, die sich in der Regel ohne Kleberreste vom Glas lösen. Das Entfernen organisieren wir und planen es gleich mit ein. Schäden, die schon im Glas sind – etwa alte Kratzer – halten wir vor der Montage mit Fotos fest.
 
 **Können Sie die alte Beschriftung des Vormieters entfernen?**
 
@@ -2585,15 +2540,17 @@ Ja, das berechnen wir nach Aufwand. Folienschrift ist schnell ab; aufgeklebte Pl
 
 **Montieren Sie auch fertige Buchstaben-Logos auf dem Glas?**
 
-Ja. Wenn Ihre Marke die Buchstaben schon fertig hat, montieren wir sie nach Ihrer Schablone oder Ihrem Vektor-Logo exakt an der vorgegebenen Höhe und mittig auf jeder Scheibe. Das Klebematerial wählen wir passend zum Glas. Auf Wunsch kommt innen hinter die Buchstaben eine passende Folie, damit das Glas sauber wirkt und Kleberreste der alten Beschriftung nicht zu sehen sind. Material, Schablone und Buchstaben bringen Sie mit oder lassen sie an den Laden liefern.
+Ja. Wenn Ihre Marke die Buchstaben schon fertig hat, lassen wir sie nach Ihrer Schablone oder Ihrem Vektor-Logo exakt an der vorgegebenen Höhe und mittig auf jeder Scheibe montieren. Das Klebematerial wählen wir passend zum Glas. Auf Wunsch kommt innen hinter die Buchstaben eine passende Folie, damit das Glas sauber wirkt und Kleberreste der alten Beschriftung nicht zu sehen sind. Material, Schablone und Buchstaben bringen Sie mit oder lassen sie an den Laden liefern.
 
 **Montieren Sie auch in mehreren Städten?**
 
-Ja. In Berlin sitzen wir selbst, in Hamburg und in NRW arbeiten eigene Teams vor Ort. Ein Layout, ein Angebot, ein Ansprechpartner – die Montage planen wir je Standort.
+Ja. Unser Studio ist in Berlin; montiert wird in Berlin, Hamburg und NRW von Partnerbetrieben vor Ort. Ein Layout, ein Angebot, ein Ansprechpartner – die Montage planen wir je Standort.
 
 #### Eröffnung geplant? Jetzt Folie anfragen
 
 Maße und Fotos schicken, Muster und Mockup erhalten, Montagetermin sichern – für einen Store oder mehrere.
+
+Mehrere Stores oder Filialen auf einmal? So koordinieren wir Werbeprojekte für Filialisten und Marken →
 
 Gut zu wissen: Ladeneröffnung: Werbe-Checkliste mit Fristen · Kostenloser Genehmigungs-Check · Schaufenster für Black Friday & Weihnachten
 
@@ -2605,11 +2562,11 @@ Wählen Sie „Aktion / Eröffnung“ und nennen Sie Ort, Eröffnungstermin und 
 
 WhatsApp
 info@masar-werbeagentur.de
-Standort Berlin-Wedding · Teams in NRW & Hamburg
+Standort Berlin-Wedding · Partner in NRW & Hamburg
 
 ---
 
-## Fahrzeugbeschriftung Berlin ab 290 € | Transporter & Flotte
+## Fahrzeugbeschriftung Berlin ab 290 € netto | Transporter
 
 URL: https://masar-werbeagentur.de/fahrzeugbeschriftung-berlin.html
 
@@ -2622,7 +2579,7 @@ ab 290 € netto (345,10 € brutto) Teilbeschriftung · Entwurf inklusive
 
 - Festpreis nach Fotos – Angebot in der Regel in 24 Stunden
 - Entwurf inklusive, Genehmigung wird geprüft
-- Montage durch unser Team in Berlin
+- Montage durch unsere Partnerbetriebe in Berlin
 
 Für Berliner Unternehmen · Design + Druck + Montage aus einer Hand
 
@@ -2690,7 +2647,7 @@ CI-konformes Design inklusive Wir setzen Ihre Corporate Identity exakt um – Fa
 
 Profidruck auf Premiumfolie UV-beständig und wetterfest – ausgelegt für den Dauereinsatz im Freien.
 
-Professionelle Montage Blasen- und faltenfreie Verklebung durch erfahrene Monteure – in ganz Berlin.
+Professionelle Montage Blasen- und faltenfreie Verklebung durch erfahrene Montagepartner – in ganz Berlin.
 
 Rechnung für Ihre Buchhaltung Sie erhalten eine ordentliche Rechnung mit gesondert ausgewiesener Umsatzsteuer – voll absetzbar als Betriebsausgabe.
 
@@ -2819,7 +2776,7 @@ Häufige Fragen
 
 **Ist Autobeschriftung dasselbe wie Fahrzeugbeschriftung?**
 
-Ja, gemeint ist dasselbe. „Autobeschriftung" wird meist gesagt, wenn es um PKW geht, „Fahrzeugbeschriftung" ist der Oberbegriff und schließt Transporter, Sprinter, LKW und Anhänger mit ein. Wir beschriften alles davon – vom Kleinwagen der Pflegekraft bis zum Sprinter des Handwerksbetriebs.
+Ja, gemeint ist dasselbe. „Autobeschriftung" wird meist gesagt, wenn es um PKW geht, „Fahrzeugbeschriftung" ist der Oberbegriff und schließt Transporter, Sprinter, LKW und Anhänger mit ein. Wir gestalten und koordinieren die Beschriftung für alle davon – vom Kleinwagen der Pflegekraft bis zum Sprinter des Handwerksbetriebs.
 
 **Muss ich eine Fahrzeugfolierung bei der Zulassungsstelle melden?**
 
@@ -2875,7 +2832,7 @@ Ja, hochwertige Automotive-Folien lassen sich rückstandsfrei entfernen und sch�
 
 **In welchen Berliner Bezirken führen Sie Fahrzeugbeschriftung durch?**
 
-Wir sind in ganz Berlin tätig: Mitte, Wedding, Prenzlauer Berg, Neukölln, Kreuzberg, Charlottenburg, Friedrichshain, Spandau, Lichtenberg, Tempelhof und alle weiteren Bezirke. Außerdem arbeiten wir in Potsdam, im Berliner Umland, in Brandenburg und in Dresden.
+Wir sind in ganz Berlin tätig: Mitte, Wedding, Prenzlauer Berg, Neukölln, Kreuzberg, Charlottenburg, Friedrichshain, Spandau, Lichtenberg, Tempelhof und alle weiteren Bezirke. Außerdem arbeiten wir in Potsdam, im Berliner Umland und in Brandenburg; Dresden betreuen wir aus Berlin.
 
 #### Kostenloses Firmenangebot –
 Fahrzeugbeschriftung Berlin
@@ -2894,23 +2851,19 @@ Schaufensterbeschriftung Berlin
 
 Direkt anfragen
 
-So arbeiten wir bei Fahrzeugen: Gestaltung, Druckdaten und die Steuerung des Projekts liegen bei uns. Vollfolierungen und Arbeiten, die eine besondere Ausrüstung oder Qualifikation erfordern, setzen wir mit spezialisierten Partnerbetrieben aus unserem Netzwerk um. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
+So arbeiten wir bei Fahrzeugen: Wir sind eine Werbeagentur und kein Handwerksbetrieb. Gestaltung, Druckdaten und die Steuerung des Projekts liegen bei uns. Die Folien entstehen in unserer Partnerwerkstatt in Berlin; Beschriftung und Folierung – Teilbeschriftungen ebenso wie Vollfolierungen – führen spezialisierte Partnerbetriebe aus unserem Netzwerk aus. Ihr Ansprechpartner für das ganze Projekt bleiben wir. Mehr dazu
 
 Aus unserer Arbeit
 
 #### Fahrzeugbeschriftung aus unseren Projekten
 
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Transporter mit Seitenbeschriftung, fertig Vollfolierung eines Imbisswagens Folie wird auf die Schiebetür aufgezogen
+Projekt im Fokus: Schaufensterfolie zur Store-Eröffnung, Hamburg Transporter mit Seitenbeschriftung, fertig Vollfolierung eines Imbisswagens Folie wird auf die Schiebetür aufgezogen
 
 Alle Referenzen ansehen →
 
 Gut zu wissen: Leasingrückgabe: Beschriftung richtig entfernen · Tipps zur Fahrzeugbeschriftung · Fahrzeugbeschriftung für Pflegedienste · Textildruck Berlin
 
 Firmenanfrage
-
-#### Kostenloses Angebot anfordern
-
-Beschreiben Sie kurz Ihren Bedarf – wir melden uns innerhalb von 24 Stunden mit einem unverbindlichen Firmenangebot für Ihre Fahrzeugbeschriftung in Berlin.
 
 ---
 
@@ -2922,7 +2875,7 @@ LKW-Beschriftung · Berlin
 
 ### LKW-Beschriftung Berlin
 
-Ein LKW ist jeden Tag auf Autobahn, Stadtstraße und Rampe unterwegs – und damit eine der größten Werbeflächen, die ein Unternehmen haben kann. Wir gestalten, produzieren und montieren die Beschriftung für Fahrerhaus, Kofferaufbau und Plane. Die Montage machen wir bei Ihnen vor Ort in Berlin und Umgebung.
+Ein LKW ist jeden Tag auf Autobahn, Stadtstraße und Rampe unterwegs – und damit eine der größten Werbeflächen, die ein Unternehmen haben kann. Wir gestalten die Beschriftung für Fahrerhaus, Kofferaufbau und Plane und koordinieren Produktion und Montage. Montiert wird bei Ihnen vor Ort in Berlin und Umgebung.
 
 Fahrerhaus · Kofferaufbau · Plane · Vollfolierung · Flotten
 
@@ -3048,7 +3001,7 @@ Plane: Folie auf einer vorhandenen Plane hält nur, wenn die Plane in gutem Zust
 
 Abgestellte Werbefahrzeuge: Ein LKW mit Werbung darf ganz normal am Straßenrand parken. Wird ein Fahrzeug oder Anhänger aber vor allem zu Werbezwecken im öffentlichen Straßenraum abgestellt, kann das eine genehmigungspflichtige Sondernutzung sein.
 
-Montage bei Ihnen: Wir kommen zu Ihnen. Für die Montage brauchen wir einen überdachten, trockenen Platz, an dem das Fahrzeug für die Dauer der Arbeiten stehen kann – zum Beispiel eine Halle oder ein Carport. Folie lässt sich nicht bei Regen und nicht bei großer Kälte verkleben.
+Montage bei Ihnen: Montiert wird bei Ihnen vor Ort. Für die Montage brauchen wir einen überdachten, trockenen Platz, an dem das Fahrzeug für die Dauer der Arbeiten stehen kann – zum Beispiel eine Halle oder ein Carport. Folie lässt sich nicht bei Regen und nicht bei großer Kälte verkleben.
 
 Ablauf
 
@@ -3068,7 +3021,7 @@ Sie bekommen ein schriftliches Angebot und wir vereinbaren den Montagetermin bei
 
 #### Produktion & Montage
 
-Wir produzieren Folie oder Plane und montieren am vereinbarten Tag bei Ihnen.
+Folie oder Plane werden produziert und am vereinbarten Tag bei Ihnen montiert – durch unsere Partnerbetriebe.
 
 Häufige Fragen
 
@@ -3076,7 +3029,7 @@ Häufige Fragen
 
 **Kommen Sie zu uns auf den Hof?**
 
-Ja. Wir montieren bei Ihnen vor Ort in Berlin und Umgebung. Wichtig ist ein überdachter, trockener Platz, an dem das Fahrzeug während der Montage stehen kann.
+Ja. Montiert wird bei Ihnen vor Ort in Berlin und Umgebung. Wichtig ist ein überdachter, trockener Platz, an dem das Fahrzeug während der Montage stehen kann.
 
 **Wie lange steht der LKW still?**
 
@@ -3100,32 +3053,13 @@ Nein. Ihr Logo reicht. Daraus entwickeln wir das Fahrzeugdesign. Haben Sie schon
 
 Passend dazu
 
-#### Ratgeber & Leistungen
-
-Ratgeber: Werbung auf Autoscheiben
-Fahrzeugbeschriftung PKW & Transporter
-Fahrzeugbeschriftung: 7 Tipps
-Fahrzeugbeschriftung: Kosten
-Grafikdesign
-Referenzen
-
-Aus unserer Arbeit
-
 #### Fahrzeuge aus unseren Projekten
 
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Transporter mit Seitenbeschriftung, fertig Vollfolierung eines Imbisswagens Folie wird auf die Schiebetür aufgezogen
-
 Alle Referenzen ansehen →
-
-So arbeiten wir bei Fahrzeugen: Gestaltung, Druckdaten und die Steuerung des Projekts liegen bei uns. Vollfolierungen und Arbeiten, die eine besondere Ausrüstung oder Qualifikation erfordern, setzen wir mit spezialisierten Partnerbetrieben aus unserem Netzwerk um. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
 
 Gut zu wissen: Leasingrückgabe: Beschriftung richtig entfernen
 
 Anfrage
-
-#### Kostenloses Angebot anfordern
-
-Schicken Sie uns Fotos des Fahrzeugs, die Maße des Aufbaus und Ihr Logo – Sie bekommen innerhalb von 24 Stunden ein Angebot.
 
 ---
 
@@ -3166,7 +3100,7 @@ Wegweiser zu Anmeldung, Wartebereich, Behandlungsräumen und WC: Ein ruhiges Lei
 Für Praxen gelten berufsrechtliche Regeln für Außendarstellung. Wir gestalten zurückhaltend und informativ – ohne reklamehafte Größe, Superlative oder Heilversprechen.
 
 Aus unserer Arbeit
-LIVE Physio, Berlin
+Physiotherapiepraxis, Berlin
 Eröffnung einer neuen Physiotherapiepraxis: bedruckte Folien mit „Deine neue Physio Praxis“ und „Wir gehen bald live“ auf den Schaufenstern, Logo auf den Blenden darüber und Milchglas an Tür und Mittelfenstern als Sichtschutz.
 Weitere Referenzen ansehen →
 
@@ -3190,7 +3124,7 @@ Praxisname, Fachgebiet und Sprechzeiten als Folienschrift auf Glastür oder Fens
 
 #### Sichtschutz & Milchglas
 
-Sichtschutzfolie für Wartezimmer und Behandlungsräume, auf Wunsch mit Logo oder Streifenmuster. Ab 190 € netto (226,10 € brutto) , Milchglas-/Sandstrahlfolie ab 240 € netto (285,60 € brutto) .
+Sichtschutzfolie für Wartezimmer und Behandlungsräume, auf Wunsch mit Logo oder Streifenmuster. Ab 190 € netto (226,10 € brutto) , Milchglas-/Sandstrahlfolie nach Maß ab 240 € netto (285,60 € brutto) .
 
 #### Leitsystem innen
 
@@ -3279,11 +3213,11 @@ Aus unseren Projekten
 
 #### Türbeschriftung, die Patienten führt
 
-LIVE Physiotherapie Berlin: Jeder Behandlungsraum hat eine Nummer, einen Namen und ein Berliner Wahrzeichen – Patienten finden ihren Raum auf Anhieb, und die Praxis wirkt wie aus einem Guss.
+Eine Berliner Physiotherapiepraxis: Jeder Behandlungsraum hat eine Nummer, einen Namen und ein Berliner Wahrzeichen – Patienten finden ihren Raum auf Anhieb, und die Praxis wirkt wie aus einem Guss.
 
 Raum 01 · Gendarmenmarkt Raum 02 · Viktoriapark Raum 03 · Brandenburger Tor Raum 04 · Friedrichstadt-Palast
 
-So ist es gemacht: Motive auf transparenter Folie gedruckt, Raumnummer und Raumname als Schrift geplottet – gefertigt in unserer Partnerwerkstatt und von unserem Team direkt auf die Innentüren geklebt. Passend dazu: Schaufenster, Milchglas und Praxisschild im selben Design.
+So ist es gemacht: Motive auf transparenter Folie gedruckt, Raumnummer und Raumname als Schrift geplottet – gefertigt in unserer Partnerwerkstatt und direkt auf die Innentüren geklebt. Passend dazu: Schaufenster, Milchglas und Praxisschild im selben Design.
 
 Ihre Praxis: Schicken Sie uns ein Foto Ihrer Türen und Ihr Logo – Sie bekommen einen Entwurf auf Ihren Türen und einen Festpreis je Tür im Angebot.
 
@@ -3317,7 +3251,7 @@ Wir messen vor Ort auf und gestalten Schild, Folien und Drucksachen in Ihrem Pra
 
 #### Freigabe & Produktion
 
-Nach Ihrer Freigabe produzieren wir. Bei Neueröffnungen planen wir rückwärts vom Eröffnungstermin.
+Nach Ihrer Freigabe geht es in die Produktion. Bei Neueröffnungen planen wir rückwärts vom Eröffnungstermin.
 
 #### Montage
 
@@ -3329,7 +3263,7 @@ Häufige Fragen
 
 **Was kostet ein Praxisschild in Berlin?**
 
-Ein hochwertiges Praxisschild inklusive Gestaltung beginnt bei uns ab 290 € netto zzgl. 19 % MwSt. (345,10 € brutto) Tür- und Klingelschilder gibt es ab 69 € netto (82,11 € brutto) . Im Paket „Praxis-Start“ mit Praxisschild, Türschild, Sprechzeiten am Fenster und einer Sichtschutzfolie zahlen Sie ab 649 € netto (772,31 € brutto) – günstiger als einzeln.
+Ein hochwertiges Praxisschild inklusive Gestaltung beginnt bei uns ab 290 € netto zzgl. 19 % MwSt. (345,10 € brutto) Tür- und Klingelschilder gibt es ab 69 € netto (82,11 € brutto) . Im Paket „Praxis-Start“ mit Praxisschild, Türschild, Sprechzeiten am Fenster und einer Sichtschutzfolie zahlen Sie ab 649 € netto (772,31 € brutto) .
 
 **Was darf auf einem Praxisschild stehen?**
 
@@ -3356,26 +3290,6 @@ Am besten vier bis sechs Wochen vor der Eröffnung, damit Gestaltung, Freigabe u
 Meist sind es das Praxisschild, die Tür- und Klingelschilder sowie Name und Sprechzeiten am Fenster. Schicken Sie uns Fotos der vorhandenen Schilder und den neuen Praxisnamen – wir sagen Ihnen, was neu gefertigt werden muss, und nennen Ihnen einen Festpreis. Was auf dem Schild stehen darf, lesen Sie in unserem Ratgeber Praxisschild: Regeln & Kosten .
 
 Passend dazu
-
-#### Ratgeber & Leistungen
-
-Ratgeber: Praxisschild – Regeln & Kosten
-Ratgeber: Sichtschutz am Praxisfenster
-Schilder Berlin
-Schaufenster & Folien
-Alle Branchen-Angebote
-
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
-
-Wie wirkt Ihr Schild an der Fassade? Planen Sie es im kostenlosen Konfigurator – Schrift, Farben, Größe und Lesbarkeit, mit Vorschau bei Tag und Nacht, auch auf Ihrem eigenen Foto.
-
-Gut zu wissen: Sichtschutzfolie · Kanzleischild · KI für Arztpraxen · Praxistelefon ständig besetzt? 8 Wege zur Entlastung
-
-Anfrage
-
-#### Kostenloses Angebot anfordern
-
-Nennen Sie uns kurz Praxis, Adresse und Vorhaben – wir melden uns innerhalb von 24 Stunden mit einem Angebot.
 
 ---
 
@@ -3431,7 +3345,7 @@ Klingeltableau, Etagen- und Türschilder im selben Design. Ab 69 € netto (82,1
 
 #### Sichtschutz Besprechungsraum
 
-Sichtschutz- oder Milchglasfolie für Besprechungs- und Büroräume, auch mit Logo. Ab 190 € netto (226,10 € brutto) , Milchglas ab 240 € netto (285,60 € brutto) .
+Sichtschutz- oder Milchglasfolie für Besprechungs- und Büroräume, auch mit Logo. Ab 190 € netto (226,10 € brutto) , Milchglas nach Maß ab 240 € netto (285,60 € brutto) .
 
 #### Visitenkarten & Briefbogen
 
@@ -3457,13 +3371,11 @@ Pakete & Preise
 
 #### Pakete für Kanzleien
 
-Im Paket günstiger als einzeln. Die Montage in Berlin weisen wir im Angebot transparent aus.
+Die Montage in Berlin weisen wir im Angebot transparent aus.
 
 #### Kanzlei-Start
 
 ab 749 € (891,31 € brutto) netto
-
-statt 839 € einzeln
 
 - Kanzleischild inkl. Gestaltung
 - Tür- oder Klingelschild
@@ -3475,8 +3387,6 @@ Empfehlung
 #### Kanzlei-Auftritt
 
 ab 2.090 € (2.487,10 € brutto) netto
-
-statt 2.349 € einzeln
 
 - Corporate-Design-Paket (Logo, Visitenkarte, Briefpapier, CI-Guide)
 - Kanzleischild inkl. Gestaltung
@@ -3552,7 +3462,7 @@ Sie sehen Schild und Folien vorab am Foto Ihres Eingangs – mit den Inhalten, d
 
 #### Produktion
 
-Nach Ihrer Freigabe produzieren wir Schild, Folien und Drucksachen.
+Nach Ihrer Freigabe lassen wir Schild, Folien und Drucksachen produzieren.
 
 #### Montage
 
@@ -3564,7 +3474,7 @@ Häufige Fragen
 
 **Was kostet ein Kanzleischild in Berlin?**
 
-Ein hochwertiges Kanzleischild inklusive Gestaltung beginnt bei uns ab 290 € netto zzgl. 19 % MwSt. (345,10 € brutto) Im Paket „Kanzlei-Start“ mit Kanzleischild, Türschild, Sichtschutz für einen Besprechungsraum und Visitenkarten-Design zahlen Sie ab 749 € netto (891,31 € brutto) statt 839 € einzeln.
+Ein hochwertiges Kanzleischild inklusive Gestaltung beginnt bei uns ab 290 € netto zzgl. 19 % MwSt. (345,10 € brutto) Im Paket „Kanzlei-Start“ mit Kanzleischild, Türschild, Sichtschutz für einen Besprechungsraum und Visitenkarten-Design zahlen Sie ab 749 € netto (891,31 € brutto) .
 
 **Was darf auf einem Kanzleischild stehen?**
 
@@ -3588,29 +3498,9 @@ Ja, nach Absprache – damit Mandantentermine nicht gestört werden.
 
 Passend dazu
 
-#### Ratgeber & Leistungen
-
-Ratgeber: Kanzleischild – was gilt
-Ratgeber: Sichtschutz am Fenster
-Schilder Berlin
-Grafikdesign
-Alle Branchen-Angebote
-
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
-
-Wie wirkt Ihr Schild an der Fassade? Planen Sie es im kostenlosen Konfigurator – Schrift, Farben, Größe und Lesbarkeit, mit Vorschau bei Tag und Nacht, auch auf Ihrem eigenen Foto.
-
-Gut zu wissen: Praxisschilder
-
-Anfrage
-
-#### Kostenloses Angebot anfordern
-
-Nennen Sie uns kurz Kanzlei, Adresse und Vorhaben – wir melden uns innerhalb von 24 Stunden mit einem Angebot.
-
 ---
 
-## Fensterfolie Berlin: Sonnen- & Sichtschutz ab 190 € | Masar
+## Fensterfolie Berlin: Sonnen- & Sichtschutz ab 190 € netto
 
 URL: https://masar-werbeagentur.de/fensterfolie-berlin.html
 
@@ -3623,7 +3513,7 @@ Sichtschutz ab 190 € netto (226,10 € brutto) Glas wird vor der Montage gepr�
 
 - Festpreis nach Fotos – Angebot in der Regel in 24 Stunden
 - Entwurf inklusive, Genehmigung wird geprüft
-- Montage durch unser Team in Berlin
+- Montage durch unsere Partnerbetriebe in Berlin
 
 Sonnenschutz · Sichtschutz · Spiegelfolie · Sicherheitsfolie
 
@@ -3766,7 +3656,7 @@ Bei kleinen Scheiben ist das möglich. Bei großen Flächen, Isolierglas oder Si
 
 **Arbeiten Sie auch für Privatkunden?**
 
-Ja. Wir bekleben Fenster in Wohnungen und Häusern genauso wie in Büros, Praxen und Läden – in Berlin und Umgebung.
+Ja. Fensterfolien für Wohnungen und Häuser setzen wir genauso um wie für Büros, Praxen und Läden – in Berlin und Umgebung.
 
 **Wie lange dauert die Montage?**
 
@@ -3784,35 +3674,15 @@ Typische Aufträge: Sichtschutz für Büros und Praxen im Erdgeschoss, Sonnensch
 
 Passend dazu
 
-#### Ratgeber & Leistungen
-
-Sonnenschutzfolie
-Sichtschutz- & Spiegelfolie
-Sicherheitsfolie
-Sonnenschutzfolie innen oder außen?
-Spiegelfolie nachts
-Fensterfolie in der Mietwohnung
-Schaufensterbeschriftung
-
-Ihr Betrieb ist in Nordrhein-Westfalen? Unser Team in NRW ist vor Ort: Fensterfolie NRW →
-
-Aus unserer Arbeit
-
 #### Fensterfolie aus unseren Projekten
-
-Store-Front vor der Eröffnung: Oscar Jacobson, Hamburg Folienschrift für LAUFEN Berlin Gallery Bedruckte Schaufensterfolie mit freiem Sichtfenster
 
 Alle Referenzen ansehen →
 
 Anfrage
 
-#### Kostenloses Angebot anfordern
-
-Schicken Sie uns Fotos und ungefähre Maße Ihrer Fenster – Sie bekommen innerhalb von 24 Stunden eine Einschätzung und ein Angebot.
-
 ---
 
-## Sichtschutzfolie Berlin: Milchglas ab 190 € | Masar
+## Sichtschutzfolie Berlin: Milchglas ab 190 € netto | Masar
 
 URL: https://masar-werbeagentur.de/sichtschutzfolie-berlin.html
 
@@ -3825,7 +3695,7 @@ ab 190 € netto (226,10 € brutto) Milchglas nach Maß ab 240 € (285,60 € 
 
 - Festpreis nach Fotos – Angebot in der Regel in 24 Stunden
 - Entwurf inklusive, Genehmigung wird geprüft
-- Montage durch unser Team in Berlin
+- Montage durch unsere Partnerbetriebe in Berlin
 
 Milchglas · Sandstrahl · Streifen · Spiegelfolie · Dekor mit Logo
 
@@ -3856,7 +3726,7 @@ Milchglas mit ausgespartem Logo, Linien oder Mustern: Sichtschutz und Gestaltung
 Von außen spiegelnd, von innen durchsichtig – aber nur, solange es draußen heller ist als drinnen. Abends bei Licht sieht man hinein. Warum das so ist →
 
 Aus unserer Arbeit
-LIVE Physio, Berlin
+Physiotherapiepraxis, Berlin
 Milchglas an Tür und Mittelfenstern schützt die Behandlungsräume vor Blicken, die äußeren Fenster tragen bedruckte Folien zur Eröffnung, darüber die Logo-Blenden.
 Weitere Referenzen ansehen →
 
@@ -3973,26 +3843,9 @@ Ja – Badfenster, Haustür-Verglasung oder Fenster im Erdgeschoss gehören zu d
 
 Passend dazu
 
-#### Ratgeber & Leistungen
-
-Spiegelfolie nachts
-Sichtschutz für Praxis & Studio
-Fensterfolie in der Mietwohnung
-Sonnenschutzfolie
-Schaufensterbeschriftung
-Alle Fensterfolien
-
-Gut zu wissen: Glastüren richtig kennzeichnen · Schaufensterfolie zur Store-Eröffnung (Opening Soon)
-
-Anfrage
-
-#### Kostenloses Angebot anfordern
-
-Schicken Sie uns Fotos und ungefähre Maße – Sie bekommen innerhalb von 24 Stunden ein Angebot.
-
 ---
 
-## Banner drucken Berlin: PVC-Banner ab 29 €/m² | Masar
+## Banner drucken Berlin: PVC-Banner ab 29 €/m² netto | Masar
 
 URL: https://masar-werbeagentur.de/pvc-banner-berlin.html
 
@@ -4005,7 +3858,7 @@ ab 29 €/m² netto (34,51 € brutto) Mesh ab 34 €/m² (40,46 € brutto) · 
 
 - Festpreis nach Fotos – Angebot in der Regel in 24 Stunden
 - Entwurf inklusive, Genehmigung wird geprüft
-- Druck in Berlin-Wedding
+- Druck in Berlin
 
 PVC-Banner ab 29 € / m² netto (34,51 € brutto) · Mesh · Blockout · Gestaltung & Montage
 
@@ -4024,7 +3877,7 @@ Mesh-Banner winddurchlässig – für Gerüst, Bauzaun und Fassade ab 34 € / m
 
 Blockout-Banner beidseitig bedruckt, lichtundurchlässig ab 42 € / m² (49,98 € brutto)
 
-Mindestpreis je Banner z. B. kleine Banner für Theke, Stand oder Zaun ab 79 € (94,01 € brutto)
+Mindestpreis je Banner z. B. kleine Banner für Theke, Stand oder Zaun 79 € netto (94,01 € brutto)
 
 Gestaltung Layout nach Ihrem Logo, Druckdaten-Check inklusive ab 49 € (58,31 € brutto)
 
@@ -4172,7 +4025,7 @@ Sie bekommen ein schriftliches Angebot mit Material, Verarbeitung und Lieferzeit
 
 #### Druck & Montage
 
-Nach Freigabe drucken wir; auf Wunsch hängen wir das Banner bei Ihnen auf.
+Nach Freigabe wird gedruckt; auf Wunsch organisieren wir das Aufhängen bei Ihnen.
 
 Befestigung
 
@@ -4196,7 +4049,7 @@ Häufige Fragen
 
 **Was kostet ein PVC-Banner?**
 
-PVC-Banner gibt es bei uns ab 29 € pro m² netto zzgl. 19 % MwSt. (34,51 € brutto) , inklusive Saum und Ösen. Mesh-Banner beginnen bei 34 € pro m², beidseitig bedruckte Blockout-Banner bei 42 € pro m². Der Mindestpreis je Banner liegt bei 79 € netto (94,01 € brutto) .
+PVC-Banner gibt es bei uns ab 29 € pro m² netto zzgl. 19 % MwSt. (34,51 € brutto) , inklusive Saum und Ösen. Mesh-Banner beginnen bei 34 € pro m² netto (40,46 € brutto) , beidseitig bedruckte Blockout-Banner bei 42 € pro m² netto (49,98 € brutto) . Der Mindestpreis je Banner liegt bei 79 € netto (94,01 € brutto) .
 
 **Wie weit sind die Ösen auseinander?**
 
@@ -4216,36 +4069,19 @@ Ja. Ihr Logo reicht. Wir gestalten das Banner so, dass es aus der Entfernung gut
 
 **Hängen Sie das Banner auch auf?**
 
-Ja, in Berlin montieren wir auf Wunsch – an Zaun, Gerüst, Geländer oder Fassade. Den Preis nennen wir Ihnen im Angebot.
+Ja, in Berlin organisieren wir auf Wunsch die Montage – an Zaun, Gerüst, Geländer oder Fassade. Den Preis nennen wir Ihnen im Angebot.
 
 Passend dazu
 
-#### Ratgeber & Leistungen
-
-Ratgeber: Bauzaunbanner
-Werbetechnik
-Messebeschriftung
-Druckerei
-Außenwerbung
-PVC-Banner NRW
-
-Aus unserer Arbeit
-
 #### Großformatdruck aus unseren Projekten
 
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Großformatdruck in unserer Partnerwerkstatt Menütafel, Aufsteller und Blenden für einen Imbisswagen Menütafel über der Theke eines Imbisses
+Projekt im Fokus: Schaufensterfolie zur Store-Eröffnung, Hamburg Großformatdruck in unserer Partnerwerkstatt Menütafel, Aufsteller und Blenden für einen Imbisswagen Menütafel über der Theke eines Imbisses
 
 Alle Referenzen ansehen →
 
 Gut zu wissen: Kostenloser Genehmigungs-Check · Schaufenster für Black Friday & Weihnachten · Messestand Berlin 2027 (Grüne Woche, ITB & Co.) · Fotowand für die Firmenfeier · Express-Druck Berlin
 
-Druckdatei fertig? Prüfen Sie sie vorher mit unserem kostenlosen Druckdaten-Check – Auflösung, Beschnitt, Schriften und Farben in Sekunden, ohne Upload.
-
 Anfrage
-
-#### Kostenloses Angebot anfordern
-
-Sagen Sie uns Größe, Stückzahl und wo das Banner hängt – Sie bekommen innerhalb von 24 Stunden ein Angebot.
 
 ---
 
@@ -4257,7 +4093,7 @@ Textildruck · Berlin
 
 ### Textildruck Berlin
 
-Ihr Logo wirbt jeden Tag für Sie – auf dem Shirt im Laden, dem Hoodie im Team und der Tasche beim Kunden. Wir bedrucken Firmenkleidung mit Flex oder DTF – schon ab 5 Stück –, gestalten das Motiv auf Wunsch mit und schicken die fertigen Teile in ganz Deutschland zu Ihnen.
+Ihr Logo wirbt jeden Tag für Sie – auf dem Shirt im Laden, dem Hoodie im Team und der Tasche beim Kunden. Wir lassen Firmenkleidung mit Flex oder DTF bedrucken – schon ab 5 Stück –, gestalten das Motiv auf Wunsch mit und schicken die fertigen Teile in ganz Deutschland zu Ihnen.
 
 Flex · DTF · ab 5 Stück · Firmenkleidung · Teamwear · Merch
 
@@ -4337,13 +4173,13 @@ Preise
 Preise Textildruck
 Produkt Ausführung Preis netto
 
-T-Shirt mit Logo Flex oder DTF, Brust oder Rücken ab 15 € (17,85 € brutto)
+T-Shirt mit Logo Flex oder DTF, Brust oder Rücken ab 15 € je Stück (17,85 € brutto)
 
-Poloshirt mit Logo Flex oder DTF, Brust oder Rücken ab 22 € (26,18 € brutto)
+Poloshirt mit Logo Flex oder DTF, Brust oder Rücken ab 22 € je Stück (26,18 € brutto)
 
-Hoodie mit Logo Flex oder DTF, Brust und/oder Rücken ab 35 € (41,65 € brutto)
+Hoodie mit Logo Flex oder DTF, Brust und/oder Rücken ab 35 € je Stück (41,65 € brutto)
 
-Stofftasche bedruckt, ein Motiv ab 8 € (9,52 € brutto)
+Stofftasche bedruckt, ein Motiv ab 8 € je Stück (9,52 € brutto)
 
 Ihre eigenen Textilien bedrucken, je Motiv ab 7 € (8,33 € brutto)
 
@@ -4383,7 +4219,7 @@ Sie bekommen ein schriftliches Angebot und eine Größenliste für Ihr Team.
 
 #### Produktion & Lieferung
 
-Wir bedrucken die Textilien in unserer Partnerwerkstatt und liefern sie aus – in Berlin oder per Versand.
+Die Textilien werden in unserer Partnerwerkstatt bedruckt und liefern sie aus – in Berlin oder per Versand.
 
 Arbeitskleidung
 
@@ -4427,23 +4263,6 @@ Nein. Ihr Logo reicht. Wir bereiten es für den Druck auf und zeigen Ihnen vorhe
 
 Passend dazu
 
-#### Ratgeber & Leistungen
-
-Ratgeber: Arbeitskleidung bedrucken
-Druckerei Berlin
-Foliendruck & Sticker
-Messestand
-Grafikdesign
-Referenzen
-
-Druckdatei fertig? Prüfen Sie sie vorher mit unserem kostenlosen Druckdaten-Check – Auflösung, Beschnitt, Schriften und Farben in Sekunden, ohne Upload.
-
-Anfrage
-
-#### Kostenloses Angebot anfordern
-
-Schicken Sie uns Ihr Logo, die gewünschten Teile und die Stückzahl – Sie bekommen innerhalb von 24 Stunden ein Angebot.
-
 ---
 
 ## Expressdruck Berlin: Flyer & Plakate am selben Tag | Masar
@@ -4454,7 +4273,7 @@ Expressdruck · Berlin-Wedding
 
 ### Heute bestellt. Heute gedruckt.
 
-Der Termin ist morgen und die Plakate sind nicht da. Wenn Ihre Daten druckfertig sind und bei uns Kapazität frei ist, produzieren wir Druck und Folienbeschriftung noch am selben Tag – mit unserer Partnerwerkstatt in Berlin. Ein Anruf klärt in wenigen Minuten, ob es heute klappt.
+Der Termin ist morgen und die Plakate sind nicht da. Wenn Ihre Daten druckfertig sind und bei uns Kapazität frei ist, entstehen Druck und Folienbeschriftung noch am selben Tag in unserer Partnerwerkstatt in Berlin. Ein Anruf klärt in wenigen Minuten, ob es heute klappt.
 
 Großformatdruck und Folienplott in unserer Partnerwerkstatt · Abholung in Berlin-Wedding
 
@@ -4635,7 +4454,7 @@ Druckerei Berlin · Print & Design
 ### Druckerei Berlin –
 Design inklusive.
 
-Flyer drucken, Visitenkarten, Plakate & Printdesign in Berlin – für Unternehmen in Berlin professionell gestaltet, schnell geliefert. Ihre Druckerei in Berlin-Wedding.
+Flyer drucken, Visitenkarten, Plakate & Printdesign in Berlin – für Unternehmen in Berlin professionell gestaltet, schnell geliefert. Gestaltet in Berlin-Wedding, gedruckt in unserer Partnerwerkstatt in Berlin.
 
 Express am selben Tag : Druck und Folienbeschriftung schaffen wir bei druckfertigen Daten und freier Kapazität noch heute. Bei eiligen Aufträgen bitte direkt anrufen: 0178 514 3918 .
 
@@ -4651,20 +4470,20 @@ Sticker
 
 Roll-ups
 
-#### Professionelle Druckerei in Berlin – direkt in Berlin-Wedding
+#### Druck in Berlin – gestaltet in Berlin-Wedding
 
-Als Druckerei in Berlin bieten wir Ihnen alles aus einer Hand: Flyer drucken , Visitenkarten , Plakate und das passende Printdesign . Unser Studio sitzt in Berlin-Wedding und betreut Kunden im ganzen Stadtgebiet – von Mitte über Charlottenburg bis Prenzlauer Berg. Grafik und Layout sind bei jedem Auftrag kostenlos enthalten. Kein Mehraufwand, keine versteckten Kosten – Sie fragen an und erhalten Ihr Angebot innerhalb von 24 Stunden.
+Für Druck in Berlin bieten wir Ihnen alles aus einer Hand: Flyer drucken , Visitenkarten , Plakate und das passende Printdesign . Unser Studio sitzt in Berlin-Wedding und betreut Kunden im ganzen Stadtgebiet – von Mitte über Charlottenburg bis Prenzlauer Berg. Grafik und Layout sind bei jedem Auftrag kostenlos enthalten. Kein Mehraufwand, keine versteckten Kosten – Sie fragen an und erhalten Ihr Angebot innerhalb von 24 Stunden.
 
 → Alle Leistungen
 → Werbetechnik Berlin
 → Textildruck mit Logo
 → Druck auf der Startseite
 
-Live aus unserer Partnerwerkstatt Plakate und Poster im Großformat – gedruckt in Berlin-Wedding, bevor sie zu Ihnen gehen.
+Live aus unserer Partnerwerkstatt Plakate und Poster im Großformat – gedruckt in Berlin, bevor sie zu Ihnen gehen.
 
 #### Design inklusive – bei jedem Auftrag!
 
-Kein Extra-Aufwand, keine versteckten Kosten. Ihr Design, unser Handwerk – alles aus einer Hand.
+Kein Extra-Aufwand, keine versteckten Kosten. Ihr Design, unsere Umsetzung – alles aus einer Hand.
 
 Grafikdesign & Branding
 
@@ -4698,7 +4517,6 @@ Druck & Verpackung
 CMYK-Druck und individuelle Verpackungslösungen für Ihre Marke.
 
 Folder & Mappen
-Präsentationsmappen und Folder im Corporate Design – für Angebote, Kundentermine und Messen.
 
 Roll-ups & Displays
 Professionelle Messepräsenz – kompakt, transportabel und immer wirkungsvoll.
@@ -4783,11 +4601,7 @@ Aus unserer Arbeit
 
 #### Druck aus unseren Projekten
 
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Großformatdruck in unserer Partnerwerkstatt Menütafel, Aufsteller und Blenden für einen Imbisswagen Menütafel über der Theke eines Imbisses
-
 Alle Referenzen ansehen →
-
-Druckdatei fertig? Prüfen Sie sie vorher mit unserem kostenlosen Druckdaten-Check – Auflösung, Beschnitt, Schriften und Farben in Sekunden, ohne Upload.
 
 Gut zu wissen: Kundenstopper: Erlaubnis in Berlin, Hamburg, NRW · Teure Fehler in der Werbung · PVC-Banner Berlin · Werbung für Gastronomie & Imbiss · Messestand Berlin 2027 (Grüne Woche, ITB & Co.) · Textildruck Berlin · Fotowand für die Firmenfeier
 
@@ -4820,7 +4634,7 @@ Messe-Displays für Unternehmen
 
 #### Messebeschriftung Berlin – jedes Format
 
-Von kompakten Roll-up Displays bis zur großformatigen Messewand – wir produzieren alle Formate für Ihren Messeauftritt in Berlin, in Deutschland und international.
+Von kompakten Roll-up Displays bis zur großformatigen Messewand – wir liefern alle Formate für Ihren Messeauftritt in Berlin, in Deutschland und international.
 
 #### Roll-up Display Berlin
 
@@ -4892,7 +4706,7 @@ Alle Displays werden nach Ihrer Corporate Identity gefertigt – Farben, Fonts, 
 
 #### Schnellproduktion in 48h
 
-Messtermin kurzfristig? Express-Produktion möglich. Nach Druckfreigabe produzieren wir Ihr Material in 48 Stunden und liefern direkt an Ihre Adresse.
+Messtermin kurzfristig? Express-Produktion möglich. Nach Druckfreigabe wird Ihr Material in 48 Stunden produziert und liefern direkt an Ihre Adresse.
 
 #### Alles aus einer Hand
 
@@ -4907,8 +4721,6 @@ Planen Sie mehrere Displays oder einen vollständigen Messeauftritt? Wir erstell
 Wir drucken ausschließlich auf hochwertigen Materialien: lichtechte Tinten, reißfeste Stoffe, robuste Gestelle. Ihr Messeauftritt verdient keine Kompromisse beim Material.
 
 #### Beratung auch auf Arabisch
-
-Für arabischsprachige Unternehmer in Berlin: Beratung und Gestaltungsabstimmung auf Arabisch möglich – كلامنا عربي.
 
 Häufige Fragen
 
@@ -4932,7 +4744,7 @@ Ja. Sie erhalten nach Auftragsabschluss eine ordentliche Rechnung mit gesondert 
 
 **Was ist der Unterschied zwischen Roll-up und Beachflag?**
 
-Roll-up Displays sind stabil und aufgerollt portierbar – ideal für Messestände, Empfangsbereiche und Präsentationen in Innenräumen. Beachflags (Werbefahnen) sind auffälliger und eignen sich besonders für Außeneinsatz vor Geschäften, Veranstaltungen und Firmengeländen. Beide produzieren wir in Berlin.
+Roll-up Displays sind stabil und aufgerollt portierbar – ideal für Messestände, Empfangsbereiche und Präsentationen in Innenräumen. Beachflags (Werbefahnen) sind auffälliger und eignen sich besonders für Außeneinsatz vor Geschäften, Veranstaltungen und Firmengeländen. Beide werden in Berlin produziert.
 
 **Bieten Sie Komplettlösungen für Messestände in Berlin an?**
 
@@ -4940,7 +4752,7 @@ Ja – wir liefern komplette Messe-Sets aus einer Hand: Roll-up, Beachflag, Tisc
 
 **Fertigen Sie auch Fotowände für Firmenfeiern und Weihnachtsfeiern?**
 
-Ja. Für Feiern im Raum eignet sich meist eine Textilwand mit Rahmen, für eine Aufstellung im Freien eine bedruckte Platte mit Stützen und Gewichten an einem windgeschützten Platz. Auf Wunsch fertigen wir die Wand auch mit Ausschnitt, zum Beispiel als Rahmen zum Durchschauen. Schicken Sie uns Datum, Ort und Ihre Druckdatei oder Ihr Logo, dann nennen wir Ihnen Material, Preis und Lieferzeit. Mehr dazu im Ratgeber Fotowand für die Firmenfeier .
+Ja. Für Feiern im Raum eignet sich meist eine Textilwand mit Rahmen, für eine Aufstellung im Freien eine bedruckte Platte mit Stützen und Gewichten an einem windgeschützten Platz. Auf Wunsch gibt es die Wand auch mit Ausschnitt, zum Beispiel als Rahmen zum Durchschauen. Schicken Sie uns Datum, Ort und Ihre Druckdatei oder Ihr Logo, dann nennen wir Ihnen Material, Preis und Lieferzeit. Mehr dazu im Ratgeber Fotowand für die Firmenfeier .
 
 #### Kostenloses Angebot –
 Messebeschriftung Berlin
@@ -4958,15 +4770,11 @@ Drucksachen & Print
 Fahrzeugbeschriftung
 Direkt anfragen
 
-So arbeiten wir beim Messestand: Planung, 3D-Entwurf, Grafik und die Koordination von Auf- und Abbau liegen bei uns. Elektroarbeiten am Stand und individuell gefertigte Bauteile, für die eine besondere Qualifikation nötig ist, übernehmen qualifizierte Partnerbetriebe in unserem Auftrag. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
+So arbeiten wir beim Messestand: Wir sind eine Werbeagentur und kein Messebau- oder Handwerksbetrieb. Planung, 3D-Entwurf, Grafik und die Koordination von Auf- und Abbau liegen bei uns. Stand, Bauteile und Druck fertigen qualifizierte Partnerbetriebe und unsere Partnerwerkstatt in Berlin, Auf- und Abbau führen unsere Messebau-Partner aus, Elektroarbeiten am Stand eingetragene Fachbetriebe. Ihr Ansprechpartner für das ganze Projekt bleiben wir. Mehr dazu
 
 Gut zu wissen: Messestand Berlin 2027 (Grüne Woche, ITB & Co.) · PVC-Banner Berlin · Textildruck Berlin · Fotowand für die Firmenfeier
 
 Firmenanfrage
-
-#### Kostenloses Angebot anfordern
-
-Beschreiben Sie kurz Ihren Bedarf – wir melden uns innerhalb von 24 Stunden mit einem unverbindlichen Angebot für Ihre Messebeschriftung in Berlin.
 
 ---
 
@@ -5146,7 +4954,7 @@ Nichts – das ist der Umfang, mit dem jede spätere Anwendung ohne Rückfrage f
 
 #### Warum wir in den meisten Fällen zum größeren Umfang raten
 
-Wir bauen Werbetechnik selbst – deshalb sehen wir jeden Monat, woran es später hängt. Ein Logo ist nie das Ende, sondern der Anfang: Irgendwann kommt der Transporter, das Schild über der Tür, der Flyer, die Arbeitskleidung. Jede dieser Anwendungen stellt dieselben Fragen. Wer sie einmal beantwortet, beantwortet sie für alle.
+Wir begleiten Werbetechnik-Projekte bis zur Montage – deshalb sehen wir jeden Monat, woran es später hängt. Ein Logo ist nie das Ende, sondern der Anfang: Irgendwann kommt der Transporter, das Schild über der Tür, der Flyer, die Arbeitskleidung. Jede dieser Anwendungen stellt dieselben Fragen. Wer sie einmal beantwortet, beantwortet sie für alle.
 
 Die Farben. Am Bildschirm ist ein Grün ein RGB-Wert. Auf dem Flyer ist es CMYK, auf der Folie eine bestimmte Foliennummer, auf dem Schild vielleicht ein RAL-Ton. Wenn das niemand vorher festlegt, entscheidet es jedes Mal jemand anders – und Ihr Grün sieht auf Auto, Schild und Flyer dreimal unterschiedlich aus. Das fällt Ihnen auf der Straße auf, nicht im Angebot.
 
@@ -5180,11 +4988,9 @@ Sie wissen vor dem Start, was das Projekt kostet und wie viele Korrekturen entha
 
 #### Design und Umsetzung aus einer Hand
 
-Wir gestalten nicht nur, wir produzieren auch: Print & Druck , Werbetechnik und Foliendruck laufen über denselben Ansprechpartner.
+Wir gestalten nicht nur, wir setzen auch um: Print & Druck , Werbetechnik und Foliendruck laufen über denselben Ansprechpartner.
 
 #### Beratung auch auf Arabisch
-
-Für arabischsprachige Unternehmer in Berlin: Beratung und Gestaltungsabstimmung auf Arabisch möglich – كلامنا عربي.
 
 Druckdaten
 
@@ -5247,15 +5053,9 @@ Foliendruck Berlin
 Blog & Tipps
 Direkt anfragen
 
-Druckdatei fertig? Prüfen Sie sie vorher mit unserem kostenlosen Druckdaten-Check – Auflösung, Beschnitt, Schriften und Farben in Sekunden, ohne Upload.
-
 Gut zu wissen: Teure Fehler in der Werbung
 
 Firmenanfrage
-
-#### Kostenloses Angebot anfordern
-
-Beschreiben Sie kurz Ihr Vorhaben – wir melden uns innerhalb von 24 Stunden mit einem Festpreis-Angebot für Ihr Grafikdesign in Berlin.
 
 ---
 
@@ -5269,7 +5069,7 @@ Webdesign · Berlin
 
 Websites, Landingpages und Online-Shops für Berliner Unternehmen – direkt programmiert oder mit WordPress, je nachdem was Ihr Vorhaben braucht. Am Ende bekommen Sie alle Zugänge und arbeiten ohne uns weiter.
 
-Code oder WordPress · Shops · Barrierearm und DSGVO-konform
+Code oder WordPress · Shops · Barrierearm, nach DSGVO-Vorgaben umgesetzt
 
 Code oder WordPress
 Auch Online-Shops
@@ -5437,7 +5237,7 @@ Social Media
 Digital Signage
 Referenzen
 
-Ihr Betrieb ist in Nordrhein-Westfalen? Unser Team in NRW ist vor Ort: Webdesign NRW →
+Ihr Betrieb ist in Nordrhein-Westfalen? Auch dort setzen wir Projekte mit Partnerbetrieben vor Ort um: Webdesign NRW →
 
 Gut zu wissen: Google-Profil: Abzocke-Anrufe erkennen · Teure Fehler in der Werbung · Anfragen automatisch aufnehmen: KI-Assistent für Handwerker
 
@@ -5468,13 +5268,13 @@ Deutsch & Arabisch
 
 Vor Ort
 
-#### Ein Werbetechniker im Kiez
+#### Ihre Werbeagentur im Kiez
 
 Die meisten Anfragen aus dem Wedding beginnen gleich: Jemand hat ein Ladenlokal, eine Praxis oder eine Werkstatt übernommen, und über der Tür hängt noch der Name des Vormieters. Genau dafür sind wir da – und wir sind nicht weit weg, sondern selbst im Wedding .
 
 Das ist keine Briefkastenadresse für die Website: Unser Sitz steht so auch im Impressum , und unser zuständiges Finanzamt ist das Finanzamt Berlin-Wedding. Wir haben kein Ladengeschäft mit Laufkundschaft – wenn Sie Materialmuster in die Hand nehmen und Farben bei Tageslicht vergleichen wollen, vereinbaren wir einfach vorher einen Termin.
 
-Geführt wird der Betrieb von Amjad Alblili , Mediengestalter Digital und Print. Praktisch heißt das: Entwurf, Druckdaten und Montage kommen aus derselben Hand. Wir arbeiten ausschließlich für Unternehmen, Freiberufler und öffentliche Einrichtungen; unsere Rechnungen weisen die Umsatzsteuer gesondert aus – vorsteuerabzugsberechtigte Auftraggeber holen sie sich in voller Höhe zurück.
+Geführt wird der Betrieb von Amjad Alblili , Mediengestalter Digital und Print. Praktisch heißt das: Entwurf, Druckdaten und die Koordination von Fertigung und Montage liegen in einer Hand – gefertigt wird in unserer Partnerwerkstatt, montiert von unseren Partnerbetrieben. Wir arbeiten für Unternehmen, Freiberufler und öffentliche Einrichtungen ebenso wie für Privatkunden; unsere Rechnungen weisen die Umsatzsteuer gesondert aus – vorsteuerabzugsberechtigte Auftraggeber holen sie sich in voller Höhe zurück.
 
 Wir arbeiten in ganz Berlin und in Potsdam . Im Wedding, in Gesundbrunnen, Moabit und Mitte sind die Wege allerdings kurz genug, dass wir uns einen Standort vor dem Angebot ansehen können, statt nach Fotos zu kalkulieren – und das macht bei Fassaden und Werbeanlagen regelmäßig den Unterschied.
 
@@ -5532,8 +5332,6 @@ Alle Leistungen
 Außenwerbung-Ratgeber
 Impressum
 
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
-
 Kontakt
 
 #### Termin im Wedding
@@ -5550,7 +5348,7 @@ URL: https://masar-werbeagentur.de/werbeagentur-nrw.html
 
 ### Werbeagentur für ganz NRW.
 
-Düsseldorf, Köln, Dortmund, Essen und die Städte dazwischen: Unser Team in NRW misst bei Ihnen auf und montiert – gefertigt wird in unserer Partnerwerkstatt. Von der Schaufensterfolie bis zur Leuchtreklame, vom einzelnen Transporter bis zur Website. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
+Düsseldorf, Köln, Dortmund, Essen und die Städte dazwischen: Wir planen und koordinieren, unsere Partnerbetriebe in NRW messen bei Ihnen auf und montieren – gefertigt wird in unserer Partnerwerkstatt. Von der Schaufensterfolie bis zur Leuchtreklame, vom einzelnen Transporter bis zur Website. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
 
 Entdecken
 
@@ -5599,16 +5397,16 @@ Was wir in NRW machen
 
 #### Ein Ansprechpartner für alles Sichtbare
 
-Statt Schildermacher, Folierer, Druckerei und Webagentur einzeln zu koordinieren, bekommen Sie alles aus einer Hand – mit einem Team, das in NRW unterwegs ist.
+Statt Schildermacher, Folierer, Druckerei und Webagentur einzeln zu koordinieren, bekommen Sie alles aus einer Hand – mit Partnerbetrieben, die in NRW unterwegs sind.
 
-Team vor Ort statt Versand
-Aufmaß, Montage und Beschriftung übernimmt unser Team in NRW. Sie müssen nichts selbst anbringen und keine Maße per Zollstock schicken – wir sehen uns Fassade, Glas oder Fahrzeug an und kalkulieren danach.
+Partner vor Ort statt Versand
+Aufmaß, Montage und Beschriftung übernehmen unsere Partnerbetriebe in NRW. Sie müssen nichts selbst anbringen: Für das Angebot genügen Fotos und ungefähre Maße, das genaue Aufmaß nehmen unsere Partnerbetriebe vor Ort, wo es nötig ist.
 
 Landesbauordnung NRW im Blick
 In NRW gelten andere Schwellen als in Berlin. Ob Ihr Schild genehmigungsfrei ist, ob der Bebauungsplan etwas vorschreibt oder ob ein Nasenschild eine Sondernutzungserlaubnis braucht, klären wir, bevor Sie ein Angebot unterschreiben.
 
 Alles aus einer Hand
-Schild, Schaufenster, Fahrzeug, Flyer und Website im selben Design – entworfen von einem Team, das alle Teile kennt. So passt das Logo auf dem Transporter zur Leuchtreklame und zur Website.
+Schild, Schaufenster, Fahrzeug, Flyer und Website im selben Design – gestaltet in unserem Studio in Berlin-Wedding, mit Blick auf alle Teile. So passt das Logo auf dem Transporter zur Leuchtreklame und zur Website.
 
 Ehrlich, was wir nicht machen
 Messebau bieten wir nur in Berlin an, Foto und Video ebenfalls. Für NRW konzentrieren wir uns auf Werbetechnik, Druck und Design – dort aber vollständig.
@@ -5622,8 +5420,6 @@ Leuchtreklamen, Fahrzeugbeschriftung, Schilder und Außenwerbung für Betriebe i
 01 · HIGHLIGHT
 
 Leuchtreklamen & LED
-
-Maßgeschneiderte Neon- und LED-Schilder. Energieeffizient, langlebig und individuell gestaltet für maximale Aufmerksamkeit.
 
 Leuchtreklame in NRW →
 
@@ -5641,23 +5437,17 @@ Schilder in NRW →
 
 Schaufensterbeschriftung
 
-Folie, Milchglas und Beschriftung für Ihr Ladenlokal – Design und Montage inklusive.
-
 Schaufenster in NRW →
 
 Außenwerbung
-
-Fassadenwerbung, Buchstaben und Werbeanlagen – inklusive Klärung der Genehmigung.
 
 Angebot anfragen →
 
 Banner & Planen
 
-Großformatige Banner, Bauplanen und Werbeplanen – wetterfest und in jeder Größe.
-
 PVC-Banner in NRW →
 
-Aufmaß und Montage übernimmt unser Team in NRW – Firmensitz und Studio sind in Berlin-Wedding.
+Aufmaß und Montage übernehmen unsere Partnerbetriebe in NRW – Firmensitz und Studio sind in Berlin-Wedding.
 
 Druck & Printmedien
 
@@ -5666,8 +5456,6 @@ Druck & Printmedien
 Flyer, Plakate, Sticker und Textildruck für Unternehmen in NRW – Design immer inklusive.
 
 Flyer & Visitenkarten
-
-Alle Formate, alle Auflagen. Design inklusive – professionell und unvergesslich.
 
 Angebot anfragen →
 
@@ -5679,19 +5467,13 @@ Angebot anfragen →
 
 Kataloge & Broschüren
 
-Hochwertige Publikationen – gestaltet und gedruckt in Premiumqualität.
-
 Angebot anfragen →
 
 Druck & Verpackung
 
-CMYK-Druck und individuelle Verpackungslösungen für Ihre Marke.
-
 Angebot anfragen →
 
 Folder & Mappen
-
-Präsentationsmappen und Folder im Corporate Design – für Angebote, Kundentermine und Messen.
 
 Angebot anfragen →
 
@@ -5795,6 +5577,7 @@ Werbeagentur Bochum
 Innenstadt, Ehrenfeld, Weitmar, Linden und Umgebung – Herne, Witten.
 
 Dazu kommen Duisburg, Wuppertal, Bonn, Gelsenkirchen, Mönchengladbach, Krefeld, Oberhausen, Hagen, Leverkusen, Neuss und Mülheim an der Ruhr – und die Orte dazwischen. Steht Ihre Stadt nicht dabei, fragen Sie einfach; wir sagen Ihnen ehrlich, wann ein Termin möglich ist.
+Filialen in mehreren Städten, auch in Berlin oder Hamburg? So koordinieren wir Werbeprojekte für Filialisten und Marken →
 
 Warum Masar?
 
@@ -5806,10 +5589,10 @@ Angebot in 24 Stunden
 Keine wochenlange Wartezeit: Sie erhalten Ihr individuelles Angebot in der Regel am nächsten Werktag.
 
 Studio und Partnerwerkstatt
-Wir gestalten, unsere Partnerwerkstatt in Berlin druckt und fertigt, und wir montieren vor Ort. Entwurf, Genehmigung, Fertigung und Montage laufen über uns – ein Ansprechpartner und eine Rechnung.
+Wir gestalten und planen, unsere Partnerwerkstatt in Berlin druckt und fertigt, Montagepartner bringen alles bei Ihnen an. Entwurf, Genehmigung, Fertigung und Montage laufen über uns – ein Ansprechpartner und eine Rechnung.
 
-Team vor Ort in NRW
-Aufmaß, Montage und Beschriftung übernimmt unser Team in NRW. Gestaltet wird in unserem Studio in Berlin – Sie haben trotzdem einen festen Ansprechpartner.
+Partnerbetriebe vor Ort in NRW
+Aufmaß, Montage und Beschriftung übernehmen unsere Partnerbetriebe in NRW. Gestaltet wird in unserem Studio in Berlin – Sie haben trotzdem einen festen Ansprechpartner.
 
 Grafikdesign inklusive
 Kein eigenes Design? Kein Problem. Professionelles Grafikdesign ist bei allen Aufträgen immer inklusive.
@@ -5837,7 +5620,7 @@ Nach Ihrer Freigabe und der Anzahlung starten wir. Den Liefertermin nennen wir v
 
 Lieferung & Montage
 
-Wir liefern und montieren direkt vor Ort – in NRW. Alles aus einer Hand, kein Aufwand für Sie.
+Lieferung und Montage in NRW koordinieren wir, angebracht wird alles von Partnerbetrieben vor Ort. Alles aus einer Hand, kein Aufwand für Sie.
 
 Social Media Marketing
 
@@ -5898,7 +5681,7 @@ ab 1.490 € (1.773,10 € brutto)
 
 - Content nach vereinbartem Redaktionsplan
 
-- Content Day vor Ort
+- Content Day (nur in Berlin)
 - Alle Plattformen
 
 - Meta Ads & Google Ads
@@ -5917,11 +5700,11 @@ Schwerpunkt sind Düsseldorf, Köln, Dortmund, Essen und Bochum, dazu Duisburg, 
 
 **Haben Sie einen Standort in NRW? +**
 
-Unser Firmensitz mit Studio ist in Berlin-Wedding. In NRW arbeitet ein eigenes Team für uns, das Aufmaß, Montage und Beschriftung vor Ort übernimmt. Anfragen laufen über dieselbe Nummer, dieselbe E-Mail und dasselbe Formular.
+Unser Firmensitz mit Studio ist in Berlin-Wedding. In NRW übernehmen Partnerbetriebe in unserem Auftrag Aufmaß, Montage und Beschriftung vor Ort. Anfragen laufen über dieselbe Nummer, dieselbe E-Mail und dasselbe Formular.
 
 **Wie läuft die Beratung, wenn Sie in NRW kein Büro haben? +**
 
-Am einfachsten per WhatsApp ( 0178 514 3918 ) oder per E-Mail: Schicken Sie Fotos von Fassade, Fenster oder Fahrzeug und ungefähre Maße – ein Angebot bekommen Sie in der Regel innerhalb von 24 Stunden. Für ein Gespräch buchen Sie eine kostenlose Beratung per Telefon oder WhatsApp-Video. Zum Aufmaß und zur Montage kommt unser Team zu Ihnen.
+Am einfachsten per WhatsApp ( 0178 514 3918 ) oder per E-Mail: Schicken Sie Fotos von Fassade, Fenster oder Fahrzeug und ungefähre Maße – ein Angebot bekommen Sie in der Regel innerhalb von 24 Stunden. Für ein Gespräch buchen Sie eine kostenlose Beratung per Telefon oder WhatsApp-Video. Zum Aufmaß und zur Montage kommen unsere Partnerbetriebe zu Ihnen.
 
 **Welche Leistungen bieten Sie in NRW nicht an? +**
 
@@ -5933,7 +5716,7 @@ Das hängt von Größe, Beleuchtung, Anbringung und Lage ab. In NRW sind Werbean
 
 **Wer fertigt und montiert in NRW? +**
 
-Gestaltet wird in unserem Studio in Berlin-Wedding, gefertigt – Druck, Plott, Schilder und Folien – in unserer Partnerwerkstatt. Aufmaß, Montage und Beschriftung vor Ort übernimmt unser Team in NRW. Beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe in unserem Auftrag; Ihr Vertragspartner bleiben wir.
+Gestaltet wird in unserem Studio in Berlin-Wedding, gefertigt – Druck, Plott, Schilder und Folien – in unserer Partnerwerkstatt. Aufmaß, Montage und Beschriftung vor Ort übernehmen unsere Partnerbetriebe in NRW. Beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe in unserem Auftrag; Ihr Ansprechpartner bleiben wir.
 
 **Wie schnell geht das? +**
 
@@ -5953,7 +5736,7 @@ Auf Deutsch, Englisch, Arabisch und Türkisch. Schreiben Sie uns einfach in der 
 
 **Gibt es eine Garantie? +**
 
-Eine zusätzliche Garantie geben wir nicht. Es gilt die gesetzliche Gewährleistung: Mängelansprüche verjähren nach zwei Jahren ab Lieferung bzw. Abnahme ( § 11 unserer AGB ). Herstellergarantien, etwa auf Folien oder LED-Module, bleiben davon unberührt.
+Eine zusätzliche Garantie geben wir nicht. Es gilt die gesetzliche Gewährleistung; Einzelheiten und Fristen regelt § 11 unserer AGB . Herstellergarantien, etwa auf Folien oder LED-Module, bleiben davon unberührt.
 
 **Was kostet eine Leuchtreklame? +**
 
@@ -5961,15 +5744,9 @@ LED-Leuchtbuchstaben beginnen bei 179 € netto (213,01 € brutto) je Buchstabe
 
 **Ist Grafikdesign immer inklusive? +**
 
-Ja! Bei allen Druck- und Werbetechnik-Leistungen ist professionelles Grafikdesign inklusive. Keine versteckten Kosten – alles aus einer Hand.
-
 **Wie schnell sehe ich Ergebnisse beim Social Media Marketing? +**
 
-Erste Ergebnisse sind oft nach 4–8 Wochen sichtbar. Nachhaltige Reichweite und Wachstum entwickeln sich über 3–6 Monate.
-
 **Bieten Sie auch KI-Lösungen an? +**
-
-Ja. Neben Werbetechnik und Design bieten wir auch KI-Lösungen an: Chat- und WhatsApp-Assistenten, Online-Termine mit Erinnerungen und das Vorsortieren von E-Mails und Dokumenten. Mehr Infos unter KI-Lösungen .
 
 Ihr Angebot
 
@@ -5990,17 +5767,13 @@ Referenzen
 
 Aus unserer Arbeit
 
-#### Beispiele aus unseren Projekten in Berlin
-
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Leuchtreklame am Eröffnungstag Transporter mit Seitenbeschriftung Schaufensterbeschriftung für LAUFEN Berlin Gallery
+#### Beispiele aus unseren Projekten in Berlin und Hamburg
 
 Alle Referenzen ansehen →
 
 Gut zu wissen: Kostenloser Genehmigungs-Check · Schaufensterfolie zur Store-Eröffnung (Opening Soon)
 
 Ihr Projekt in NRW.
-
-Kostenlose Erstberatung – wir melden uns innerhalb von 24 Stunden.
 
 #### Kostenlose Anfrage
 
@@ -6010,7 +5783,7 @@ info@masar-werbeagentur.de
 
 WhatsApp
 
-Team vor Ort in NRW · Termin nach Vereinbarung
+Partnerbetriebe vor Ort in NRW · Termin nach Vereinbarung
 
 Erreichbarkeit
 
@@ -6022,9 +5795,7 @@ Vor Ort Termin nach Vereinbarung
 
 #### Werbeagentur im Ruhrgebiet
 
-Unser Montageteam in NRW ist auch in Herne, Mülheim an der Ruhr und Bottrop im Einsatz – Anfrage und Angebot laufen wie in den anderen Städten.
-
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
+Unsere Montagepartner in NRW sind auch in Herne, Mülheim an der Ruhr und Bottrop im Einsatz – Anfrage und Angebot laufen wie in den anderen Städten.
 
 ---
 
@@ -6036,9 +5807,13 @@ URL: https://masar-werbeagentur.de/werbeagentur-hamburg.html
 
 ### Werbeagentur für Hamburg.
 
-Von Altona bis Wandsbek, von Eimsbüttel bis Harburg: Unser Team in Hamburg misst bei Ihnen auf und montiert – gefertigt wird in unserer Partnerwerkstatt. Von der Schaufensterfolie bis zur Leuchtreklame, vom einzelnen Transporter bis zur Website. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
+Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung.
+
+Von Altona bis Wandsbek, von Eimsbüttel bis Harburg: Wir beraten, gestalten, planen und koordinieren, unsere Partnerbetriebe in Hamburg messen bei Ihnen auf und montieren – gefertigt wird in unserer Partnerwerkstatt. Von der Schaufensterfolie bis zur Leuchtreklame, vom einzelnen Transporter bis zur Website. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
 
 Entdecken
+
+Projekt in Hamburg: Schaufensterfolie zur Store-Eröffnung ↓
 
 Leuchtreklamen ✦
 Fahrzeugbeschriftung ✦
@@ -6060,6 +5835,15 @@ Leistungsbereiche
 
 24h
 Angebot per E-Mail
+
+Aus unserer Arbeit in Hamburg
+
+#### Schaufensterfolie zur Store-Eröffnung
+
+Vor der Eröffnung des Stores von Oscar Jacobson in Hamburg wurde die komplette Front foliert: rote, lichtdurchlässige Folie von innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Abends leuchtet der ganze Laden in Rot.
+
+Video, 14 Sekunden: Die Übertragungsfolie wird abgezogen, die Schrift bleibt auf dem Glas.
+Die fertige Front am Abend: rote Fläche, Logo und „Opening Soon“ auf beiden Fenstern.
 
 Direkt zu Ihrem Thema
 
@@ -6085,19 +5869,55 @@ Was wir in Hamburg machen
 
 #### Ein Ansprechpartner für alles Sichtbare
 
-Statt Schildermacher, Folierer, Druckerei und Webagentur einzeln zu koordinieren, bekommen Sie alles aus einer Hand – mit einem Team, das in Hamburg unterwegs ist.
+Statt Schildermacher, Folierer, Druckerei und Webagentur einzeln zu koordinieren, bekommen Sie alles aus einer Hand – mit Partnerbetrieben, die in Hamburg unterwegs sind.
 
-Team vor Ort statt Versand
-Aufmaß, Montage und Beschriftung übernimmt unser Team in Hamburg. Sie müssen nichts selbst anbringen und keine Maße per Zollstock schicken – wir sehen uns Fassade, Glas oder Fahrzeug an und kalkulieren danach.
+Partner vor Ort statt Versand
+Aufmaß, Montage und Beschriftung übernehmen unsere Partnerbetriebe in Hamburg. Sie müssen nichts selbst anbringen: Für das Angebot genügen Fotos und ungefähre Maße, das genaue Aufmaß nehmen unsere Partnerbetriebe vor Ort, wo es nötig ist.
 
 Hamburgische Bauordnung im Blick
 In Hamburg gelten die Hamburgische Bauordnung und die Vorgaben der Bezirke. Ob Ihr Schild genehmigungsfrei ist, ob eine Erhaltungsverordnung gilt oder ob ein Ausleger eine Sondernutzungserlaubnis braucht, klären wir, bevor Sie ein Angebot unterschreiben.
 
 Alles aus einer Hand
-Schild, Schaufenster, Fahrzeug, Flyer und Website im selben Design – entworfen von einem Team, das alle Teile kennt. So passt das Logo auf dem Transporter zur Leuchtreklame und zur Website.
 
 Ehrlich, was wir nicht machen
 Messebau bieten wir nur in Berlin an, Foto und Video ebenfalls. In Hamburg konzentrieren wir uns auf Werbetechnik, Druck und Design – dort aber vollständig.
+
+Schwerpunkte in Hamburg
+
+#### Werbetechnik in Hamburg, von uns koordiniert
+
+Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe. In Hamburg arbeiten wir mit Partnerbetrieben vor Ort; eine Niederlassung haben wir dort nicht.
+
+#### Schaufensterbeschriftung und Schaufensterfolierung
+
+Folienschrift mit Logo und Öffnungszeiten, Milchglas und Sichtschutz, Lochfolie oder vollflächige Farbfolie. Wir gestalten nach Ihren Maßen und Fotos, Partnerbetriebe in Hamburg bringen die Folie an.
+Projekt aus Hamburg ansehen →
+
+#### Store-Eröffnungen und Filialisten
+
+„Opening Soon“ auf der ganzen Front, Abstimmung mit Visual Merchandising, Store-Team und Zentrale, Rechnung mit Ihrer Bestell- oder Projektnummer – ein Layout, ein Angebot, ein Ansprechpartner.
+Schaufensterfolie zur Store-Eröffnung →
+Mehrere Standorte: Werbeprojekte für Filialisten und Marken →
+
+#### Leuchtreklame
+
+Leuchtbuchstaben, Leuchtkästen und Ausleger: Wir gestalten, planen und klären die Genehmigung. Gebaut, montiert und angeschlossen wird die Anlage von eingetragenen Fachbetrieben.
+Genehmigungs-Check starten →
+
+#### Fahrzeugbeschriftung
+
+Firmenwagen und Transporter mit Logo, Leistungen und Kontakt – Teilbeschriftung oder Vollbeschriftung nach Angebot. Gestaltet wird in unserem Studio, angebracht von Partnerbetrieben.
+Leistungen im Überblick ↓
+
+#### Werbemontage, von uns koordiniert
+
+Schilder, Folien und Buchstaben bringen Partnerbetriebe vor Ort an. Termin, Material und Abnahme stimmen wir mit Ihnen ab – Sie haben einen Ansprechpartner und eine Rechnung.
+Preise in Hamburg ↓
+
+#### Alte Beschriftung entfernen
+
+Folienschrift, vollflächige Folie oder Klebereste des Vormieters: Das Entfernen organisieren wir und berechnen es nach Aufwand. Ein Foto vorab hilft bei der Einschätzung.
+Fotos schicken und anfragen →
 
 Werbetechnik & Außenwerbung
 
@@ -6109,8 +5929,6 @@ Leuchtreklamen, Fahrzeugbeschriftung, Schilder und Außenwerbung für Betriebe i
 
 Leuchtreklamen & LED
 
-Maßgeschneiderte Neon- und LED-Schilder. Energieeffizient, langlebig und individuell gestaltet für maximale Aufmerksamkeit.
-
 Angebot anfragen →
 
 Fahrzeugbeschriftung
@@ -6121,29 +5939,53 @@ Angebot anfragen →
 
 Schilder
 
-Firmen-, Praxis- und Türschilder aus Alu-Dibond, Acrylglas und Edelstahl – gefertigt und montiert.
-
 Angebot anfragen →
 
 Schaufensterbeschriftung
-
-Folie, Milchglas und Beschriftung für Ihr Ladenlokal – Design und Montage inklusive.
 
 Angebot anfragen →
 
 Außenwerbung
 
-Fassadenwerbung, Buchstaben und Werbeanlagen – inklusive Klärung der Genehmigung.
-
 Angebot anfragen →
 
 Banner & Planen
 
-Großformatige Banner, Bauplanen und Werbeplanen – wetterfest und in jeder Größe.
-
 Angebot anfragen →
 
-Aufmaß und Montage übernimmt unser Team in Hamburg – Firmensitz und Studio sind in Berlin-Wedding.
+← Wischen für alle Leistungen →
+
+Aufmaß und Montage übernehmen unsere Partnerbetriebe in Hamburg – Firmensitz und Studio sind in Berlin-Wedding.
+
+Preise
+
+#### Preise in Hamburg
+
+Startpreise netto zzgl. 19 % MwSt. In Hamburg gelten dieselben Preise wie in NRW. Den Festpreis für Ihr Projekt erhalten Sie nach Fotos oder Aufmaß – in der Regel innerhalb von 24 Stunden.
+
+Leistung Preis
+Schilder ab 59 € netto (70,21 € brutto)
+Tür- und Klingelschild ab 85 € netto (101,15 € brutto)
+Firmenschild ab 179 € netto (213,01 € brutto)
+Einzelbuchstaben ab 139 € je Buchstabe netto (165,41 € brutto)
+Acrylglasschild ab 289 € netto (343,91 € brutto)
+Praxis- und Kanzleischild ab 339 € netto (403,41 € brutto)
+Leuchtbuchstaben ab 179 € je Buchstabe netto (213,01 € brutto)
+Schaufensterbeschriftung ab 179 € netto (213,01 € brutto)
+Milchglas-/Sichtschutzfolie ab 229 € netto (272,51 € brutto)
+Milchglasfolie nach Maß ab 289 € netto (343,91 € brutto)
+Aktionsfolie ab 229 € netto (272,51 € brutto)
+Lochfolie ab 55 € pro m² netto (65,45 € brutto)
+Fahrzeug-Teilbeschriftung ab 340 € netto (404,60 € brutto)
+PVC-Banner ab 34 € pro m² netto (40,46 € brutto)
+Mesh-Banner ab 39 € pro m² netto (46,41 € brutto)
+Blockout-Banner ab 48 € pro m² netto (57,12 € brutto)
+Mindestpreis je Banner 89 € netto (105,91 € brutto)
+Logo-Design ab 490 € netto (583,10 € brutto)
+Social-Media-Betreuung ab 490 € pro Monat netto (583,10 € brutto)
+LED-Neon für innen ab 249 € netto (296,31 € brutto)
+
+Alte Beschriftung oder Folie entfernen: nach Aufwand, Preis auf Anfrage nach Fotos. Textildruck mit Versand: Preise und Mindestmenge . Stand der Preise: November 2026.
 
 Druck & Printmedien
 
@@ -6153,31 +5995,21 @@ Flyer, Plakate, Sticker und Textildruck für Unternehmen in Hamburg – Design i
 
 Flyer & Visitenkarten
 
-Alle Formate, alle Auflagen. Design inklusive – professionell und unvergesslich.
-
 Angebot anfragen →
 
 Plakate & Poster
-
-Von A3 bis Großformat – auffällig, wirkungsvoll und in Premium-Qualität gedruckt.
 
 Angebot anfragen →
 
 Kataloge & Broschüren
 
-Hochwertige Publikationen – gestaltet und gedruckt in Premiumqualität.
-
 Angebot anfragen →
 
 Druck & Verpackung
 
-CMYK-Druck und individuelle Verpackungslösungen für Ihre Marke.
-
 Angebot anfragen →
 
 Folder & Mappen
-
-Präsentationsmappen und Folder im Corporate Design – für Angebote, Kundentermine und Messen.
 
 Angebot anfragen →
 
@@ -6203,8 +6035,6 @@ Grafikdesign & Branding
 
 #### Design, das überzeugt – und verkauft.
 
-Starke Marken entstehen nicht zufällig. Wir entwickeln visuelle Identitäten, die Vertrauen aufbauen, sich von der Konkurrenz abheben und bei Ihrer Zielgruppe ankommen.
-
 Logo-Design mit 3 Konzeptvarianten
 
 Komplette Corporate Identity & Styleguide
@@ -6220,8 +6050,6 @@ Webdesign & Entwicklung
 ✦ Moderne Websites & Online-Shops
 
 #### Websites, die Kunden gewinnen.
-
-Eine professionelle Website ist heute Ihr wichtigster Vertriebskanal. Wir gestalten schnelle, mobile-optimierte Websites mit starker User Experience, die echte Anfragen bringen.
 
 100 % individuelles Design – kein Template
 
@@ -6255,13 +6083,13 @@ Genehmigungsfrei heißt nicht regelfrei
 
 Auch ohne Genehmigung muss jede Werbeanlage die Anforderungen der Bauordnung erfüllen (§ 13 HBauO). Werbeanlagen auf öffentlichem Grund – etwa ein Ausleger über dem Gehweg – brauchen immer eine Sondernutzungserlaubnis.
 
-Zuständig ist das Bezirksamt, in dessen Bezirk Ihr Standort liegt. Diese Übersicht ersetzt keine Prüfung im Einzelfall – die übernehmen wir vor dem Angebot.
+Zuständig ist das Bezirksamt, in dessen Bezirk Ihr Standort liegt. Diese Übersicht ersetzt keine Prüfung im Einzelfall – die übernehmen wir vor dem Angebot. Mehr dazu im Ratgeber Werbeanlage in Hamburg und im kostenlosen Genehmigungs-Check .
 
 Einsatzgebiet
 
 #### Wo wir in Hamburg unterwegs sind
 
-Unser Team ist in allen sieben Bezirken im Einsatz:
+Unsere Partnerbetriebe sind in allen sieben Bezirken im Einsatz:
 
 Hamburg-Mitte
 Altstadt, Neustadt, St. Pauli, St. Georg, HafenCity und Hamm.
@@ -6290,54 +6118,36 @@ Warum Masar?
 
 #### Ihr Partner für nachhaltigen Erfolg
 
-Wir sind mehr als eine Agentur – wir sind Ihr strategischer Partner für Wachstum und Sichtbarkeit.
-
 Angebot in 24 Stunden
-Keine wochenlange Wartezeit: Sie erhalten Ihr individuelles Angebot in der Regel am nächsten Werktag.
 
 Studio und Partnerwerkstatt
-Wir gestalten, unsere Partnerwerkstatt in Berlin druckt und fertigt, und wir montieren vor Ort. Entwurf, Genehmigung, Fertigung und Montage laufen über uns – ein Ansprechpartner und eine Rechnung.
 
-Team vor Ort in Hamburg
-Aufmaß, Montage und Beschriftung übernimmt unser Team in Hamburg. Gestaltet wird in unserem Studio in Berlin – Sie haben trotzdem einen festen Ansprechpartner.
+Partnerbetriebe vor Ort in Hamburg
+Aufmaß, Montage und Beschriftung übernehmen unsere Partnerbetriebe in Hamburg. Gestaltet wird in unserem Studio in Berlin – Sie haben trotzdem einen festen Ansprechpartner.
 
 Grafikdesign inklusive
-Kein eigenes Design? Kein Problem. Professionelles Grafikdesign ist bei allen Aufträgen immer inklusive.
 
 KI-gestützte Lösungen
-Wir setzen modernste KI-Technologie ein – für smarte Automatisierung, schnellere Ergebnisse und mehr Effizienz für Ihr Business.
 
 Unser Ablauf
 
 #### In 4 Schritten zu Ihrer Werbung
 
-Von der ersten Idee bis zur fertigen Umsetzung – transparent, schnell und ohne Überraschungen.
-
 Kostenlose Beratung
-
-Sie schildern Ihr Projekt – per WhatsApp, E-Mail oder Formular. Antwort innerhalb von 24 Stunden an Werktagen.
 
 Angebot & Design
 
-Sie erhalten Ihr Angebot mit einem ersten Design-Entwurf – kostenlos und unverbindlich.
-
 Produktion
-
-Nach Ihrer Freigabe und der Anzahlung starten wir. Den Liefertermin nennen wir verbindlich mit dem Angebot.
 
 Lieferung & Montage
 
-Wir liefern und montieren direkt vor Ort – in Hamburg. Alles aus einer Hand, kein Aufwand für Sie.
+Lieferung und Montage in Hamburg koordinieren wir, angebracht wird alles von Partnerbetrieben vor Ort. Alles aus einer Hand, kein Aufwand für Sie.
 
 Social Media Marketing
 
 #### Viral auf dem Smartphone.
 
-Professionelles Management auf Instagram, TikTok, Facebook, LinkedIn und YouTube – mit Content, Reels und gezielten Ads.
-
 #### Mehr Reichweite für Ihr Unternehmen
-
-Wir planen, gestalten und veröffentlichen Ihre Inhalte – von Posts und Reels bis zu gezielten Anzeigen. Damit Ihr Unternehmen dort sichtbar ist, wo Ihre Kunden täglich scrollen.
 
 - Content & Reels aus einer Hand
 
@@ -6388,14 +6198,12 @@ ab 1.490 € (1.773,10 € brutto)
 
 - Content nach vereinbartem Redaktionsplan
 
-- Content Day vor Ort
+- Content Day (nur in Berlin)
 - Alle Plattformen
 
 - Meta Ads & Google Ads
 
 - Strategie-Meeting monatlich
-
-Alle anderen Leistungen auf Anfrage – individuelle Preise je nach Umfang.
 
 Häufige Fragen
 
@@ -6407,15 +6215,21 @@ In allen sieben Bezirken: Hamburg-Mitte, Altona, Eimsbüttel, Hamburg-Nord, Wand
 
 **Haben Sie einen Standort in Hamburg? +**
 
-Unser Firmensitz mit Studio ist in Berlin-Wedding. In Hamburg arbeitet ein eigenes Team für uns, das Aufmaß, Montage und Beschriftung vor Ort übernimmt. Anfragen laufen über dieselbe Nummer, dieselbe E-Mail und dasselbe Formular.
+Unser Firmensitz mit Studio ist in Berlin-Wedding. In Hamburg übernehmen Partnerbetriebe in unserem Auftrag Aufmaß, Montage und Beschriftung vor Ort. Anfragen laufen über dieselbe Nummer, dieselbe E-Mail und dasselbe Formular.
 
 **Wie läuft die Beratung, wenn Sie in Hamburg kein Büro haben? +**
-
-Am einfachsten per WhatsApp ( 0178 514 3918 ) oder per E-Mail: Schicken Sie Fotos von Fassade, Fenster oder Fahrzeug und ungefähre Maße – ein Angebot bekommen Sie in der Regel innerhalb von 24 Stunden. Für ein Gespräch buchen Sie eine kostenlose Beratung per Telefon oder WhatsApp-Video. Zum Aufmaß und zur Montage kommt unser Team zu Ihnen.
 
 **Welche Leistungen bieten Sie in Hamburg nicht an? +**
 
 Foto- und Videoproduktion, Messebau und Express-Druck gibt es nur in Berlin. Für Hamburg übernehmen wir Schilder, Leuchtreklame, Fahrzeug- und Schaufensterbeschriftung, Folien, Banner, Druck, Textildruck, Grafik- und Webdesign.
+
+**Arbeiten Sie auch für Filialisten und Marken mit mehreren Standorten? +**
+
+Ja. Ein Layout, ein Angebot, ein Ansprechpartner: Wir stimmen uns mit Visual Merchandising, Store-Team und Zentrale ab und planen die Montage je Standort – in Hamburg, Berlin und NRW mit Partnerbetrieben vor Ort. Auf Wunsch steht Ihre Bestell- oder Projektnummer auf der Rechnung.
+
+**Können Sie alte Folie und Beschriftung entfernen? +**
+
+Ja, das organisieren wir und berechnen es nach Aufwand. Folienschrift ist schnell ab; vollflächige Folie, aufgeklebte Platten oder alte Klebebänder brauchen spezielle Reiniger und mehr Zeit. Ein Foto vorab hilft, den Aufwand richtig einzuschätzen.
 
 **Brauche ich eine Genehmigung für mein Schild? +**
 
@@ -6423,54 +6237,40 @@ Das hängt von Größe, Anbringung und Lage ab. In Hamburg gilt die Hamburgische
 
 **Wer fertigt und montiert in Hamburg? +**
 
-Gestaltet wird in unserem Studio in Berlin-Wedding, gefertigt – Druck, Plott, Schilder und Folien – in unserer Partnerwerkstatt. Aufmaß, Montage und Beschriftung vor Ort übernimmt unser Team in Hamburg. Beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe in unserem Auftrag; Ihr Vertragspartner bleiben wir.
+Gestaltet wird in unserem Studio in Berlin-Wedding, gefertigt – Druck, Plott, Schilder und Folien – in unserer Partnerwerkstatt. Aufmaß, Montage und Beschriftung vor Ort übernehmen unsere Partnerbetriebe in Hamburg. Beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe in unserem Auftrag; Ihr Ansprechpartner bleiben wir.
 
 **Wie schnell geht das? +**
 
-Das hängt vom Projekt ab: Eine Schaufensterbeschriftung oder ein Fahrzeug geht deutlich schneller als eine Leuchtreklame mit Genehmigung. Den realistischen Zeitplan nennen wir Ihnen nach dem Aufmaß – schriftlich im Angebot.
-
 **Wie lange dauert ein Firmenschild oder eine Leuchtreklame? +**
-
-Schilder und Leuchtreklame liefern wir in der Regel 3 Wochen nach Freigabe des Entwurfs und Eingang der Anzahlung. Ist eine Genehmigung nötig, kommt die Zeit für das Verfahren dazu. Für Folien, Banner und Druck nennen wir den Termin im Angebot.
 
 **Wie bezahle ich? +**
 
-Per Überweisung. Nach Auftragserteilung sind 60 % Anzahlung fällig, mit der Produktion beginnen wir nach deren Eingang. Die restlichen 40 % zahlen Sie nach Lieferung bzw. Montage, innerhalb von 7 Tagen nach der Schlussrechnung. Einzelheiten stehen in unseren AGB .
-
 **In welchen Sprachen beraten Sie? +**
-
-Auf Deutsch, Englisch, Arabisch und Türkisch. Schreiben Sie uns einfach in der Sprache, die Ihnen am liebsten ist.
 
 **Gibt es eine Garantie? +**
 
-Eine zusätzliche Garantie geben wir nicht. Es gilt die gesetzliche Gewährleistung: Mängelansprüche verjähren nach zwei Jahren ab Lieferung bzw. Abnahme ( § 11 unserer AGB ). Herstellergarantien, etwa auf Folien oder LED-Module, bleiben davon unberührt.
+**Was kostet Werbetechnik in Hamburg? +**
+
+In Hamburg gelten dieselben Preise wie in NRW, zum Beispiel Schilder ab 59 € netto (70,21 € brutto) , Firmenschild ab 179 € netto (213,01 € brutto) , Schaufensterbeschriftung ab 179 € netto (213,01 € brutto) und Leuchtbuchstaben ab 179 € je Buchstabe netto (213,01 € brutto) . Die vollständige Liste steht oben unter „Preise in Hamburg“. Den Festpreis für Ihr Projekt nennen wir nach Fotos oder Aufmaß.
 
 **Was kostet eine Leuchtreklame? +**
 
-LED-Leuchtbuchstaben beginnen bei 179 € netto (213,01 € brutto) je Buchstabe, LED-Neon für innen bei 249 € netto (296,31 € brutto) . Leuchtkästen und ganze Anlagen kalkulieren wir nach Größe, Bauform und Montage – nach Fotos bekommen Sie ein Festpreisangebot, in der Regel innerhalb von 24 Stunden.
-
 **Ist Grafikdesign immer inklusive? +**
-
-Ja! Bei allen Druck- und Werbetechnik-Leistungen ist professionelles Grafikdesign inklusive. Keine versteckten Kosten – alles aus einer Hand.
 
 **Wie schnell sehe ich Ergebnisse beim Social Media Marketing? +**
 
-Erste Ergebnisse sind oft nach 4–8 Wochen sichtbar. Nachhaltige Reichweite und Wachstum entwickeln sich über 3–6 Monate.
-
 **Bieten Sie auch KI-Lösungen an? +**
-
-Ja. Neben Werbetechnik und Design bieten wir auch KI-Lösungen an: Chat- und WhatsApp-Assistenten, Online-Termine mit Erinnerungen und das Vorsortieren von E-Mails und Dokumenten. Mehr Infos unter KI-Lösungen .
-
-Ihr Angebot
-
-#### Was kostet Ihr Projekt?
-
-Preis abhängig von Umfang, Material und Ausführung. Einen Überblick nach Branche finden Sie in unseren Branchen-Angeboten . Sagen Sie uns kurz, worum es geht – Sie erhalten ein individuelles Angebot innerhalb von 24 Stunden.
 
 Passend dazu
 
-#### Weitere Regionen und Leistungen
+#### Weitere Regionen, Leistungen und Ratgeber
 
+Schaufensterfolie zur Store-Eröffnung
+Projekt: Store-Eröffnung in Hamburg
+Genehmigungs-Check
+Werbeanlage in Hamburg
+Kundenstopper: Was ist erlaubt?
+Was kostet ein Firmenschild?
 Berlin
 NRW
 Alle Einsatzgebiete
@@ -6479,29 +6279,17 @@ Referenzen
 
 Ratgeber: Welche Satzungen gelten in Hamburg, wer genehmigt und was kostet es? Werbeanlage in Hamburg – zum Artikel →
 
-Aus unserer Arbeit
-
-#### Aus unserem Projekt in Hamburg
-
-Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung Logo und „Opening Soon“ als Folienplott Folie wird von innen verklebt
-
-Alle Referenzen ansehen →
-
 Gut zu wissen: Kostenloser Genehmigungs-Check · Kundenstopper: Erlaubnis in Berlin, Hamburg, NRW · Schaufenster für Black Friday & Weihnachten · Schaufensterfolie zur Store-Eröffnung (Opening Soon)
 
 Ihr Projekt in Hamburg.
 
-Kostenlose Erstberatung – wir melden uns innerhalb von 24 Stunden.
-
 #### Kostenlose Anfrage
-
-Ihre Daten werden gemäß unserer Datenschutzerklärung verarbeitet und ausschließlich zur Bearbeitung Ihrer Anfrage genutzt (Art. 6 Abs. 1 lit. b DSGVO).
 
 info@masar-werbeagentur.de
 
 WhatsApp
 
-Team vor Ort in Hamburg · Termin nach Vereinbarung
+Partnerbetriebe vor Ort in Hamburg · Termin nach Vereinbarung
 
 Erreichbarkeit
 
@@ -6511,7 +6299,382 @@ Sonntag Geschlossen
 
 Vor Ort Termin nach Vereinbarung
 
-Wer was ausführt: Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. Ihr Vertragspartner und Ansprechpartner bleiben wir. Mehr dazu
+---
+
+## Referenz Hamburg: Schaufensterfolie zur Store-Eröffnung
+
+URL: https://masar-werbeagentur.de/projekt-schaufensterfolie-hamburg.html
+
+Referenz · Hamburg · Store-Eröffnung
+
+### Schaufensterfolie zur Store-Eröffnung in Hamburg – Projekt Oscar Jacobson
+
+Vor der Eröffnung eines Stores von Oscar Jacobson in Hamburg wurde die ganze Schaufensterfront foliert – innen eine rote, lichtdurchlässige Fläche, außen Logo, „Opening Soon“ und Webadresse als Folienplott. Masar Werbeagentur hat das Projekt umgesetzt.
+
+- Ort Hamburg
+
+- Anlass Store-Eröffnung, Phase „Opening Soon“
+
+- Innen rote, lichtdurchlässige Folie auf allen Scheiben
+
+- Außen Logo, „Opening Soon“ und Webadresse als Folienplott
+
+Ausgangslage
+
+#### Die Front wirbt, bevor der Laden öffnet
+
+Zwischen Schlüsselübergabe und Eröffnung liegen oft Wochen. In dieser Zeit ist das Schaufenster die größte Werbefläche eines Stores. Beim Store von Oscar Jacobson in Hamburg wurde dafür die ganze Front genutzt: eine rote Fläche auf allen Scheiben, dazu Logo und „Opening Soon“.
+
+Umfang
+
+#### Was an der Front umgesetzt wurde
+
+- Farbfläche innen: rote, lichtdurchlässige Folie von innen auf allen Scheiben – Fenster, Tür und Oberlichter.
+
+- Logo und „Opening Soon“ außen: schwarzer Folienplott auf beiden Fenstern, dazu das Symbol der Marke auf der Tür.
+
+- Webadresse: als Folienschrift von außen auf der Scheibe.
+
+- Wirkung am Abend: Die Farbfläche liegt innen, die Schrift außen auf dem Glas. Brennt innen Licht, leuchtet der ganze Laden in Rot.
+
+Ablauf
+
+#### So kam die Folie auf das Glas
+
+Die Schritte, wie sie die Aufnahmen vom Projekt zeigen.
+
+1 Farbfläche von innen Auf der Leiter wird die rote Transparentfolie von innen auf die hohen Scheiben geklebt, neben der bereits folierten Tür.
+
+2 Zwischenstand bei Tag Tür, Oberlichter und rechtes Fenster sind rot foliert, das linke Fenster ist noch frei.
+
+3 Schrift von außen Am Abend wird die Webadresse als Folienschrift außen auf die Scheibe gesetzt. Logo und „Opening Soon“ stehen bereits.
+
+Video · 14 Sekunden
+4 Übertragungsfolie abziehen
+
+Beim Schriftzug „Opening Soon“ wird die Übertragungsfolie abgezogen – die Buchstaben bleiben auf dem Glas stehen.
+
+Ergebnis
+
+#### Eine Front, die die Eröffnung ankündigt
+
+Logo und „Opening Soon“ auf beiden Fenstern, das Symbol auf der Tür, dahinter eine rote Fläche, die abends von innen leuchtet.
+
+Die fertige Front am Abend.
+Logo und „Opening Soon“ als schwarzer Folienplott auf dem rot folierten Glas.
+
+Veröffentlicht mit Erlaubnis unseres Kunden. „Oscar Jacobson“ ist eine Marke ihrer Inhaberin und wird hier nur genannt, um das Projekt zu beschreiben. Alle Referenzen ansehen →
+
+Passende Leistungen
+
+#### Das könnte zu Ihrem Projekt passen
+
+Store-Eröffnung Schaufensterfolie „Opening Soon“ in Berlin, Hamburg und NRW Leistung ansehen →
+Werbeagentur Hamburg Schaufenster, Schilder, Leuchtreklame und Preise in Hamburg Zur Hamburg-Seite →
+Schaufensterbeschriftung Leistung und Beispiele (Berlin) Mehr erfahren →
+Genehmigungs-Check Kostenlos prüfen, ob Ihre Werbeanlage eine Genehmigung braucht Check starten →
+Ratgeber Hamburg Werbeanlage in Hamburg: Bauordnung, Bezirksamt, Sondernutzung Artikel lesen →
+Ratgeber Eröffnung Ladeneröffnung: Werbe-Checkliste mit Fristen Artikel lesen →
+
+Preise in Hamburg (netto): Aktionsfolie ab 229 € netto (272,51 € brutto) , Schaufensterbeschriftung ab 179 € netto (213,01 € brutto) – für eine ganze Front erhalten Sie nach Maßen und Fotos ein festes Angebot. Alle Preise in Hamburg →
+
+#### Store-Eröffnung in Hamburg geplant?
+
+Schicken Sie uns die Maße der Scheiben, Fotos von innen und außen und Ihr Layout. Sie erhalten ein festes Angebot – in der Regel innerhalb von 24 Stunden. Planung und Koordination übernehmen wir, Fertigung und Montage qualifizierte Partnerbetriebe.
+
+Mehrere Stores oder Standorte geplant? So koordinieren wir Werbeprojekte für Filialisten und Marken →
+
+Opening a store in Hamburg? We plan and coordinate window film and “Opening Soon” lettering for your shop front; production and installation are carried out by qualified partner companies. Quotation and invoice in English.
+
+Jetzt anfragen
+
+#### Projekt anfragen
+
+WhatsApp
+info@masar-werbeagentur.de
+Standort Berlin-Wedding · Partner in NRW & Hamburg
+
+---
+
+## Werbeprojekte für Filialisten & Marken: Berlin, Hamburg, NRW
+
+URL: https://masar-werbeagentur.de/werbeprojekte-filialisten.html
+
+B2B · Berlin · Brandenburg · Hamburg · NRW
+
+### Werbeprojekte für Filialisten und Marken – Ein Ansprechpartner für alle Standorte.
+
+Preis nach Angebot je Projekt schriftlich, nach Standortliste, Fotos und Maßen
+
+- Für Filialisten, Franchise-Systeme, Marken, Visual Merchandising und Ladenbau
+
+- Gestaltung nach Ihrem Corporate Design, angepasst an jeden Standort
+
+- Ein Ansprechpartner für Briefing, Freigabe, Termine und Abschluss
+
+- Beratung auf Deutsch, Englisch, Arabisch & Türkisch
+
+International brands: information in English ↓
+
+Projekt in Hamburg: Store-Eröffnung Oscar Jacobson →
+
+Was wir koordinieren
+
+#### Werbung für mehrere Standorte
+
+Von der Schaufensterfolie bis zur Leuchtreklame: Wir planen, gestalten und koordinieren, die Ausführung übernehmen passende Partnerbetriebe. So haben Sie einen Ansprechpartner, auch wenn an vielen Orten gearbeitet wird.
+
+#### Schaufenster und Store-Eröffnung
+
+Farbige oder blickdichte Folie, Logo und „Opening Soon“ vor der Eröffnung, beim Umbau oder für ein Pop-up – auf Wunsch mit Entfernen in Etappen.
+
+Store-Eröffnung →
+
+#### Aktions- und Saisonfolien
+
+Sale, Black Friday oder Weihnachten in mehreren Filialen: eine Gestaltung, angepasst an jede Scheibe, und später gegen die nächste Kampagne getauscht.
+
+Aktionsfolie →
+
+#### Beschilderung
+
+Firmen-, Tür-, Praxis- und Kanzleischilder sowie Einzelbuchstaben – einheitlich gestaltet und auf jeden Standort abgestimmt.
+
+Schilder →
+
+#### Leuchtreklame
+
+Leuchtbuchstaben, Leuchtkästen und Ausleger: Gestaltung, Planung und Genehmigung bei uns – Bau, Montage und elektrischer Anschluss durch eingetragene Fachbetriebe. Auch vorhandene Leuchtkästen nach einer Übernahme neu bekleben.
+
+Leuchtreklame →
+
+#### Banner
+
+PVC-, Mesh- und Blockout-Banner für Bauzaun, Gerüst oder Fassade – zum Beispiel, während ein Standort umgebaut wird.
+
+PVC-Banner →
+
+#### Fahrzeugbeschriftung
+
+Firmenwagen und Flotten im gleichen Design – von der Teilbeschriftung bis zur Vollfolierung, ausgeführt von spezialisierten Partnerbetrieben.
+
+Fahrzeugbeschriftung →
+
+Eine Front, drei Phasen
+So lässt sich eine Eröffnung je Standort planen: vor der Eröffnung Farbfläche, Logo und Schriftzug, am Eröffnungstag nur noch die Farbfläche, danach wieder freies Glas. Illustration mit Beispielmarke.
+
+So läuft es ab
+
+#### Ein Projekt, viele Standorte
+
+Vom Briefing bis zum letzten Standort – in festen Schritten und mit einem Ansprechpartner.
+
+- Briefing Sie schildern Ziel, Zeitplan und Standorte. Wir klären den Umfang, Ihre CI-Vorgaben und wer vor Ort Ansprechpartner ist.
+
+- Standorte aufnehmen Für jeden Standort brauchen wir Fotos und Maße. Fehlen Maße, werden sie vor Ort aufgenommen.
+
+- Gestaltung je Standort Wir gestalten nach Ihrem Corporate Design und passen Motive und Formate an jede Fassade und jede Scheibe an.
+
+- Angebot und Freigabe Sie erhalten ein schriftliches Angebot und die Entwürfe. Nach Ihrer Freigabe und der Anzahlung von 60 % geht der Auftrag in die Fertigung.
+
+- Fertigung Druck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin. Beleuchtete Anlagen bauen eingetragene Fachbetriebe.
+
+- Montage vor Ort Partnerbetriebe montieren an Ihren Standorten. Die Termine stimmen wir mit Ihnen ab – passend zu Öffnungszeiten, Eröffnung und den Vorgaben von Vermieter oder Center.
+
+- Abschluss Sie behalten einen Ansprechpartner, bis alle Standorte fertig sind. Den Stand Ihrer Anfrage sehen Sie online mit Ihrer Anfragenummer.
+
+Lieferzeit: Schilder und Leuchtreklame in der Regel rund 3 Wochen nach Freigabe und Anzahlung. Bei Folien, Druck und Bannern nennen wir den Liefertermin verbindlich mit dem Angebot. Den Stand Ihrer Anfrage sehen Sie online unter Anfrage-Status .
+
+Wer was macht
+
+#### Ein Ansprechpartner, klare Aufgaben
+
+Wir sind eine Werbeagentur und kein Handwerksbetrieb. Was wir selbst übernehmen und was unsere Partnerbetriebe ausführen:
+
+#### Bei uns
+
+- Beratung und Konzept
+
+- Gestaltung und Anpassung an Ihr Corporate Design
+
+- Planung, Zeitplan und Projektmanagement
+
+- Beschaffung von Material und Werbemitteln
+
+- Klärung der Genehmigung je Region
+
+- Koordination von Fertigung, Montage und Terminen
+
+- Rechnung mit Ihrer Bestell- oder Projektnummer
+
+#### Bei unseren Partnerbetrieben
+
+- Partnerwerkstatt in Berlin: Druck, Plott, Schilder und Folien
+
+- Qualifizierte Partnerbetriebe: Montage an Ihren Standorten
+
+- In die Handwerksrolle eingetragene Fachbetriebe: Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse
+
+- Spezialisierte Partner: Montagen mit Hubarbeitsbühne
+
+Ihr Ansprechpartner für das ganze Projekt bleiben wir ( AGB § 3 ). Mehr zur Leistungserbringung →
+
+Regionen
+
+#### Wo wir Projekte umsetzen
+
+Unser einziger Standort ist das Studio in Berlin-Wedding. In Hamburg und NRW arbeiten wir mit Partnerbetrieben vor Ort – Niederlassungen haben wir dort nicht. Dresden betreuen wir aus Berlin.
+
+#### Berlin
+
+Studio in Berlin-Wedding, Beratung auch vor Ort. Messebau, Express-Druck sowie Foto und Video bieten wir nur hier an.
+
+Genehmigung: Bis 1 m² Ansichtsfläche, am eigenen Geschäft bis 2,5 m² verfahrensfrei (§ 61 Abs. 1 BauO Bln); größer: Antrag beim Bezirksamt.
+
+Leistungen in Berlin →
+
+#### Brandenburg
+
+Betreut aus Berlin, Montage vor Ort durch Partnerbetriebe.
+
+Genehmigung: Vorübergehende Werbung bis 2 Monate verfahrensfrei (§ 61 BbgBO); für dauerhafte Anlagen beim Bauamt der Stadt nachfragen.
+
+Brandenburg und Umland →
+
+#### Hamburg
+
+Genehmigung: Bis 1 m² genehmigungsfrei nach Anlage 2 HBauO, sonst meist Baugenehmigung; zuständig ist das Bezirksamt.
+
+Werbeagentur Hamburg →
+
+#### NRW
+
+Partnerbetriebe vor Ort, keine Niederlassung – an Rhein und Ruhr.
+
+Genehmigung: Bis 1 m² verfahrensfrei (§ 62 Abs. 1 Nr. 12 BauO NRW); Flächen nebeneinander werden zusammengerechnet, Gestaltungssatzungen der Städte beachten.
+
+Werbeagentur NRW →
+
+Regeln Stand November 2026 – maßgeblich ist die Auskunft der zuständigen Behörde. Die Prüfung im Einzelfall übernehmen wir vor dem Angebot. Kostenloser Genehmigungs-Check →
+
+Aus unserer Arbeit
+
+#### Store-Eröffnung in Hamburg
+
+Oscar Jacobson, Hamburg
+Vor der Eröffnung eines Stores von Oscar Jacobson wurde die ganze Schaufensterfront foliert – innen eine rote, lichtdurchlässige Fläche, außen Logo, „Opening Soon“ und Webadresse als Folienplott. Masar Werbeagentur hat das Projekt umgesetzt.
+Zum Projekt: Ablauf, Fotos, Video →
+Veröffentlicht mit Erlaubnis unseres Kunden.
+
+Checkliste
+
+#### Was Sie vorbereiten
+
+Je vollständiger die Angaben, desto schneller steht das Angebot. Was fehlt, klären wir gemeinsam.
+
+#### Standortliste
+
+je Standort
+
+Adresse, Ansprechpartner vor Ort, Öffnungszeiten und die Zeiten, in denen gearbeitet werden darf.
+
+#### Fotos
+
+innen und außen
+
+Fassade, Schaufenster und Eingang – dazu vorhandene Werbung, die ersetzt oder entfernt werden soll.
+
+#### Maße
+
+soweit vorhanden
+
+Scheiben, Flächen und Schildgrößen. Eine Skizze oder der Ladenbauplan genügt; fehlende Maße werden vor Ort aufgenommen.
+
+#### Corporate Design
+
+Logo und Vorgaben
+
+Logo als Vektordatei (AI, EPS, SVG oder PDF), Farben, Schriften und Ihre Gestaltungsrichtlinien.
+
+#### Termine
+
+je Standort
+
+Eröffnung, Umbau oder Kampagnenstart – und bis wann alles hängen muss.
+
+#### Vorgaben vor Ort
+
+soweit bekannt
+
+Regeln von Vermieter oder Center, Gestaltungssatzungen und Denkmalschutz.
+
+Unterlagen nachreichen: Standortlisten, Pläne und Fotos schicken Sie nach dem Absenden mit Ihrer Anfragenummer an info@masar-werbeagentur.de – oder Sie hängen sie im klassischen Formular als PDF oder ZIP an. Hilfe zu Logo-Dateien: Welche Logo-Datei für Werbetechnik?
+
+Preise
+
+#### Preis nach Angebot je Projekt
+
+Für Projekte mit mehreren Standorten erstellen wir ein schriftliches Angebot nach Standortliste, Fotos und Maßen. Zur Orientierung stehen die Startpreise – netto, mit Bruttopreis daneben – auf den Leistungsseiten: Schaufensterbeschriftung , Schilder , Leuchtreklame , Fahrzeugbeschriftung und PVC-Banner . In Hamburg und NRW gelten eigene Preise: Preise in Hamburg · Werbeagentur NRW .
+
+Zahlung per Überweisung: 60 % Anzahlung bei Auftrag, 40 % nach Lieferung bzw. Montage.
+
+For international brands
+
+#### Advertising projects for retail chains and brands
+
+Masar Werbeagentur is a full-service advertising agency in Berlin. For retail chains, franchise systems and brands with several locations we advise, design, plan and coordinate signage, window graphics and promotional campaigns – from the briefing and the adaptation of your corporate design to each site, to scheduling and handover.
+
+Production and installation are carried out by qualified partner companies: printing, plotting, signs and films in our partner workshop in Berlin, installation on site by partner companies, illuminated signs and electrical connections by registered specialist companies. You keep one contact, and we remain your contractual partner.
+
+Regions: Berlin, Brandenburg, Hamburg and North Rhine-Westphalia – our only office is our studio in Berlin. Communication, quotation and invoice in English, with your PO or project reference.
+
+info@masar-werbeagentur.de · WhatsApp +49 178 514 3918 · Case study: store opening in Hamburg
+
+Häufige Fragen
+
+#### Fragen zu Projekten mit mehreren Standorten
+
+**Wie läuft ein Projekt mit mehreren Standorten ab?**
+
+Nach dem Briefing nehmen wir jeden Standort mit Fotos und Maßen auf, gestalten nach Ihrem Corporate Design und passen die Motive an jeden Standort an. Sie erhalten ein schriftliches Angebot und die Entwürfe zur Freigabe. Danach fertigt unsere Partnerwerkstatt in Berlin, und Partnerbetriebe montieren vor Ort – die Termine stimmen wir je Standort mit Ihnen ab.
+
+**In welchen Regionen setzen Sie Projekte um?**
+
+In Berlin, Brandenburg, Hamburg und Nordrhein-Westfalen; Dresden betreuen wir aus Berlin. Unser einziger Standort ist das Studio in Berlin-Wedding – in Hamburg und NRW arbeiten wir mit Partnerbetrieben vor Ort, Niederlassungen haben wir dort nicht. Messebau, Express-Druck sowie Foto und Video bieten wir nur in Berlin an.
+
+**Wer montiert an unseren Standorten?**
+
+Qualifizierte Partnerbetriebe vor Ort. Bau und Montage beleuchteter Anlagen und elektrische Anschlüsse übernehmen in die Handwerksrolle eingetragene Fachbetriebe, Montagen mit Hubarbeitsbühne spezialisierte Partner. Wir planen die Termine, stimmen sie mit Ihnen ab und bleiben Ihr Ansprechpartner.
+
+**Wer ist unser Ansprechpartner?**
+
+Masar Werbeagentur – für das ganze Projekt, auch wenn qualifizierte Partnerbetriebe Fertigung und Montage ausführen. Die vertraglichen Einzelheiten regeln unsere AGB (§ 3).
+
+**Können Sie nach unseren CI-Vorgaben arbeiten?**
+
+Ja. Wir arbeiten mit Ihren Logo-Dateien, Farben, Schriften und Gestaltungsrichtlinien und passen die Motive an die Maße jedes Standorts an. Produziert wird erst, wenn Sie die Entwürfe freigegeben haben.
+
+**Wie lange dauert die Umsetzung?**
+
+Schilder und Leuchtreklame: in der Regel rund 3 Wochen nach Freigabe und Anzahlung. Bei Folien, Druck und Bannern nennen wir den Liefertermin verbindlich mit dem Angebot. Farbige Transparentfolie ist nicht immer ab Lager lieferbar – fragen Sie deshalb so früh wie möglich an.
+
+**Brauchen wir für die Werbung eine Genehmigung?**
+
+Das hängt von Bundesland, Größe und Art der Anlage ab. In Berlin, Hamburg und NRW sind Werbeanlagen bis 1 m² Ansichtsfläche grundsätzlich verfahrens- bzw. genehmigungsfrei, in Berlin am eigenen Geschäft bis 2,5 m². Größere Anlagen, Denkmalschutz oder örtliche Gestaltungssatzungen erfordern oft einen Antrag – in manchen Innenstädten schon bei kleinen Schildern. Die Prüfung im Einzelfall übernehmen wir vor dem Angebot.
+
+#### Rollout geplant? Projekt anfragen
+
+Nennen Sie Leistungen, Standorte und Zeitrahmen – wir melden uns mit Rückfragen und dem nächsten Schritt.
+
+Jetzt anfragen
+
+#### Großprojekt anfragen
+
+Nennen Sie Leistungen, Zahl der Standorte, Regionen und Ihren Zeitrahmen. Standortliste, Fotos und Pläne können Sie nachreichen.
+
+WhatsApp
+info@masar-werbeagentur.de
+Standort Berlin-Wedding · Partner in NRW & Hamburg
 
 ---
 
@@ -6656,7 +6819,7 @@ Schicken Sie uns Ihr Ergebnis und ein Foto – wir prüfen den Standort und mach
 
 #### Umsetzen
 
-Nach Freigabe fertigen und montieren wir – bei Bedarf mit Genehmigung.
+Nach Freigabe koordinieren wir Fertigung und Montage – bei Bedarf mit Genehmigung.
 
 Häufige Fragen
 
@@ -6687,16 +6850,6 @@ Die Behörde kann einen nachträglichen Antrag oder den Abbau verlangen; zusätz
 Ja, auf Wunsch. Wir prüfen bei jedem Angebot, ob eine Genehmigung nötig ist, und bereiten die Unterlagen vor.
 
 Passend dazu
-
-#### Ratgeber & Leistungen
-
-Außenwerbung Berlin
-Kundenstopper
-Schild am Mietobjekt
-Werbeanlagen Hamburg
-Konfigurator
-
-Anfrage
 
 #### Genehmigung mit uns klären
 
@@ -6734,13 +6887,19 @@ Steuernummer: 23/203/00524
 
 Zuständiges Finanzamt: Finanzamt Berlin-Wedding
 
-Die Umsätze werden nach den allgemeinen Vorschriften des Umsatzsteuergesetzes besteuert. Die Umsatzsteuer wird in Rechnungen gesondert ausgewiesen; alle Preisangaben auf dieser Website verstehen sich netto zzgl. 19 % Umsatzsteuer. Eine Umsatzsteuer-Identifikationsnummer (USt-IdNr.) nach § 27a UStG liegt derzeit nicht vor.
+Die Umsätze werden nach den allgemeinen Vorschriften des Umsatzsteuergesetzes besteuert. Die Umsatzsteuer wird in Rechnungen gesondert ausgewiesen. Preise auf dieser Website nennen wir als Nettopreis zuzüglich 19 % Umsatzsteuer und daneben als Bruttopreis einschließlich 19 % Umsatzsteuer. Eine Umsatzsteuer-Identifikationsnummer (USt-IdNr.) nach § 27a UStG liegt derzeit nicht vor.
 
 #### Leistungserbringung und Partnerbetriebe
 
 Masar Werbeagentur ist als Gewerbe „Werbeagentur“ angemeldet – mit den Tätigkeiten Vermittlung von Werbetechnik über Partnerbetriebe, Vermittlung von Druckerzeugnissen, Grafikdesign und Mediengestaltung, Organisation von Messeständen, Webdesign und Social-Media-Marketing. Eine Eintragung in die Handwerksrolle besteht nicht.
 
-Wir beraten, gestalten, planen, koordinieren und steuern Ihr Projekt und sind Ihr Vertragspartner und Ansprechpartner. Arbeiten, für die eine Eintragung in die Handwerksrolle, eine besondere Qualifikation oder eine besondere Ausrüstung nötig ist, lassen wir in unserem Auftrag von qualifizierten Partnerbetrieben ausführen, insbesondere:
+Wir beraten, gestalten, planen, koordinieren und steuern Ihr Projekt und sind Ihr Vertragspartner und Ansprechpartner. Wir sind eine Werbeagentur und kein Handwerksbetrieb: Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe, die in unserem Auftrag arbeiten – auch bei Schildern, Folien und Beschriftungen ohne Beleuchtung. Im Einzelnen:
+
+- Druck und Fertigung: Großformatdruck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin; größere Druckaufträge setzen wir je nach Umfang mit spezialisierten Druckereien um.
+
+- Montage: Schilder, Folien, Schaufenster- und Glasbeschriftungen und andere Werbemittel ohne Beleuchtung bringen qualifizierte Partnerbetriebe an.
+
+- Fahrzeuge: Beschriftung und Folierung – Teilbeschriftungen ebenso wie Vollfolierungen – führen spezialisierte Partnerbetriebe aus.
 
 - Leuchtreklame und beleuchtete Schilder: Bau und Montage beleuchteter Werbeanlagen übernehmen in die Handwerksrolle eingetragene Betriebe (Schilder- und Lichtreklamehersteller-Handwerk).
 
@@ -6748,9 +6907,7 @@ Wir beraten, gestalten, planen, koordinieren und steuern Ihr Projekt und sind Ih
 
 - Montagen in der Höhe: Arbeiten mit Hubarbeitsbühne oder Gerüst führen dafür ausgerüstete Partnerbetriebe aus.
 
-- Messestände: Elektroarbeiten am Stand und individuell gefertigte Bauteile übernehmen qualifizierte Partnerbetriebe.
-
-- Druck und Fertigung: Großformatdruck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin; Vollfolierungen und größere Druckaufträge setzen wir je nach Umfang mit spezialisierten Partnerbetrieben und Druckereien um.
+- Messestände: Stand, Bauteile und Druck fertigen qualifizierte Partnerbetriebe und unsere Partnerwerkstatt in Berlin; Auf- und Abbau übernehmen Messebau-Partner, Elektroarbeiten am Stand eingetragene Fachbetriebe.
 
 Auf Nachfrage sagen wir Ihnen vor der Beauftragung, welche Arbeiten ein Partnerbetrieb ausführt.
 
@@ -6770,7 +6927,7 @@ Hinweis gemäß § 36 VSBG: Wir arbeiten für gewerbliche Kunden und für Privat
 
 #### Haftung für Inhalte
 
-Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+Für eigene Inhalte auf diesen Seiten sind wir nach den allgemeinen Gesetzen verantwortlich. Für fremde Informationen, die wir nur übermitteln oder speichern, richtet sich unsere Verantwortlichkeit nach den Artikeln 4 bis 8 der Verordnung (EU) 2022/2065 (Digital Services Act) und § 7 DDG. Sobald wir von einer konkreten Rechtsverletzung erfahren, entfernen wir die betreffenden Inhalte umgehend.
 
 #### Haftung für Links
 
@@ -6782,6 +6939,6 @@ Die durch den Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unt
 
 #### Bildnachweise
 
-Die Fotos und Videos unter „Aus unserer Arbeit“ und auf der Seite Referenzen zeigen echte Projekte von Masar Werbeagentur – teils gemeinsam mit unseren Partnerbetrieben umgesetzt (siehe „Leistungserbringung und Partnerbetriebe“). Bilder, die als Beispiel-Visualisierung oder Illustration beschrieben sind, zeigen keine realen Kundenprojekte. Abgebildete Kundenobjekte werden mit Zustimmung der jeweiligen Inhaber gezeigt. Für die verwendeten Schriften Barlow und Barlow Condensed gilt die SIL Open Font License 1.1; sie werden vom eigenen Server ausgeliefert.
+Die Fotos und Videos unter „Aus unserer Arbeit“ und auf der Seite Referenzen zeigen echte Projekte, die Masar Werbeagentur umgesetzt hat; wer welche Arbeiten ausführt, steht unter „Leistungserbringung und Partnerbetriebe“. Bilder, die als Beispiel-Visualisierung oder Illustration beschrieben sind, zeigen keine realen Kundenprojekte. Abgebildete Kundenobjekte werden mit Zustimmung der jeweiligen Inhaber gezeigt. Für die verwendeten Schriften Barlow und Barlow Condensed gilt die SIL Open Font License 1.1; sie werden vom eigenen Server ausgeliefert.
 
-Stand: November 2026
+Stand: Dezember 2026

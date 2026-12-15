@@ -1,193 +1,16 @@
 /**
  * ═══════════════════════════════════════════════════════════
  * MASAR WERBEAGENTUR — app.js
- * Vanilla JS: Multi-step Form • Price Estimator
- *             Before/After Slider • DSGVO Cookie System
+ * Vanilla JS: Navigation • FAQ • Before/After Slider
+ *             Scroll-Effekte • Zeitstempel für kontakt.php
  * ═══════════════════════════════════════════════════════════
  */
 
 'use strict';
 
-// ═══════════════════════════════════════════════════════════
-// 1. MULTI-STEP B2B BRIEFING FORM
-// ═══════════════════════════════════════════════════════════
-const MasarForm = {
-  current: 1,
-  total: 4,
-  data: {},
-
-  init() {
-    const form = document.getElementById('masarForm');
-    if (!form) return;
-
-    this.updateProgress();
-    this.bindButtons();
-    this.bindFileUpload();
-  },
-
-  updateProgress() {
-    const pct = ((this.current - 1) / (this.total - 1)) * 100;
-    const bar = document.getElementById('formProgress');
-    const step = document.getElementById('formStep');
-    if (bar) bar.style.width = pct + '%';
-    if (step) step.textContent = `Schritt ${this.current} von ${this.total}`;
-
-    // Show/hide steps
-    document.querySelectorAll('.form-step').forEach(el => {
-      el.classList.toggle('active', parseInt(el.dataset.step) === this.current);
-    });
-
-    // Update nav buttons
-    const prev = document.getElementById('btnPrev');
-    const next = document.getElementById('btnNext');
-    const submit = document.getElementById('btnSubmit');
-    if (prev)   prev.style.display   = this.current > 1 ? 'block' : 'none';
-    if (next)   next.style.display   = this.current < this.total ? 'block' : 'none';
-    if (submit) submit.style.display = this.current === this.total ? 'block' : 'none';
-  },
-
-  next() {
-    if (!this.validateStep(this.current)) return;
-    if (this.current < this.total) {
-      this.current++;
-      this.updateProgress();
-      window.scrollTo({ top: document.getElementById('masarForm').offsetTop - 100, behavior: 'smooth' });
-    }
-  },
-
-  prev() {
-    if (this.current > 1) {
-      this.current--;
-      this.updateProgress();
-    }
-  },
-
-  validateStep(step) {
-    const stepEl = document.querySelector(`.form-step[data-step="${step}"]`);
-    if (!stepEl) return true;
-    const required = stepEl.querySelectorAll('[required]');
-    let valid = true;
-    required.forEach(el => {
-      el.classList.remove('field-error');
-      if (!el.value.trim()) {
-        el.classList.add('field-error');
-        valid = false;
-      }
-    });
-    if (!valid) {
-      stepEl.querySelector('.field-error')?.focus();
-    }
-    return valid;
-  },
-
-  bindButtons() {
-    document.getElementById('btnNext')?.addEventListener('click', () => this.next());
-    document.getElementById('btnPrev')?.addEventListener('click', () => this.prev());
-    document.getElementById('masarForm')?.addEventListener('submit', (e) => this.submit(e));
-  },
-
-  bindFileUpload() {
-    const zone = document.getElementById('uploadZone');
-    const input = document.getElementById('fileInput');
-    if (!zone || !input) return;
-
-    zone.addEventListener('click', () => input.click());
-    zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('drag-over'); });
-    zone.addEventListener('dragleave', () => zone.classList.remove('drag-over'));
-    zone.addEventListener('drop', e => {
-      e.preventDefault();
-      zone.classList.remove('drag-over');
-      if (e.dataTransfer.files[0]) this.handleFile(e.dataTransfer.files[0]);
-    });
-    input.addEventListener('change', () => {
-      if (input.files[0]) this.handleFile(input.files[0]);
-    });
-  },
-
-  handleFile(file) {
-    const MAX = 5 * 1024 * 1024;
-    const allowed = ['image/jpeg','image/png','image/gif','image/webp','application/pdf'];
-    if (file.size > MAX) {
-      this.showNotif('Datei zu groß (max. 5MB)', 'error');
-      return;
-    }
-    if (!allowed.includes(file.type)) {
-      this.showNotif('Dateityp nicht erlaubt', 'error');
-      return;
-    }
-    const label = document.getElementById('uploadLabel');
-    if (label) label.textContent = `✓ ${file.name} (${(file.size/1024).toFixed(0)} KB)`;
-    this.data.file = file;
-  },
-
-  async submit(e) {
-    e.preventDefault();
-    if (!this.validateStep(this.total)) return;
-
-    const consent = document.getElementById('consentCheck');
-    if (!consent?.checked) {
-      this.showNotif('Bitte stimmen Sie der Datenschutzerklärung zu.', 'error');
-      return;
-    }
-
-    const btn = document.getElementById('btnSubmit');
-    if (btn) { btn.disabled = true; btn.textContent = 'Wird gesendet...'; }
-
-    const fd = new FormData(e.target);
-    fd.append('estimate', MasarPrice.getEstimate());
-    if (this.data.file) fd.append('attachment', this.data.file);
-
-    try {
-      const res = await fetch('/mail.php', { method: 'POST', body: fd });
-      const json = await res.json();
-
-      if (json.status === 'success') {
-        const successDiv = document.createElement('div');
-        successDiv.className = 'form-success';
-        successDiv.innerHTML =
-          '<div class="success-icon">✅</div>' +
-          '<h3>Vielen Dank, <span id="_sn"></span>!</h3>' +
-          '<p>Wir haben Ihre Anfrage erhalten und melden uns innerhalb von <strong>24 Stunden</strong>.</p>' +
-          '<p style="margin-top:1rem;"><a href="tel:+491785143918" class="btn btn-teal">📞 0178 514 3918</a></p>';
-        const nameNode = document.createTextNode(document.getElementById('fieldName')?.value || '');
-        successDiv.querySelector('#_sn').replaceWith(nameNode);
-        e.target.replaceWith(successDiv);
-      } else {
-        this.showNotif(json.message || 'Fehler beim Senden', 'error');
-        if (btn) { btn.disabled = false; btn.textContent = 'Anfrage senden'; }
-      }
-    } catch {
-      this.showNotif('Verbindungsfehler. Bitte versuchen Sie es erneut.', 'error');
-      if (btn) { btn.disabled = false; btn.textContent = 'Anfrage senden'; }
-    }
-  },
-
-  showNotif(msg, type = 'info') {
-    const el = document.getElementById('formNotif');
-    if (!el) return;
-    el.className = `form-notif notif-${type}`;
-    el.textContent = msg;
-    el.style.display = 'block';
-    setTimeout(() => { el.style.display = 'none'; }, 5000);
-  }
-};
-
-
-// ═══════════════════════════════════════════════════════════
-// 2. INTERACTIVE PRICE ESTIMATOR
-// ═══════════════════════════════════════════════════════════
-const MasarPrice = {
-  // Preisrechner deaktiviert (Stand 2026-09-12).
-  // Es liegen keine verbindlichen Listenpreise vor; ein berechneter Betrag
-  // wäre gegenüber Kundinnen und Kunden ein unverbindlicher Fantasiewert.
-  currentEstimate: 0,
-  init() { /* bewusst leer */ },
-  getEstimate() { return 'Nicht berechnet'; },
-  requestOffer() {
-    const target = document.getElementById('masarForm') || document.getElementById('kontakt');
-    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-};
+// 1./2. Mehrschritt-Formular und Preisrechner (MasarForm/MasarPrice) am 14.12.2026 entfernt:
+//      Keine Seite enthielt das Formular #masarForm mehr; sein Versand über /mail.php war ein
+//      offenes Mail-Relay. Anfragen laufen über assistent.js und kontakt.php.
 
 
 // ═══════════════════════════════════════════════════════════
@@ -269,12 +92,21 @@ const StickyCta = {
   init() {
     const el = document.getElementById('stickyCta');
     if (!el) return;
+    // Höhe der sichtbaren Leiste für css/a11y-2027.css (Fokus nie hinter der Leiste, WCAG 2.4.11)
+    const hoehe = () => {
+      const r = document.documentElement;
+      if (el.classList.contains('visible') && el.offsetHeight && el.style.display !== 'none') r.style.setProperty('--scta-h', el.offsetHeight + 'px');
+      else r.style.removeProperty('--scta-h');
+    };
     window.addEventListener('scroll', () => {
       el.classList.toggle('visible', window.scrollY > 500);
+      // nur bei Zustandswechsel neu messen (auch wenn ein Seitenskript die Klasse setzt)
+      if (el.classList.contains('visible') !== !!document.documentElement.style.getPropertyValue('--scta-h')) hoehe();
     }, { passive: true });
+    window.addEventListener('resize', hoehe, { passive: true });
     // Hide banner when CTA button clicked
     document.getElementById('stickyCtaBtn')?.addEventListener('click', () => {
-      el.style.display = 'none';
+      el.style.display = 'none'; hoehe();
     });
   }
 };
@@ -288,11 +120,20 @@ const Nav = {
     // Hamburger
     const ham = document.getElementById('hamburger');
     const mob = document.getElementById('mobNav');
+    // Offenes Vollbild-Menü: alles dahinter „inert“ (WCAG 2.4.3/2.4.11) – sonst läuft der Tab-Fokus
+    // nach dem letzten Menüpunkt auf verdeckte Seiteninhalte. Kopfzeile (Logo, Menüknopf), Cookie-Hinweis
+    // und offene Dialoge bleiben bedienbar. Schon vorher „inert“ gesetzte Elemente bleiben unberührt.
+    let gesperrt = [];
+    const hintergrund = () => Array.prototype.filter.call(document.body.children, el =>
+      el !== mob && !el.contains(mob) && !(ham && el.contains(ham)) && !el.inert &&
+      el.id !== 'masar-cookie-root' && !el.matches('script,style,template,.mf,[aria-modal="true"]'));
     const setMenu = (open) => {
       if (!ham || !mob) return;
       mob.classList.toggle('open', open);
       ham.setAttribute('aria-expanded', String(open));
       ham.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+      if (open && !gesperrt.length) { gesperrt = hintergrund(); gesperrt.forEach(el => { el.inert = true; }); }
+      else if (!open && gesperrt.length) { gesperrt.forEach(el => { el.inert = false; }); gesperrt = []; }
     };
     ham?.addEventListener('click', () => setMenu(!mob?.classList.contains('open')));
     // Escape schließt das Mobilmenü und gibt den Fokus an den Menüknopf zurück
@@ -314,6 +155,8 @@ const Nav = {
         try { target = document.getElementById(decodeURIComponent(href.slice(1))) || document.querySelector(href); } catch (err) { return; }
         if (!target) return;
         e.preventDefault();
+        // Menü zuerst schließen: solange es offen ist, ist der Hintergrund „inert“ und nimmt keinen Fokus an
+        setMenu(false);
         const offset = target.getBoundingClientRect().top + window.scrollY - 90;
         const ruhig = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
         window.scrollTo({ top: offset, behavior: ruhig ? 'auto' : 'smooth' });
@@ -321,7 +164,6 @@ const Nav = {
         if (!target.matches('a,button,input,select,textarea,[tabindex]')) target.setAttribute('tabindex', '-1');
         target.focus({ preventScroll: true });
         if (history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
-        setMenu(false);
       });
     });
   }
@@ -373,6 +215,120 @@ const FAQ = {
 
 
 // ═══════════════════════════════════════════════════════════
+// 9. BARRIEREFREIHEIT 2027 (WCAG 2.2 AA)
+// ═══════════════════════════════════════════════════════════
+// Untermenü „Werbetechnik“: öffnet weiter bei Maus und Fokus, Escape schließt es (1.4.13),
+// der Elternlink meldet den Zustand (aria-expanded), Pfeil nach unten springt in das Untermenü.
+const Untermenue = {
+  init() {
+    const offen = sub => getComputedStyle(sub).display !== 'none';
+    const items = document.querySelectorAll('.nav-links li.has-sub');
+    items.forEach((li, i) => {
+      const a = li.querySelector(':scope > a'), sub = li.querySelector('.subnav');
+      if (!a || !sub) return;
+      if (!sub.id) sub.id = 'subnav-' + (i + 1);
+      a.setAttribute('aria-controls', sub.id);
+      const melden = () => a.setAttribute('aria-expanded', String(offen(sub)));
+      const zu = () => { sub.style.display = 'none'; a.setAttribute('aria-expanded', 'false'); };
+      const auf = () => { sub.style.display = ''; };
+      melden();
+      li.addEventListener('focusin', e => { if (!li.contains(e.relatedTarget)) auf(); melden(); });
+      li.addEventListener('focusout', e => { if (!li.contains(e.relatedTarget)) { auf(); setTimeout(melden, 0); } });
+      li.addEventListener('mouseenter', () => { auf(); melden(); });
+      li.addEventListener('mouseleave', () => { if (!li.contains(document.activeElement)) auf(); setTimeout(melden, 0); });
+      li.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && offen(sub)) {
+          const drin = sub.contains(document.activeElement);
+          zu(); if (drin) a.focus();
+          e.stopPropagation();
+        } else if (e.key === 'ArrowDown' && e.target === a) {
+          auf(); melden();
+          const erster = sub.querySelector('a');
+          if (erster) { e.preventDefault(); erster.focus(); }
+        }
+      });
+    });
+    // Escape schließt auch ein nur per Maus geöffnetes Untermenü
+    if (items.length) document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      items.forEach(li => { const sub = li.querySelector('.subnav'), a = li.querySelector(':scope > a'); if (sub && li.matches(':hover') && offen(sub)) { sub.style.display = 'none'; if (a) a.setAttribute('aria-expanded', 'false'); } });
+    });
+  }
+};
+
+// Dialoge mit aria-modal="true" (z. B. Lightbox auf referenzen.html, Cookie-Einstellungen):
+// Tab bleibt im obersten sichtbaren Dialog, Fokus von außen wird hineingeholt (2.4.3, 2.4.11).
+// Dialoge mit eigener Fokusfalle (fertig.js, cookie-consent.js) rufen preventDefault – dann nichts tun.
+const Dialogfalle = {
+  init() {
+    const sichtbar = el => !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length) && getComputedStyle(el).visibility !== 'hidden';
+    const oben = () => {
+      const d = Array.prototype.filter.call(document.querySelectorAll('[aria-modal="true"]'), el => sichtbar(el) && !el.closest('[inert],[aria-hidden="true"]'));
+      return d[d.length - 1] || null;
+    };
+    const ziele = d => Array.prototype.filter.call(d.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]):not([type=hidden]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"]),video[controls],summary'),
+      el => sichtbar(el) && !el.closest('[inert]'));
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Tab' || e.defaultPrevented) return;
+      const d = oben(); if (!d) return;
+      const f = ziele(d);
+      if (!f.length) { e.preventDefault(); return; }
+      const i = f.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && (i === -1 || i === f.length - 1)) { e.preventDefault(); f[0].focus(); }
+    });
+    document.addEventListener('focusin', e => {
+      const d = oben(); if (!d || d.contains(e.target)) return;
+      const f = ziele(d); if (f[0]) f[0].focus();
+    });
+  }
+};
+
+// Laufband (kinetic-marquee): Knopf zum Anhalten (2.2.2 – Bewegung länger als 5 Sekunden).
+// Das Laufband selbst ist aria-hidden; der Knopf steht deshalb daneben (eigenes Element mit Höhe 0, kein Layout-Sprung).
+const Laufband = {
+  init() {
+    const PAUSE = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><rect x="2" y="1" width="3" height="10" rx="1"/><rect x="7" y="1" width="3" height="10" rx="1"/></svg>';
+    const PLAY = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 1.5v9l7.5-4.5z"/></svg>';
+    document.querySelectorAll('.kinetic-marquee-wrap').forEach(w => {
+      if (w.nextElementSibling && w.nextElementSibling.classList.contains('mq-ctl')) return;
+      const ctl = document.createElement('div'); ctl.className = 'mq-ctl';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'mq-pause';
+      const stand = aus => { w.classList.toggle('mq-aus', aus); b.setAttribute('aria-pressed', String(aus)); b.setAttribute('aria-label', aus ? 'Laufband fortsetzen' : 'Laufband anhalten'); b.innerHTML = aus ? PLAY : PAUSE; };
+      stand(false);
+      b.addEventListener('click', () => stand(!w.classList.contains('mq-aus')));
+      ctl.appendChild(b); w.insertAdjacentElement('afterend', ctl);
+    });
+  }
+};
+
+// Karten- und Bilderstrecken mit Einrasten (Startseite/NRW mobil, Referenzen): Bekommt ein Link in einer nur
+// angeschnittenen Karte den Tastaturfokus, die Strecke bis zu dieser Karte weiterschieben (2.4.11).
+// Ohne das rastet die Strecke auf die vorige Karte zurück und der fokussierte Link liegt außerhalb des Bildes.
+const Strecken = {
+  init() {
+    document.addEventListener('focusin', e => {
+      const t = e.target.closest && e.target.closest('.svc-grid-3.svc-7, .sl-track');
+      if (!t || t.scrollWidth <= t.clientWidth + 1) return;
+      requestAnimationFrame(() => {
+        const tr = t.getBoundingClientRect(), r = e.target.getBoundingClientRect();
+        if (r.left >= tr.left - 1 && r.right <= tr.right + 1) return;   // ganz sichtbar
+        let karte = e.target; while (karte.parentElement && karte.parentElement !== t) karte = karte.parentElement;
+        const kr = karte.getBoundingClientRect();
+        t.scrollBy({ left: kr.left - tr.left - (parseFloat(getComputedStyle(t).paddingLeft) || 0), behavior: 'auto' });
+      });
+    });
+  }
+};
+
+// Endlos laufende Videos (Werbevideos starten beim Sichtbarwerden): immer mit Bedienelementen,
+// damit man sie anhalten kann (2.2.2). Start und Pause beim Scrollen bleiben unverändert.
+const VideoPause = {
+  init() { document.querySelectorAll('video[loop]:not([controls])').forEach(v => { v.controls = true; }); }
+};
+
+
+// ═══════════════════════════════════════════════════════════
 // INIT ALL MODULES
 // ═══════════════════════════════════════════════════════════
 // Zeitstempel für den Bot-Schutz des eigenen Formular-Handlers
@@ -389,9 +345,12 @@ function initAll() {
   Reveal.init();
   StickyCta.init();
   FAQ.init();
-  MasarForm.init();
-  MasarPrice.init();
   BeforeAfterSlider.init();
+  Untermenue.init();
+  Dialogfalle.init();
+  Laufband.init();
+  Strecken.init();
+  VideoPause.init();
 }
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initAll);
@@ -399,6 +358,3 @@ if (document.readyState === 'loading') {
   initAll();
 }
 
-// Export for use in HTML
-window.MasarForm  = MasarForm;
-window.MasarPrice = MasarPrice;

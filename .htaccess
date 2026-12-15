@@ -58,9 +58,17 @@ ServerSignature Off
   RewriteRule ^\.env$              - [F,L]
   RewriteRule ^\.git(/|$)          - [F,L]
   RewriteRule ^composer\.(json|lock)$ - [F,L]
-  # Werkzeuge und Notizen (nur im Repository, nicht für Besucher)
-  RewriteRule ^(tools|docs)(/|$)   - [F,L]
+  # Werkzeuge, Notizen, Tests und GitHub-Prüfungen (nur im Repository, nicht für Besucher)
+  RewriteRule ^(tools|docs|tests|\.github)(/|$) - [F,L]
+  # preise.md ist die maschinenlesbare Preisliste (verlinkt in index.html, leistungen.html, ueber-uns.html, llms.txt) – ausliefern, alle anderen .md bleiben gesperrt
+  RewriteCond %{REQUEST_URI} !^/preise\.md$
   RewriteRule \.(md|py|mjs)$       - [F,L]
+  # Stillgelegter Altbestand „Print Shop“ (14.12.2026): mail.php war ein offenes Mail-Relay; api/ und uploads/print-files/ werden nicht benutzt
+  RewriteRule ^mail\.php$         - [F,L]
+  RewriteRule ^api(/|$)            - [F,L]
+  RewriteRule ^uploads/print-files(/|$) - [F,L]
+  # Zugangsdaten (liegen nur auf dem Server) und die Vorlage nie direkt aufrufbar
+  RewriteRule ^kontakt-config(\.sample)?\.php$ - [F,L]
 
   # Block common attack probes (WordPress, phpMyAdmin, shell uploads, scanners)
   RewriteRule ^wp-admin(/|$)       - [F,L]
@@ -232,6 +240,12 @@ AddDefaultCharset UTF-8
   php_value post_max_size 55M
   php_value max_execution_time 60
   php_value max_input_time 60
+</IfModule>
+# LiteSpeed (Hostinger): Fehlermeldungen nie im Browser anzeigen. Die PHP-Endpunkte setzen das zusätzlich selbst
+# (inc/schutz.php). Bitte im hPanel unter den PHP-Einstellungen prüfen, dass display_errors aus ist.
+<IfModule LiteSpeed>
+  php_flag display_errors Off
+  php_flag log_errors On
 </IfModule>
 
 # ─── CUSTOM ERROR PAGES ────────────────────────────────────────

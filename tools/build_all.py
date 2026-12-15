@@ -2,7 +2,8 @@
 
   python3 tools/build_all.py                 alles (Generatoren + Nachbearbeitung) im Repository
   python3 tools/build_all.py --dry           alles in einer temporären Kopie – zeigt nur, welche Dateien sich ändern würden
-  python3 tools/build_all.py --check         wie --dry, danach ein zweiter Lauf: Fehler (Exit 1), wenn er noch etwas ändert
+  python3 tools/build_all.py --check         wie --dry, danach ein zweiter Lauf: Fehler (Exit 1), wenn er noch etwas ändert;
+                                             zuletzt die Prüfer tools/checks/alle.py (Preise, Aussagen, JSON-LD, KI-Dateien) auf der Kopie
   python3 tools/build_all.py --only post     nur die Nachbearbeitung (Gruppen: gen, post; oder Schritte, mit Komma)
   python3 tools/build_all.py --only a11y,marke,umbruch
   python3 tools/build_all.py --skip ki_artikel
@@ -31,6 +32,8 @@ SCHRITTE = [
     ('ki_pages', 'gen', 'folien/ki_pages.py', 'KI für Arztpraxen / Pflegedienste'),
     ('textil', 'gen', 'folien/textil_page.py', 'textildruck-berlin.html'),
     ('store_eroeffnung', 'gen', 'folien/store_eroeffnung_page.py', 'schaufensterfolie-store-eroeffnung.html (aus der Saisonseite)'),
+    ('projekt_hamburg', 'gen', 'folien/projekt_hamburg_page.py', 'projekt-schaufensterfolie-hamburg.html (Projektseite, aus der Store-Seite)'),
+    ('filialisten', 'gen', 'folien/filialisten_page.py', 'werbeprojekte-filialisten.html (B2B-Seite Filialisten und Marken, aus der Store-Seite)'),
     ('gastro', 'gen', 'branchen/gastro_page.py', 'werbung-gastronomie-berlin.html (Branchenseite)'),
     ('genehmigung', 'gen', 'folien/genehmigung_page.py', 'genehmigungs-check.html (kostenloses Werkzeug)'),
     ('konfigurator', 'gen', 'folien/konfigurator_page.py', 'leuchtbuchstaben-konfigurator.html (kostenloses Werkzeug)'),
@@ -45,6 +48,7 @@ SCHRITTE = [
     ('stadt_lokal', 'post', 'seo/stadt_lokal.py', 'Abschnitt „Vor Ort in <Stadt>“'),
     ('wissen_abschnitte', 'post', 'seo/wissen_abschnitte.py', 'Belegte Wissens-Abschnitte vor den FAQ'),
     ('referenzen_slides', 'post', 'seo/referenzen_slides.py', 'Bilderstrecken auf referenzen.html'),
+    ('referenz_slideshow', 'post', 'seo/referenz_slideshow.py', 'Bildwechsel (Slideshow) im Kopf von referenzen.html'),
     ('referenzen_einbau', 'post', 'seo/referenzen_einbau.py', '„Aus unserer Arbeit“ auf Leistungsseiten'),
     ('hero_klar', 'post', 'seo/hero_klar.py', '„ab“-Preis + Zusagen im Seitenkopf'),
     ('snippets', 'post', 'seo/snippets.py', 'Titel und Beschreibung'),
@@ -54,15 +58,19 @@ SCHRITTE = [
     ('partnerwerkstatt', 'post', 'seo/partnerwerkstatt.py', 'Keine eigene Werkstatt behaupten (Partnerwerkstatt)'),
     ('partner_hinweis', 'post', 'seo/partner_hinweis.py', 'Offenlegung Partnerbetriebe'),
     ('werbevideo_einbau', 'post', 'seo/werbevideo_einbau.py', 'Werbevideos auf Leuchtreklame-, Schaufenster- und Fahrzeugseite'),
+    ('video_poster', 'post', 'seo/video_poster.py', 'Video-Vorschaubilder erst bei Annäherung laden (poster → data-poster)'),
     ('ratgeber_hinweise', 'post', 'seo/ratgeber_hinweise.py', 'Hinweise auf Ratgeber der Marktrecherche'),
     ('druckcheck_links', 'post', 'seo/druckcheck_links.py', 'Hinweise auf Druckdaten-Check und Konfigurator'),
     ('brutto', 'post', 'seo/brutto.py', 'Bruttopreis neben jeden Netto-Preis (PAngV)'),
     ('schrift_fallback', 'post', 'seo/schrift_fallback.py', 'Ausweichschrift mit angepassten Maßen (CLS)'),
+    ('navigation', 'post', 'seo/navigation.py', 'Navigation 2027: Leistungen, Regionen (mit Hamburg), Filialisten & Marken, Referenzen, Beratung (Freigabe nötig)'),
     ('a11y', 'post', 'seo/a11y.py', 'Barrierefreiheit (main, Landmarks, Überschriften)'),
     ('marke', 'post', 'seo/marke.py', 'Farben nach Markenleitfaden + Claim'),
     ('umbruch', 'post', 'seo/umbruch.py', 'Ohne Brotkrumen-Leiste und Silbentrennung'),
+    ('a11y_2027', 'post', 'seo/a11y_2027.py', 'Barrierefreiheit 2027 (Fokus, Sticky-Leiste, Kontraste, Bewegung, Skript-Versionen)'),
     ('vorschau', 'post', 'seo/vorschau.py', 'Vorschau-Rechte: volle Auszüge und große Bilder in Suche und KI-Antworten'),
     ('entitaet', 'post', 'seo/entitaet.py', 'Firmenangaben im JSON-LD widerspruchsfrei (eine @id, ein Datensatz)'),
+    ('videos_ld', 'post', 'seo/videos_ld.py', 'VideoObject für Projekt- und Erklärvideos (nur mit Vorschaubild)'),
     ('sitemap_lastmod', 'post', 'seo/sitemap_lastmod.py', 'lastmod nur bei geändertem Haupttext'),
     ('datemod_sync', 'post', 'seo/datemod_sync.py', 'JSON-LD dateModified = sitemap lastmod'),
     ('ki_dateien', 'post', 'seo/ki_dateien.py', 'preise.md, llms-full.txt und Verweise im <head> (für KI-Assistenten)'),
@@ -255,6 +263,14 @@ def main():
             liste(aend2)
             return 1
         print(farbe('Idempotent: der zweite Lauf ändert nichts.', '32;1'))
+        # Prüfer auf dem Ergebnis des Laufs (Preise gegen tools/preise/preisliste.json, Aussagen, JSON-LD, KI-Dateien)
+        pruefer = os.path.join(site, 'tools', 'checks', 'alle.py')
+        if os.path.exists(pruefer):
+            r = subprocess.run([sys.executable, pruefer, '--kurz'], cwd=site, env=dict(os.environ, MASAR_ROOT=site, PYTHONDONTWRITEBYTECODE='1'))
+            if r.returncode:
+                print(farbe('Prüfer melden Fehler (tools/checks/alle.py).', '31;1'))
+                return 1
+            print(farbe('Prüfer ohne Fehler (tools/checks/alle.py).', '32;1'))
         return 0
     finally:
         if a.keep: print('Kopie behalten:', site)

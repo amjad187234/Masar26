@@ -2,6 +2,13 @@
 // ═══ MASAR PRINT SHOP — ADMIN LOGIN ═══
 declare(strict_types=1);
 
+// ─── Stillgelegt (14.12.2026) ─────────────────────────────────────────────
+// Alter „Print Shop“-Admin, wird nicht benutzt (Sperre nur je Sitzung, öffentlicher Benutzername).
+// Die Anfragen-Übersicht des Inhabers ist /admin/anfragen.php. Zusätzlich sperrt admin/.htaccess die Datei.
+// Zum Reaktivieren (nur nach Prüfung): diese zwei Zeilen und die Sperre in admin/.htaccess entfernen.
+http_response_code(404);
+exit;
+
 header('X-Robots-Tag: noindex, nofollow');
 
 // Cookie params MUST be set before session_start()

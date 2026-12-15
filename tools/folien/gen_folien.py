@@ -210,9 +210,10 @@ def build_f(p):
           <div class="fg"><label for="fo-firma">Firma <span style="font-weight:400;color:var(--muted);">(falls gewerblich)</span></label><input type="text" id="fo-firma" name="firma" autocomplete="organization" placeholder="optional"></div>
         </div>
         <div class="form-grid">
-          <div class="fg"><label for="fo-email">E-Mail *</label><input type="email" id="fo-email" name="email" autocomplete="email" placeholder="info@beispiel.de" required></div>
-          <div class="fg"><label for="fo-telefon">Telefon / WhatsApp</label><input type="tel" id="fo-telefon" name="telefon" autocomplete="tel" placeholder="+49 ..."></div>
+          <div class="fg"><label for="fo-email">E-Mail</label><input type="email" id="fo-email" name="email" autocomplete="email" placeholder="info@beispiel.de" aria-describedby="fo-email-oder"></div>
+          <div class="fg"><label for="fo-telefon">Telefon / WhatsApp</label><input type="tel" id="fo-telefon" name="telefon" autocomplete="tel" placeholder="+49 ..." aria-describedby="fo-email-oder"></div>
         </div>
+        <p class="kontakt-oder" id="fo-email-oder">Telefon oder E-Mail – eines reicht.</p>
         <div class="form-grid">
           <div class="fg">
             <label for="fo-folie">{FL[0]}</label>
@@ -225,10 +226,7 @@ def build_f(p):
         </div>
         <div class="fg"><label for="fo-nachricht">{FL[1]}</label><textarea id="fo-nachricht" name="nachricht" placeholder="{esc(p['msg_ph'])}"></textarea></div>
         <div class="fg"><label for="fo-datei">{FL[2]}</label><input type="file" id="fo-datei" name="attachment" accept="image/*,.pdf" style="background:#fff;border:1px dashed var(--border);border-radius:8px;padding:11px 14px;color:var(--muted);font-family:'Barlow',sans-serif;font-size:14px;width:100%;cursor:pointer;"><p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:.45rem;">{FL[3]}</p></div>
-        <div class="consent-row">
-          <input type="checkbox" id="fo-consent" name="consent" required>
-          <label for="fo-consent">Ich habe die <a href="/datenschutz.html">Datenschutzerklärung</a> zur Kenntnis genommen und stimme der Verarbeitung meiner Daten zu (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO). *</label>
-        </div>
+        <p class="consent-note">Wir verarbeiten Ihre Angaben nur zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
         <button type="submit" class="submit-btn">✓ Anfrage senden – kostenlos &amp; unverbindlich</button>
         <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:.6rem;">Kein Spam. Ihre Daten werden vertraulich behandelt. Antwort innerhalb von 24 Stunden.</p>
       </form>
@@ -240,7 +238,7 @@ def build_f(p):
     if p.get('hero_mobile'):
         html_out = html_out.replace('</head>', '<style>@media(max-width:900px){.hero-visual{display:block!important;margin-top:1.8rem}.hero-visual .hero-shot{width:100%;max-width:340px;height:auto;margin:0 auto;display:block;transform:none}}</style>\n</head>', 1)
     if p['file'] == 'fensterfolie-berlin.html':
-        html_out = html_out.replace('</body>', '<script src="/assistent.js?v=14" defer></script>\n</body>', 1)
+        html_out = html_out.replace('</body>', '<script src="/assistent.js?v=16" defer></script>\n</body>', 1)
     html_out = re.sub(r'<(?:div|a) class="scta-txt"[^>]*>.*?</(?:div|a)>', f'<div class="scta-txt">{I["star"]}<span>{p["sticky"][0]}</span> – {p["sticky"][1]}</div>', html_out, count=1, flags=re.S)
     html_out = html_out.replace('<a href="tel:01785143918" class="scta-btn primary">', f'<a href="{w}" target="_blank" rel="noopener noreferrer" class="scta-btn primary">', 1)
     html_out = re.sub(r'(<a href="https://wa\.me/[^"]*" target="_blank" rel="noopener noreferrer" class="scta-btn primary">)<svg.*?</svg>0178 514 3918', lambda m: m.group(1) + I['wa'] + 'WhatsApp', html_out, count=1, flags=re.S)

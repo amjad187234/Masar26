@@ -3,6 +3,10 @@
 // Used by verify-payment.php and stripe-webhook.php.
 declare(strict_types=1);
 
+// Stillgelegt (14.12.2026): toter Code – verify-payment.php und stripe-webhook.php gibt es nicht.
+// Direkter Aufruf → 404; der Ordner api/ ist zusätzlich per .htaccess gesperrt.
+if (realpath((string) ($_SERVER['SCRIPT_FILENAME'] ?? '')) === __FILE__) { http_response_code(404); exit; }
+
 /**
  * Send order confirmation to customer + admin notification.
  * Returns true if emails were dispatched (does not guarantee delivery).

@@ -40,12 +40,12 @@ HERO = ('leuchtlogo-rund-burgereat-01', 1200, 1600,
 FOTOS = [
     ('menuetafel-imbiss-montiert-01', 720, 540,
      'Breite schwarze Menütafel mit Döner, Pasta, Pizza und Burger über der Theke eines Imbisses',
-     'BISSWERK: Menütafel über der Theke, fertig montiert'),
+     'Imbiss in Berlin: Menütafel über der Theke, fertig montiert'),
     ('imbisswagen-menuetafeln-01', 720, 540,
      'Gelber Imbisswagen mit großer schwarzer Menütafel, zwei Aufstellern und bedruckten Blenden',
-     'Grill Chicken: große Menütafel, Aufsteller und Blenden für den Imbisswagen'),
+     'Imbisswagen: große Menütafel, Aufsteller und Blenden'),
     ('leuchtlogo-rund-bside-burgereat-01', 540, 720,
-     'Zwei runde Leuchtausleger „The B-Side Events“ und „Burger Eat“ mit schwarzem Wandhalter und Kabel, an eine Wand gelehnt',
+     'Zwei runde Leuchtausleger (Eventlocation und „Burger Eat“) mit schwarzem Wandhalter und Kabel, an eine Wand gelehnt',
      'Zwei doppelseitige Ausleger mit Wandhalter, fertig zur Montage'),
     ('werkstatt-folie-aufziehen-menuetafel-01', 540, 720,
      'Bedruckte Menütafel mit Seifenwasser, eine Hand rakelt die Folie glatt',
@@ -114,7 +114,7 @@ FAQ = [
     ('Darf ich einen Kundenstopper vor die Tür stellen?',
      'Auf Ihrem eigenen Grundstück meist ja. Auf dem Gehweg ist ein Aufsteller in Berlin eine Sondernutzung (§ 11 Berliner Straßengesetz) und braucht in der Regel eine Erlaubnis vom Bezirksamt. Details stehen in unserem Ratgeber zum Kundenstopper.'),
     ('Können Sie unseren Imbisswagen oder Foodtruck gestalten?',
-     'Ja. Eine Teilbeschriftung mit Logo, Name und Kontakt beginnt ab 290 € netto, eine Vollfolierung rechnen wir nach Fahrzeug. Dazu gestalten und drucken wir Menütafel, Blenden und Aufsteller – so wie für den Imbisswagen von Grill Chicken.'),
+     'Ja. Eine Teilbeschriftung mit Logo, Name und Kontakt beginnt ab 290 € netto, eine Vollfolierung rechnen wir nach Fahrzeug. Dazu gestalten und drucken wir Menütafel, Blenden und Aufsteller – so wie für einen Imbisswagen in Berlin.'),
     ('Können Sie unsere Speisekarte als beleuchteten Leuchtkasten gestalten und montieren?',
      'Ja. Wir gestalten die Speisekarte mit Gerichten, Preisen und Fotos, lassen sie drucken und bringen sie in einen Leuchtkasten am Eingang – beleuchtete Anlagen bauen und montieren unsere eingetragenen Partnerbetriebe, Ihr Ansprechpartner bleiben wir. Ein Beispiel mit gestalteter Speisekarte, zwei Leuchtkästen und rundem Leuchtausleger steht auf der Seite Referenzen. Preise je nach Größe und Ausführung auf Anfrage.'),
     ('Ich habe schon einen Entwurf aus einem KI-Programm – können Sie den umsetzen?',
@@ -223,7 +223,7 @@ def inhalt():
       <div>
         <div class="hero-badge">{I["star"]}Für Restaurants, Imbisse &amp; Foodtrucks</div>
         <h1>Ihr Restaurant.<em>Von weitem gesehen.</em>An der Theke verstanden.</h1>
-        <p class="hero-sub">Gäste entscheiden in Sekunden, ob sie reinkommen. Leuchtlogo, Schaufenster, Menütafel und Preisaushang müssen deshalb von der Straße aus funktionieren. Wir gestalten, lassen fertigen und montieren – Leuchtbuchstaben ab 149 € je Buchstabe netto, Schaufensterbeschriftung ab 149 € netto.</p>
+        <p class="hero-sub">Gäste entscheiden in Sekunden, ob sie reinkommen. Leuchtlogo, Schaufenster, Menütafel und Preisaushang müssen deshalb von der Straße aus funktionieren. Wir gestalten und koordinieren Fertigung und Montage durch qualifizierte Partnerbetriebe – Leuchtbuchstaben ab 149 € je Buchstabe netto, Schaufensterbeschriftung ab 149 € netto.</p>
         <div class="hero-btns">
           <a href="#preise" class="btn btn-teal">Preise ansehen</a>
           <a href="{wa(WA_TEXT)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">{I["wa"]}WhatsApp schreiben</a>
@@ -308,9 +308,10 @@ def inhalt():
           <div class="fg"><label for="br-name">Ansprechpartner *</label><input type="text" id="br-name" name="name" autocomplete="name" placeholder="Vor- und Nachname" required></div>
         </div>
         <div class="form-grid">
-          <div class="fg"><label for="br-email">E-Mail *</label><input type="email" id="br-email" name="email" autocomplete="email" placeholder="info@beispiel.de" required></div>
-          <div class="fg"><label for="br-telefon">Telefon / WhatsApp</label><input type="tel" id="br-telefon" name="telefon" autocomplete="tel" placeholder="+49 ..."></div>
+          <div class="fg"><label for="br-email">E-Mail</label><input type="email" id="br-email" name="email" autocomplete="email" placeholder="info@beispiel.de" aria-describedby="br-email-oder"></div>
+          <div class="fg"><label for="br-telefon">Telefon / WhatsApp</label><input type="tel" id="br-telefon" name="telefon" autocomplete="tel" placeholder="+49 ..." aria-describedby="br-email-oder"></div>
         </div>
+        <p class="kontakt-oder" id="br-email-oder">Telefon oder E-Mail – eines reicht.</p>
         <div class="fg">
           <label for="br-thema">Worum geht es?</label>
           <select id="br-thema" name="thema">
@@ -319,10 +320,7 @@ def inhalt():
         </div>
         <div class="fg"><label for="br-nachricht">Ihr Anliegen</label><textarea id="br-nachricht" name="nachricht" placeholder="Zum Beispiel: Leuchtlogo über dem Eingang, neue Menütafel über der Theke mit 20 Gerichten, Öffnungszeiten auf die Tür."></textarea></div>
         <div class="fg"><label for="br-datei">Datei anhängen (optional)</label><input type="file" id="br-datei" name="attachment" accept="image/*,.pdf,.svg,.ai,.eps,.zip" style="background:#fff;border:1px dashed var(--border);border-radius:8px;padding:11px 14px;color:var(--muted);font-family:'Barlow','Barlow Fallback',sans-serif;font-size:14px;width:100%;cursor:pointer;"><p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:.45rem;">Optional. Ein Foto von Fassade, Theke oder Imbisswagen, Ihr Logo und Ihre aktuelle Karte helfen uns beim Angebot.</p></div>
-        <div class="consent-row">
-          <input type="checkbox" id="br-consent" name="consent" required>
-          <label for="br-consent">Ich habe die <a href="/datenschutz.html">Datenschutzerklärung</a> zur Kenntnis genommen und stimme der Verarbeitung meiner Daten zu (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO). *</label>
-        </div>
+        <p class="consent-note">Wir verarbeiten Ihre Angaben nur zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
         <button type="submit" class="submit-btn">✓ Anfrage senden – kostenlos &amp; unverbindlich</button>
         <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:.6rem;">Kein Spam. Ihre Daten werden vertraulich behandelt. Antwort innerhalb von 24 Stunden.</p>
       </form>

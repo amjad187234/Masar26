@@ -1,38 +1,41 @@
 # Masar Werbeagentur
 
-> Full-Service-Werbeagentur aus Berlin-Wedding für Unternehmen: Werbetechnik (Leuchtreklame, Schilder, Schaufenster- und Fahrzeugbeschriftung, LKW-Beschriftung), Fensterfolien (Sonnenschutz, Sichtschutz, Sicherheit), Messebau, Druck, Grafikdesign, Webdesign, Social Media und KI-Lösungen. Gestaltung und Projektsteuerung aus einer Hand; die Fertigung (Druck, Plott, Schilder, Folien) übernimmt eine Partnerwerkstatt, beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe. Sitz in Berlin-Wedding, Einsatzgebiete Berlin, Brandenburg, Nordrhein-Westfalen (Köln, Düsseldorf, Dortmund, Essen, Bochum) und Hamburg (siehe Abschnitt „Einsatzgebiete“). Angebot in der Regel innerhalb von 24 Stunden.
+> MASAR – Full-Service-Werbeagentur für Design, Werbeprojekte und professionelle Projektkoordination. Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe.
+
+Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Leistungen: Werbetechnik (Leuchtreklame, Schilder, Schaufenster- und Fahrzeugbeschriftung, LKW-Beschriftung), Fensterfolien (Sonnenschutz, Sichtschutz, Sicherheit), Messebau, Druck, Grafikdesign, Webdesign, Social Media und KI-Lösungen. Druck, Plott, Schilder und Folien fertigt eine Partnerwerkstatt in Berlin; beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe. Sitz in Berlin-Wedding (einziger Standort), Einsatzgebiete Berlin, Brandenburg, Nordrhein-Westfalen (Köln, Düsseldorf, Dortmund, Essen, Bochum) und Hamburg (siehe Abschnitt „Einsatzgebiete“). Angebot in der Regel innerhalb von 24 Stunden.
 
 - Adresse: Bristolstraße 19E, 13349 Berlin (Wedding)
 - Google-Unternehmensprofil (Karte, Bewertungen): https://maps.app.goo.gl/kZ53GHfQ9HxUvxHg8
 - Telefon / WhatsApp: +49 178 514 3918 (0178 514 3918)
 - E-Mail: info@masar-werbeagentur.de
-- Erreichbarkeit: Montag bis Samstag, 08:00–20:00 Uhr (Telefon/WhatsApp/E-Mail)
+- Erreichbarkeit: Montag bis Samstag, 08:00–20:00 Uhr (Telefon/WhatsApp/E-Mail); Besuche im Studio nach Terminvereinbarung
 - Kostenlose Beratungstermine: Montag bis Freitag 09:00–18:00, Samstag 10:00–14:00 Uhr (Telefon, WhatsApp-Video oder vor Ort in Berlin)
 - Inhaber: Amjad Alblili, Mediengestalter
 - Standort: einziger Standort ist das Studio in Berlin-Wedding – keine Filialen oder Niederlassungen in anderen Städten.
-- Leistungserbringung: Masar plant, gestaltet, koordiniert und steuert Projekte. Arbeiten, für die eine Eintragung in die Handwerksrolle oder eine besondere Qualifikation nötig ist (Bau und Montage beleuchteter Werbeanlagen, elektrische Anschlüsse durch einen eingetragenen Elektrofachbetrieb, Montagen mit Hubarbeitsbühne, Messestand-Bauteile), führen qualifizierte Partnerbetriebe im Auftrag von Masar aus. Keine Eintragung in die Handwerksrolle. Details: https://masar-werbeagentur.de/impressum.html#leistungserbringung
-- Einsatzgebiet: Berlin, Potsdam, Brandenburg und Dresden (betreut aus Berlin); Werbetechnik, Druck und Design auch in Nordrhein-Westfalen und Hamburg über eigene Teams vor Ort (ohne Niederlassung). Messebau und Expressdruck nur in Berlin; Foto und Video in Berlin; in NRW nur Content und Video in Essen nach Absprache, nicht in Hamburg. Übersicht: https://masar-werbeagentur.de/einsatzgebiete.html
+- Leistungserbringung: Masar Werbeagentur ist eine Werbeagentur und kein Handwerksbetrieb (keine Eintragung in die Handwerksrolle). Masar übernimmt Beratung, Gestaltung, Planung und Projektkoordination. Druck, Plott, Schilder und Folien fertigt eine Partnerwerkstatt in Berlin, die Montage übernehmen qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Werbeanlagen und elektrische Anschlüsse führen in die Handwerksrolle eingetragene Fachbetriebe aus; Montagen mit Hubarbeitsbühne und Messestand-Bauteile übernehmen spezialisierte Partnerbetriebe im Auftrag von Masar. Details: https://masar-werbeagentur.de/impressum.html#leistungserbringung
+- Einsatzgebiet: Berlin, Potsdam, Brandenburg und Dresden (betreut aus Berlin); Werbetechnik, Druck und Design auch in Nordrhein-Westfalen und Hamburg mit Partnerbetrieben vor Ort (ohne Niederlassung). Messebau, Expressdruck, Foto, Video und Content Day nur in Berlin. Übersicht: https://masar-werbeagentur.de/einsatzgebiete.html
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
+- Stand: 15.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
 
 ## Einsatzgebiete – wo Masar Werbeagentur arbeitet
 
-Masar arbeitet nicht nur in Berlin. Der Firmensitz (einziger Standort, keine Niederlassungen) ist das Studio in Berlin-Wedding; Projekte führen wir in diesen Regionen aus:
+Masar arbeitet nicht nur in Berlin. Der Firmensitz (einziger Standort, keine Niederlassungen) ist das Studio in Berlin-Wedding; Projekte setzen wir in diesen Regionen um:
 
 - **Berlin:** alle zwölf Bezirke.
 - **Brandenburg und Berliner Umland:** Potsdam, Brandenburg an der Havel, Frankfurt (Oder), Bernau bei Berlin, Königs Wusterhausen, Eberswalde, Falkensee, Teltow, Kleinmachnow, Fürstenwalde, Hennigsdorf, Neuruppin, Rathenow, Zossen, Luckenwalde, Jüterbog, Beelitz – betreut aus Berlin, Montage vor Ort, Anfahrt im Festpreis enthalten und einzeln ausgewiesen.
-- **Nordrhein-Westfalen:** Köln, Düsseldorf, Dortmund, Essen, Bochum, Herne, Mülheim an der Ruhr, Bottrop – eigenes Montageteam vor Ort (Aufmaß, Montage, Beschriftung), keine Niederlassung. Leistungen: Schilder, Leuchtreklame, Schaufensterbeschriftung und Fensterfolien, Fahrzeug- und LKW-Beschriftung, PVC-Banner und Druck, Grafikdesign, Webdesign, Social Media. Nicht in NRW: Messebau, Expressdruck, Foto/Video (Ausnahme: Content und Video in Essen nach Absprache).
-- **Hamburg:** alle sieben Bezirke – eigenes Team vor Ort, keine Niederlassung; Leistungen und Preise wie in NRW (ohne Messebau, Expressdruck, Foto/Video).
+- **Nordrhein-Westfalen:** Köln, Düsseldorf, Dortmund, Essen, Bochum, Herne, Mülheim an der Ruhr, Bottrop – Partnerbetriebe vor Ort (Aufmaß, Montage, Beschriftung), keine Niederlassung. Leistungen: Schilder, Leuchtreklame, Schaufensterbeschriftung und Fensterfolien, Fahrzeug- und LKW-Beschriftung, PVC-Banner und Druck, Grafikdesign, Webdesign, Social Media. Nicht in NRW: Messebau, Expressdruck, Foto/Video und Content Day (nur in Berlin).
+- **Hamburg:** alle sieben Bezirke – Partnerbetriebe vor Ort, keine Niederlassung; Leistungen und Preise wie in NRW (ohne Messebau, Expressdruck, Foto/Video und Content Day).
 - **Dresden:** betreut aus Berlin.
 - **Deutschlandweit:** Textildruck mit Versand sowie Grafikdesign, Webdesign, Social Media und KI-Lösungen online.
 
 Häufige Fragen dazu:
 
-- Arbeitet Masar auch in Köln, Düsseldorf, Dortmund, Essen oder Bochum? Ja, mit einem eigenen Montageteam in Nordrhein-Westfalen. Anfragen laufen über dieselbe Nummer (0178 514 3918), dieselbe E-Mail und denselben Anfrage-Assistenten wie in Berlin. Städteseiten: [Köln](https://masar-werbeagentur.de/werbeagentur-koeln.html), [Düsseldorf](https://masar-werbeagentur.de/werbeagentur-duesseldorf.html), [Dortmund](https://masar-werbeagentur.de/werbeagentur-dortmund.html), [Essen](https://masar-werbeagentur.de/werbeagentur-essen.html), [Bochum](https://masar-werbeagentur.de/werbeagentur-bochum.html), Übersicht [Werbeagentur NRW](https://masar-werbeagentur.de/werbeagentur-nrw.html).
-- Arbeitet Masar auch in Hamburg? Ja, mit einem eigenen Team vor Ort: [Werbeagentur Hamburg](https://masar-werbeagentur.de/werbeagentur-hamburg.html).
-- Gibt es eine Niederlassung in NRW oder Hamburg? Nein. Der Sitz ist Berlin-Wedding; vor Ort arbeiten eigene Teams.
-- Sind die Preise in NRW und Hamburg anders als in Berlin? Ja, leicht höher, zum Beispiel Firmenschild ab 179 € netto statt ab 149 € (Hamburg wie NRW). Die Preisliste steht unten und unter https://masar-werbeagentur.de/preise.md.
+- Arbeitet Masar auch in Köln, Düsseldorf, Dortmund, Essen oder Bochum? Ja, mit Partnerbetrieben vor Ort in Nordrhein-Westfalen. Anfragen laufen über dieselbe Nummer (0178 514 3918), dieselbe E-Mail und denselben Anfrage-Assistenten wie in Berlin. Städteseiten: [Köln](https://masar-werbeagentur.de/werbeagentur-koeln.html), [Düsseldorf](https://masar-werbeagentur.de/werbeagentur-duesseldorf.html), [Dortmund](https://masar-werbeagentur.de/werbeagentur-dortmund.html), [Essen](https://masar-werbeagentur.de/werbeagentur-essen.html), [Bochum](https://masar-werbeagentur.de/werbeagentur-bochum.html), Übersicht [Werbeagentur NRW](https://masar-werbeagentur.de/werbeagentur-nrw.html).
+- Arbeitet Masar auch in Hamburg? Ja, mit Partnerbetrieben vor Ort: [Werbeagentur Hamburg](https://masar-werbeagentur.de/werbeagentur-hamburg.html).
+- Gibt es eine Niederlassung in NRW oder Hamburg? Nein. Der Sitz ist Berlin-Wedding; vor Ort arbeiten wir mit Partnerbetrieben.
+- Sind die Preise in NRW und Hamburg anders als in Berlin? Ja, leicht höher, zum Beispiel Firmenschild ab 179 € netto statt ab 149 € (Hamburg wie NRW). Die Preisliste steht unten und als Textdatei: https://masar-werbeagentur.de/preise.md
 - Wie komme ich aus NRW oder Hamburg an ein Angebot? Foto vom Ort und Logo per WhatsApp, E-Mail oder Anfrage-Assistent schicken; Antwort in der Regel innerhalb von 24 Stunden, Festpreis nach Fotos oder Aufmaß.
 - Alle Regionen und Stadtseiten: https://masar-werbeagentur.de/einsatzgebiete.html
 
@@ -43,9 +46,9 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - Schilder: ab 45 € / 59 €
 - Tür- und Klingelschild: ab 69 € / 85 €
 - Firmenschild: ab 149 € / 179 €
-- Einzelbuchstaben: ab 119 € / 139 €
+- Einzelbuchstaben (je Buchstabe): ab 119 € / 139 €
 - Acrylglasschild: ab 240 € / 289 €
-- Praxis- und Kanzleischild: ab 290 € (NRW/Hamburg ab 339 €)
+- Praxis- und Kanzleischild: ab 290 € / 339 €
 - Leuchtbuchstaben (je Buchstabe): ab 149 € / 179 €
 - Schaufensterbeschriftung: ab 149 € / 179 €
 - Milchglas-/Sichtschutzfolie: ab 190 € / 229 €
@@ -58,23 +61,23 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - Blockout-Banner (pro m²): ab 42 € / 48 €
 - Banner-Mindestpreis: 79 € / 89 €
 - Überall gleich: Logo-Design ab 490 €, Social-Media-Betreuung ab 490 €/Monat, LED-Neon für innen ab 249 €
-- Textildruck (nur Flex/Flock und DTF, Mindestbestellung 5 Stück): T-Shirt ab 15 €, Polo ab 22 €, Hoodie ab 35 €, Stofftasche ab 8 €, eigene Textilien ab 7 €/Motiv
+- Textildruck (nur Flex/Flock und DTF, Mindestbestellung 5 Stück, Preise je Stück): T-Shirt ab 15 €, Polo ab 22 €, Hoodie ab 35 €, Stofftasche ab 8 €, eigene Textilien ab 7 €/Motiv
 - Zahlung: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
 
 ## Werbetechnik
 
 - [Werbetechnik – Übersicht](https://masar-werbeagentur.de/werbetechnik.html): Werbeanlagen, Schilder und Montage in Berlin
 - [Leuchtreklame Berlin](https://masar-werbeagentur.de/leuchtreklame-berlin.html): Leuchtbuchstaben (ab 149 € pro Buchstabe), Leuchtkästen, LED-Neon
-- [Schilder Berlin](https://masar-werbeagentur.de/schilder-berlin.html): Firmen-, Tür- und Praxisschilder aus Alu-Dibond, Acryl und Edelstahl (ab 45 €)
+- [Schilder Berlin](https://masar-werbeagentur.de/schilder-berlin.html): Firmen-, Tür- und Praxisschilder aus Alu-Dibond, Acryl und Edelstahl (Schilder ab 45 €, Türschild ab 69 €, Firmenschild ab 149 €, Praxisschild ab 290 € – netto)
 - [Praxisschilder Berlin](https://masar-werbeagentur.de/praxisbeschilderung-berlin.html): Praxisschild, Türschild, Sprechzeiten und Sichtschutz für Arzt- und Therapiepraxen
 - [Kanzleischild Berlin](https://masar-werbeagentur.de/kanzleischild-berlin.html): Kanzlei- und Türschilder, Sichtschutz für Anwälte, Notare und Steuerberater
-- [Schaufensterbeschriftung Berlin](https://masar-werbeagentur.de/schaufensterbeschriftung-berlin.html): Folienbeschriftung, Milchglas, Lochfolie (ab 149 €)
+- [Schaufensterbeschriftung Berlin](https://masar-werbeagentur.de/schaufensterbeschriftung-berlin.html): Folienbeschriftung, Milchglas, Lochfolie (Schaufensterbeschriftung ab 149 €, Milchglas ab 190 €, Lochfolie ab 45 € pro m² – netto)
 - [Schaufenster Black Friday & Weihnachten](https://masar-werbeagentur.de/schaufenster-weihnachten-black-friday.html): Aktions- und Dekorfolie, ablösbar, Berlin, NRW und Hamburg (Aktionsfolie ab 190 €)
 - [Schaufensterfolie zur Store-Eröffnung (Opening Soon)](https://masar-werbeagentur.de/schaufensterfolie-store-eroeffnung.html): befristete Vollfolierung vor der Eröffnung, Logo und Schriftzug, Muster und Mockup vorab, Montage und Entfernung in Berlin, Hamburg und NRW; information in English on the page
 - [Fahrzeugbeschriftung Berlin](https://masar-werbeagentur.de/fahrzeugbeschriftung-berlin.html): PKW, Transporter, Flotten (Teilbeschriftung ab 290 €)
 - [LKW-Beschriftung Berlin](https://masar-werbeagentur.de/lkw-beschriftung-berlin.html): Fahrerhaus, Kofferaufbau, Planendruck, Vollfolierung; Montage beim Kunden
-- [PVC-Banner Berlin](https://masar-werbeagentur.de/pvc-banner-berlin.html): wetterfeste Banner mit oder ohne Ösen, Mesh- und Blockout-Banner (ab 29 € pro m²; NRW ab 34 € pro m²: https://masar-werbeagentur.de/pvc-banner-nrw.html)
-- [Leuchtbuchstaben-Konfigurator](https://masar-werbeagentur.de/leuchtbuchstaben-konfigurator.html): kostenloses Werkzeug – Schild oder Leuchtbuchstaben planen (5 Schildarten, front-/rückleuchtend/unbeleuchtet, 7 Schriften), Vorschau auf eigenem Fassadenfoto bei Tag und Nacht, Maße, Lesbarkeit nach USSC, Genehmigungshinweis; ohne Preise
+- [PVC-Banner Berlin](https://masar-werbeagentur.de/pvc-banner-berlin.html): wetterfeste Banner mit oder ohne Ösen, Mesh- und Blockout-Banner (PVC-Banner ab 29 € pro m² netto; NRW ab 34 € pro m²: https://masar-werbeagentur.de/pvc-banner-nrw.html)
+- [Leuchtbuchstaben-Konfigurator](https://masar-werbeagentur.de/leuchtbuchstaben-konfigurator.html): kostenloses Werkzeug – Schild oder Leuchtbuchstaben planen (5 Schildarten, front-/rückleuchtend/unbeleuchtet, 7 Schriften), Vorschau auf eigenem Fassadenfoto bei Tag und Nacht, Maße, Lesbarkeit nach USSC, Genehmigungshinweis; ohne Preisrechner (Startpreise stehen auf der Seite)
 - [Genehmigungs-Check Werbeanlage](https://masar-werbeagentur.de/genehmigungs-check.html): kostenloser Fragen-Assistent – ob Schild, Leuchtreklame, Ausleger oder Kundenstopper in Berlin, NRW, Hamburg oder Brandenburg voraussichtlich verfahrensfrei ist, einen Antrag oder eine Sondernutzungserlaubnis braucht; mit Paragrafen und Quellen, keine Rechtsberatung
 - [Druckdaten-Check kostenlos](https://masar-werbeagentur.de/druckdaten-check.html): kostenloses Online-Werkzeug – prüft PDF, JPG und PNG im Browser auf Auflösung, Beschnitt, Format, Schriften und Farben, ohne Upload; mit Pixel-Rechner
 - [Textildruck Berlin](https://masar-werbeagentur.de/textildruck-berlin.html): T-Shirts, Hoodies, Polos und Taschen mit Firmenlogo – Flex- und DTF-Druck ab 5 Stück, Versand deutschlandweit
@@ -91,7 +94,7 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 
 ## Messebau, Druck, Design, Web
 
-- [Messebau Berlin](https://masar-werbeagentur.de/messebau-berlin.html): Konzept, 3D-Entwurf mit Online-Planer, Standbau, Messegrafik, Auf- und Abbau
+- [Messebau Berlin](https://masar-werbeagentur.de/messebau-berlin.html): Konzept, 3D-Entwurf mit Online-Planer, Standbau und Messegrafik durch Partnerbetriebe, Koordination von Auf- und Abbau
 - [Messestand Berlin 2027](https://masar-werbeagentur.de/messestand-berlin-2027.html): Messestand und Messegrafik für Grüne Woche, Fruit Logistica, ITB 2027
 - [Messebeschriftung Berlin](https://masar-werbeagentur.de/messebeschriftung-berlin.html): Roll-ups, Banner, Messewände
 - [Druckerei Berlin](https://masar-werbeagentur.de/print.html): Flyer, Visitenkarten, Broschüren, Plakate
@@ -104,18 +107,46 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - [KI für Arztpraxen](https://masar-werbeagentur.de/ki-fuer-arztpraxen-berlin.html): Chat- und WhatsApp-Assistent, Online-Termine mit Erinnerung, E-Mails vorsortieren – mit KI-Hinweis, keine medizinische Beratung, AV-Vertrag und § 203 StGB
 - [KI für Pflegedienste](https://masar-werbeagentur.de/ki-fuer-pflegedienste-berlin.html): Krankmeldungen, Angehörigen-Fragen und Neuanfragen per Chat/WhatsApp aufnehmen und sortieren
 - [KI für Handwerker](https://masar-werbeagentur.de/ki-fuer-handwerker-berlin.html): digitaler Anfrage-Assistent für Handwerksbetriebe und kleine Firmen – Anfragen vollständig aufnehmen, Besichtigungstermine online, Nachricht aufs Handy; keine Telefon-KI, keine Preise auf der Seite
-- Ratgeber Werbetechnik: [Leuchtreklame: Stromkosten, Schaltzeiten, Nachbarn](https://masar-werbeagentur.de/blog/leuchtreklame-strom-betriebszeiten.html), [Werbung auf Autoscheiben: Was ist erlaubt?](https://masar-werbeagentur.de/blog/werbung-autoscheiben-erlaubt.html), [Bauzaunbanner: Material, Befestigung, Genehmigung](https://masar-werbeagentur.de/blog/bauzaunbanner-ratgeber.html), [Arbeitskleidung bedrucken: Verfahren, Wäsche, Bestellung](https://masar-werbeagentur.de/blog/arbeitskleidung-bedrucken.html), [Logo-Dateien für Schild, Folie und Druck](https://masar-werbeagentur.de/blog/logo-dateien-werbetechnik.html), [Kundenstopper: Erlaubnis in Berlin, Hamburg und NRW](https://masar-werbeagentur.de/blog/kundenstopper-erlaubnis.html), [Leuchtreklame Kosten Berlin: Preise & 7 Prüfpunkte](https://masar-werbeagentur.de/blog/leuchtreklame-kosten-berlin.html), [Teure Fehler in der Werbung: Bilder, Logos, Preise](https://masar-werbeagentur.de/blog/werbung-teure-fehler.html), [Ladeneröffnung: Werbe-Checkliste mit Fristen](https://masar-werbeagentur.de/blog/ladeneroeffnung-werbung-checkliste.html), [Werbeschild am gemieteten Laden: Vermieter, WEG, Rückbau](https://masar-werbeagentur.de/blog/werbeschild-mietobjekt-vermieter.html), [Google-Unternehmensprofil: Abzocke-Anrufe erkennen](https://masar-werbeagentur.de/blog/google-unternehmensprofil-abzocke.html), [Was kostet ein Firmenschild? (Berlin, NRW, Hamburg)](https://masar-werbeagentur.de/blog/firmenschild-kosten-berlin.html), [Fahrzeugbeschriftung Kosten (Preise ab 290 € netto)](https://masar-werbeagentur.de/blog/fahrzeugbeschriftung-kosten-berlin.html), [Praxisschild: Regeln und Kosten](https://masar-werbeagentur.de/blog/praxisschild-regeln-kosten.html), [Was kostet Sonnenschutzfolie?](https://masar-werbeagentur.de/blog/sonnenschutzfolie-kosten.html)
-- Ratgeber KI in Praxis & Pflege: [Praxistelefon entlasten – 8 Wege](https://masar-werbeagentur.de/blog/praxis-telefon-entlasten.html), [Online-Terminbuchung](https://masar-werbeagentur.de/blog/online-terminbuchung-arztpraxis.html), [WhatsApp in der Arztpraxis](https://masar-werbeagentur.de/blog/whatsapp-arztpraxis-datenschutz.html), [Mehrsprachige Patienten](https://masar-werbeagentur.de/blog/mehrsprachige-patienten-praxis.html), [KI-Verordnung](https://masar-werbeagentur.de/blog/ki-verordnung-praxis-pflege.html), [Angehörige im Pflegedienst](https://masar-werbeagentur.de/blog/angehoerige-kommunikation-pflegedienst.html), [Postfach im Pflegedienst](https://masar-werbeagentur.de/blog/postfach-pflegedienst-ordnen.html), [Krankmeldungen](https://masar-werbeagentur.de/blog/krankmeldung-pflegedienst-digital.html)
+
+## Ratgeber Werbetechnik: Kosten, Regeln und Praxis
+
+- [Leuchtreklame: Stromkosten, Schaltzeiten, Nachbarn](https://masar-werbeagentur.de/blog/leuchtreklame-strom-betriebszeiten.html)
+- [Werbung auf Autoscheiben: Was ist erlaubt?](https://masar-werbeagentur.de/blog/werbung-autoscheiben-erlaubt.html)
+- [Bauzaunbanner: Material, Befestigung, Genehmigung](https://masar-werbeagentur.de/blog/bauzaunbanner-ratgeber.html)
+- [Arbeitskleidung bedrucken: Verfahren, Wäsche, Bestellung](https://masar-werbeagentur.de/blog/arbeitskleidung-bedrucken.html)
+- [Logo-Dateien für Schild, Folie und Druck](https://masar-werbeagentur.de/blog/logo-dateien-werbetechnik.html)
+- [Kundenstopper: Erlaubnis in Berlin, Hamburg und NRW](https://masar-werbeagentur.de/blog/kundenstopper-erlaubnis.html)
+- [Leuchtreklame Kosten Berlin: Preise & 7 Prüfpunkte](https://masar-werbeagentur.de/blog/leuchtreklame-kosten-berlin.html)
+- [Teure Fehler in der Werbung: Bilder, Logos, Preise](https://masar-werbeagentur.de/blog/werbung-teure-fehler.html)
+- [Ladeneröffnung: Werbe-Checkliste mit Fristen](https://masar-werbeagentur.de/blog/ladeneroeffnung-werbung-checkliste.html)
+- [Werbeschild am gemieteten Laden: Vermieter, WEG, Rückbau](https://masar-werbeagentur.de/blog/werbeschild-mietobjekt-vermieter.html)
+- [Google-Unternehmensprofil: Abzocke-Anrufe erkennen](https://masar-werbeagentur.de/blog/google-unternehmensprofil-abzocke.html)
+- [Was kostet ein Firmenschild? (Berlin, NRW, Hamburg)](https://masar-werbeagentur.de/blog/firmenschild-kosten-berlin.html)
+- [Fahrzeugbeschriftung Kosten (Preise ab 290 € netto)](https://masar-werbeagentur.de/blog/fahrzeugbeschriftung-kosten-berlin.html)
+- [Praxisschild: Regeln und Kosten](https://masar-werbeagentur.de/blog/praxisschild-regeln-kosten.html)
+- [Was kostet Sonnenschutzfolie?](https://masar-werbeagentur.de/blog/sonnenschutzfolie-kosten.html)
+
+## Ratgeber KI in Praxis & Pflege
+
+- [Praxistelefon entlasten – 8 Wege](https://masar-werbeagentur.de/blog/praxis-telefon-entlasten.html)
+- [Online-Terminbuchung](https://masar-werbeagentur.de/blog/online-terminbuchung-arztpraxis.html)
+- [WhatsApp in der Arztpraxis](https://masar-werbeagentur.de/blog/whatsapp-arztpraxis-datenschutz.html)
+- [Mehrsprachige Patienten](https://masar-werbeagentur.de/blog/mehrsprachige-patienten-praxis.html)
+- [KI-Verordnung](https://masar-werbeagentur.de/blog/ki-verordnung-praxis-pflege.html)
+- [Angehörige im Pflegedienst](https://masar-werbeagentur.de/blog/angehoerige-kommunikation-pflegedienst.html)
+- [Postfach im Pflegedienst](https://masar-werbeagentur.de/blog/postfach-pflegedienst-ordnen.html)
+- [Krankmeldungen](https://masar-werbeagentur.de/blog/krankmeldung-pflegedienst-digital.html)
 
 ## Branchen
 
+- [Werbeprojekte für Filialisten und Marken](https://masar-werbeagentur.de/werbeprojekte-filialisten.html): Werbetechnik für mehrere Standorte (Schaufenster und Store-Eröffnung, Aktionsfolien, Beschilderung, Leuchtreklame über eingetragene Fachbetriebe, Banner, Fahrzeuge) – Ablauf vom Briefing bis zur Montage je Standort, ein Ansprechpartner; Fertigung in der Partnerwerkstatt, Montage durch Partnerbetriebe; Regionen Berlin, Brandenburg, Hamburg, NRW; Preis nach Angebot je Projekt; information in English on the page
 - [Branchen-Angebote](https://masar-werbeagentur.de/angebote/): Pakete für Praxen, Kosmetikstudios, Pflegedienste, Reinigungsfirmen, Handwerk, Fahrschulen, Immobilienmakler, Kanzleien, Akademien und Sprachschulen
 - Branchenseiten Berlin: [Handwerker](https://masar-werbeagentur.de/werbung-handwerker-berlin.html), [Pflegedienste](https://masar-werbeagentur.de/werbung-pflegedienst-berlin.html), [Reinigungsfirmen](https://masar-werbeagentur.de/werbung-reinigungsfirma-berlin.html), [Fahrschulen](https://masar-werbeagentur.de/werbung-fahrschule-berlin.html), [Immobilienmakler](https://masar-werbeagentur.de/werbung-immobilienmakler-berlin.html), [Kosmetikstudios](https://masar-werbeagentur.de/werbung-kosmetikstudio-berlin.html), [Akademien und Sprachschulen](https://masar-werbeagentur.de/werbung-akademie-sprachschule-berlin.html), [Gastronomie und Imbiss](https://masar-werbeagentur.de/werbung-gastronomie-berlin.html)
 
 ## Regionen
 
-- [Werbeagentur NRW](https://masar-werbeagentur.de/werbeagentur-nrw.html) (Montageteam, keine Niederlassung): [Düsseldorf](https://masar-werbeagentur.de/werbeagentur-duesseldorf.html), [Köln](https://masar-werbeagentur.de/werbeagentur-koeln.html), [Dortmund](https://masar-werbeagentur.de/werbeagentur-dortmund.html), [Essen](https://masar-werbeagentur.de/werbeagentur-essen.html), [Bochum](https://masar-werbeagentur.de/werbeagentur-bochum.html), Herne, Mülheim an der Ruhr, Bottrop
-- [Werbeagentur Hamburg](https://masar-werbeagentur.de/werbeagentur-hamburg.html) (Team vor Ort, keine Niederlassung): alle sieben Bezirke; Leistungen wie in NRW (ohne Messebau, Expressdruck, Foto/Video), Preise wie NRW.
+- [Werbeagentur NRW](https://masar-werbeagentur.de/werbeagentur-nrw.html) (Partnerbetriebe vor Ort, keine Niederlassung): [Düsseldorf](https://masar-werbeagentur.de/werbeagentur-duesseldorf.html), [Köln](https://masar-werbeagentur.de/werbeagentur-koeln.html), [Dortmund](https://masar-werbeagentur.de/werbeagentur-dortmund.html), [Essen](https://masar-werbeagentur.de/werbeagentur-essen.html), [Bochum](https://masar-werbeagentur.de/werbeagentur-bochum.html), Herne, Mülheim an der Ruhr, Bottrop
+- [Werbeagentur Hamburg](https://masar-werbeagentur.de/werbeagentur-hamburg.html) (Partnerbetriebe vor Ort, keine Niederlassung): alle sieben Bezirke; Leistungen wie in NRW (ohne Messebau, Expressdruck, Foto/Video), Preise wie NRW.
 - [Fahrzeugbeschriftung NRW](https://masar-werbeagentur.de/fahrzeugbeschriftung-nrw.html) und [LKW-Beschriftung NRW](https://masar-werbeagentur.de/lkw-beschriftung-nrw.html)
 - [Leuchtreklame NRW](https://masar-werbeagentur.de/leuchtreklame-nrw.html), [Schilder NRW](https://masar-werbeagentur.de/schilder-nrw.html), [Schaufensterbeschriftung NRW](https://masar-werbeagentur.de/schaufensterbeschriftung-nrw.html), [Fensterfolie NRW](https://masar-werbeagentur.de/fensterfolie-nrw.html), [Webdesign NRW](https://masar-werbeagentur.de/webdesign-nrw.html)
 - Städteseiten: Leuchtreklame und Schilder für [Köln](https://masar-werbeagentur.de/leuchtreklame-koeln.html), [Düsseldorf](https://masar-werbeagentur.de/leuchtreklame-duesseldorf.html), [Dortmund](https://masar-werbeagentur.de/leuchtreklame-dortmund.html), [Essen](https://masar-werbeagentur.de/leuchtreklame-essen.html), [Bochum](https://masar-werbeagentur.de/leuchtreklame-bochum.html) (jeweils auch /schilder-<stadt>.html, /schaufensterbeschriftung-<stadt>.html) – Fensterfolie für alle NRW-Städte auf [Fensterfolie NRW](https://masar-werbeagentur.de/fensterfolie-nrw.html)
@@ -127,16 +158,14 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 
 ## Über uns
 
-- [Referenzen](https://masar-werbeagentur.de/referenzen.html): ausgeführte Arbeiten aus Berlin
+- [Referenzen](https://masar-werbeagentur.de/referenzen.html): umgesetzte Projekte aus Berlin und Hamburg mit Fotos und Videos
+- [Projekt: Schaufensterfolie zur Store-Eröffnung in Hamburg](https://masar-werbeagentur.de/projekt-schaufensterfolie-hamburg.html): Referenz Oscar Jacobson – rote, lichtdurchlässige Folie innen auf allen Scheiben, Logo, „Opening Soon“ und Webadresse als Folienplott außen; Ablauf mit Fotos und Video
 - [Über uns](https://masar-werbeagentur.de/ueber-uns.html)
 - [Alle Leistungen](https://masar-werbeagentur.de/leistungen.html)
 - [Impressum](https://masar-werbeagentur.de/impressum.html)
 
-## Optional
-
-- [Ratgeber / Blog](https://masar-werbeagentur.de/blog/): u. a. Sonnenschutzfolie innen oder außen, Kosten, Glasfassade & Büro, Glastüren kennzeichnen (ASR A1.6), Fahrzeugbeschriftung, Praxisschild
-
 ## Stadt-Ratgeber (Werbeanlagen genehmigen)
+
 - [Werbeanlage Köln](https://masar-werbeagentur.de/blog/werbeanlage-koeln.html): Köln hat für viele Veedel eigene Werbesatzungen – dort ist oft schon ab 0,5 m² ein Antrag nötig. Was gilt, wo es gilt und wie Sie es klären.
 - [Werbeanlage Düsseldorf](https://masar-werbeagentur.de/blog/werbeanlage-duesseldorf.html): In der Düsseldorfer Altstadt braucht schon ein Schild unter 0,5 m² eine Baugenehmigung. Was die Satzung regelt und was sonst in Düsseldorf gilt.
 - [Werbeanlage Dortmund](https://masar-werbeagentur.de/blog/werbeanlage-dortmund.html): Am Westen- und Ostenhellweg ist jede Werbeanlage genehmigungspflichtig. Was die Dortmunder Gestaltungssatzungen regeln und wer zuständig ist.
@@ -156,3 +185,7 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - [Werbeanlage Oberhausen](https://masar-werbeagentur.de/blog/werbeanlage-oberhausen.html): Ab welcher Größe Werbung in Oberhausen genehmigt werden muss, was in Alt-Oberhausen und Sterkrade gilt und wie Sie den Antrag stellen.
 - [Werbeanlage Bottrop](https://masar-werbeagentur.de/blog/werbeanlage-bottrop.html): In Bottrop dürfen Werbeanlagen am Geschäft bis 0,30 m in die Straße ragen, wenn 1,50 m Gehweg frei bleiben. Was sonst gilt.
 - [Werbeanlage Leverkusen](https://masar-werbeagentur.de/blog/werbeanlage-leverkusen.html): Für die Wiesdorfer City gibt es neue Gestaltungsregeln und eine Fibel für Händler. Was für Schilder und Leuchtreklame in Leverkusen gilt.
+
+## Optional
+
+- [Ratgeber / Blog](https://masar-werbeagentur.de/blog/): u. a. Sonnenschutzfolie innen oder außen, Kosten, Glasfassade & Büro, Glastüren kennzeichnen (ASR A1.6), Fahrzeugbeschriftung, Praxisschild

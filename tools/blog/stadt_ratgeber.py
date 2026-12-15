@@ -180,7 +180,7 @@ STAEDTE = [
          'Denkmal? Frühzeitig abstimmen – das verhindert Umplanungen.'],
   faq=[('Gibt es in Potsdam eine Werbesatzung?', 'Ja, für den Teilbereich Innenstadt. Die 2. Änderung wurde am 5. Dezember 2025 beschlossen.'),
        ('Was ist das Ziel der Satzung?', 'Die gestalterischen Qualitäten der Straßen und Plätze zu sichern – mit dem Grundprinzip der Zurückhaltung.'),
-       ('Kommen Sie für Potsdam vor Ort?', 'Ja. Potsdam betreuen wir aus Berlin – mit Aufmaß und Montage vor Ort.')],
+       ('Kommen Sie für Potsdam vor Ort?', 'Ja. Potsdam betreuen wir aus Berlin; Aufmaß und Montage vor Ort übernehmen qualifizierte Partnerbetriebe.')],
   quellen=[('Landeshauptstadt Potsdam – Werbesatzung Teilbereich Innenstadt', 'https://www.potsdam.de/de/werbesatzung-teilbereich-innenstadt'),
            ('Landeshauptstadt Potsdam – Satzungen aus dem Bau- und Planungsbereich', 'https://www.potsdam.de/de/satzungen-aus-dem-bau-und-planungsbereich'),
            ('Landeshauptstadt Potsdam – Werbeanlagen, Antrag auf Errichtung', 'https://vv.potsdam.de/vv/produkte/173010100000009433.php')]),
@@ -356,7 +356,7 @@ STAEDTE += [
          'Für Wanne den Stand der Neufassung im Blick behalten.'],
   faq=[('Gibt es in Herne Gestaltungssatzungen?', 'Ja, für die Innenstädte Herne-Mitte und Wanne, jeweils vom 26. Oktober 2021.'),
        ('Ist Blinkwerbung erlaubt?', 'Nein, animierte, bewegliche und veränderliche Werbung ist in den Satzungsgebieten nicht zulässig.'),
-       ('Kommen Sie für Herne vor Ort?', 'Ja, unser Team in NRW übernimmt Aufmaß und Montage.')],
+       ('Kommen Sie für Herne vor Ort?', 'Ja, Aufmaß und Montage übernehmen unsere Partnerbetriebe in NRW.')],
   quellen=[('Herne – Gestaltungssatzung Innenstadt Herne-Mitte (PDF)', 'https://www.herne.de/PDF/Ortsrecht/6-Bauverwaltung/6_11.pdf'),
            ('Herne – Gestaltungssatzung Innenstadt Wanne (PDF)', 'https://www.herne.de/PDF/Ortsrecht/6-Bauverwaltung/6_08.pdf'),
            ('Herne – Beteiligung zur neuen Gestaltungssatzung Wanne', 'https://www.herne.de/Meldungen/News-Detailansicht_294209.html')]),
@@ -419,7 +419,7 @@ STAEDTE += [
          'Siedlung mit Gestaltungssatzung? Auch kleine Schilder abstimmen.'],
   faq=[('Wie weit darf mein Schild in Bottrop in den Gehweg ragen?', 'Ohne Erlaubnis bis 0,30 m, wenn mindestens 1,50 m Gehweg frei bleiben.'),
        ('Gibt es eine Werbesatzung für die Innenstadt?', 'Eine eigenständige haben wir nicht gefunden; für den Bebauungsplan „Trapez“ sind gestalterische Vorgaben vorgesehen.'),
-       ('Kommen Sie für Bottrop vor Ort?', 'Ja, unser Team in NRW übernimmt Aufmaß und Montage.')],
+       ('Kommen Sie für Bottrop vor Ort?', 'Ja, Aufmaß und Montage übernehmen unsere Partnerbetriebe in NRW.')],
   quellen=[('Stadt Bottrop – Straßenbenutzungs-Satzung', 'https://www.bottrop.de/rathaus/ortsrecht/ordnung/Strassenbenutzungs-Satzung-2019.php'),
            ('Stadt Bottrop – Bebauungsplan „Trapez“ (PDF)', 'https://www.o-sp.de/download/bottrop/142851'),
            ('Stadt Bottrop – Satzung „Kleiststraße“', 'https://www.bottrop.de/rathaus/bekanntmachungen/2020/2020-032.php')]),
@@ -461,7 +461,7 @@ def artikel(c):
     c = dict(c, title=f"Werbeanlage {c['stadt'].replace(' an der Ruhr', '')}: Satzung, Genehmigung & Kosten")
     s = c['stadt']; url = f"https://masar-werbeagentur.de/blog/werbeanlage-{c['slug']}.html"
     nrw = c['region'] == 'nrw'; preise = BER_PREISE if c['region'] == 'berlin' else NRW_PREISE
-    team = {'nrw': 'unser Team in NRW', 'hamburg': 'unser Team in Hamburg', 'berlin': 'unser Team aus Berlin'}[c['region']]
+    team = {'nrw': 'unsere Partnerbetriebe in NRW', 'hamburg': 'unsere Partnerbetriebe in Hamburg', 'berlin': 'unsere Partnerbetriebe, koordiniert aus Berlin'}[c['region']]
     recht = NRW_RECHT.format(stadt=s) if nrw else ''
     geb = NRW_GEB if nrw else 'Die Gebühr für die Baugenehmigung richtet sich nach der jeweiligen Gebührenordnung; wir nennen sie Ihnen vorab mit dem Angebot.'
     wa = f"https://wa.me/{WA}?text=" + re.sub(' ', '%20', f'Hallo, ich plane eine Werbeanlage in {s}.')
@@ -529,7 +529,7 @@ def artikel(c):
 
     <div class="article-cta">
       <h3>Werbeanlage in {e(s)} planen?</h3>
-      <p>Wir prüfen Ihren Standort, gestalten passend zu den örtlichen Regeln und montieren vor Ort. Antwort innerhalb von 24 Stunden.</p>
+      <p>Wir prüfen Ihren Standort, gestalten passend zu den örtlichen Regeln und koordinieren die Montage vor Ort. Antwort innerhalb von 24 Stunden.</p>
       <div class="btns">
         <a href="{c['seite']}" class="btn-teal">Werbeagentur für {e(s)} →</a>
         <a href="{wa}" target="_blank" rel="noopener noreferrer" class="btn-wa">{I['wa']} WhatsApp</a>

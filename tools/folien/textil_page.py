@@ -7,11 +7,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, 'gen_folien.py'), encoding='utf-8').read()
 exec(src[:src.index("\nif __name__")])
 
-PREISE = [  # Produkt, Ausführung, Preis (netto, ab, inkl. Textil in Standardqualität, ein Motiv)
-    ['T-Shirt mit Logo', 'Flex oder DTF, Brust oder Rücken', 'ab 15&nbsp;€'],
-    ['Poloshirt mit Logo', 'Flex oder DTF, Brust oder Rücken', 'ab 22&nbsp;€'],
-    ['Hoodie mit Logo', 'Flex oder DTF, Brust und/oder Rücken', 'ab 35&nbsp;€'],
-    ['Stofftasche', 'bedruckt, ein Motiv', 'ab 8&nbsp;€'],
+PREISE = [  # Produkt, Ausführung, Preis (netto, ab, je Stück bzw. je Motiv – P-14; inkl. Textil in Standardqualität, ein Motiv)
+    ['T-Shirt mit Logo', 'Flex oder DTF, Brust oder Rücken', 'ab 15&nbsp;€ je Stück'],
+    ['Poloshirt mit Logo', 'Flex oder DTF, Brust oder Rücken', 'ab 22&nbsp;€ je Stück'],
+    ['Hoodie mit Logo', 'Flex oder DTF, Brust und/oder Rücken', 'ab 35&nbsp;€ je Stück'],
+    ['Stofftasche', 'bedruckt, ein Motiv', 'ab 8&nbsp;€ je Stück'],
     ['Ihre eigenen Textilien', 'bedrucken, je Motiv', 'ab 7&nbsp;€'],
 ]
 
@@ -22,7 +22,7 @@ P = dict(file='textildruck-berlin.html', crumb='Textildruck', img='textildruck',
  desc='Textildruck in Berlin für Firmen: T-Shirts, Hoodies, Polos und Taschen mit Ihrem Logo – Flex- und DTF-Druck ab 5 Stück, Gestaltung inklusive, Versand in ganz Deutschland.',
  service_type='Textildruck', schema_name='Textildruck in Berlin',
  badge='Textildruck · Berlin', h1='Textildruck <em>Berlin</em>',
- sub='Ihr Logo wirbt jeden Tag für Sie – auf dem Shirt im Laden, dem Hoodie im Team und der Tasche beim Kunden. Wir bedrucken Firmenkleidung mit Flex oder DTF – schon ab 5 Stück –, gestalten das Motiv auf Wunsch mit und schicken die fertigen Teile in ganz Deutschland zu Ihnen.',
+ sub='Ihr Logo wirbt jeden Tag für Sie – auf dem Shirt im Laden, dem Hoodie im Team und der Tasche beim Kunden. Wir lassen Firmenkleidung mit Flex oder DTF bedrucken – schon ab 5 Stück –, gestalten das Motiv auf Wunsch mit und schicken die fertigen Teile in ganz Deutschland zu Ihnen.',
  trust='Flex · DTF · ab 5 Stück · Firmenkleidung · Teamwear · Merch',
  usp=['Flex & DTF ab 5 Stück', 'Gestaltung inklusive', 'Versand deutschlandweit', 'Angebot in 24 h'],
  wa='Hallo, ich interessiere mich für Textildruck mit unserem Logo. Ich schicke Ihnen das Logo und die Stückzahl.',
@@ -64,7 +64,7 @@ P = dict(file='textildruck-berlin.html', crumb='Textildruck', img='textildruck',
   ('Logo & Stückzahl', 'Sie schicken uns Ihr Logo, die gewünschten Teile und ungefähr, wie viele Sie brauchen – per WhatsApp oder Formular.'),
   ('Entwurf', 'Wir zeigen Ihnen, wie das Logo auf Shirt, Hoodie oder Tasche aussieht – mit Größe und Position.'),
   ('Festpreis & Größen', 'Sie bekommen ein schriftliches Angebot und eine Größenliste für Ihr Team.'),
-  ('Produktion & Lieferung', 'Wir bedrucken die Textilien in unserer Partnerwerkstatt und liefern sie aus – in Berlin oder per Versand.'),
+  ('Produktion & Lieferung', 'Die Textilien werden in unserer Partnerwerkstatt bedruckt und liefern sie aus – in Berlin oder per Versand.'),
  ],
  faq_h2='Textildruck – <em>Fragen &amp; Antworten</em>',
  faq=[

@@ -1,0 +1,1440 @@
+{
+ "_hinweis": "Offene und geprüfte Preis-Fundstellen mit PD-ID – gelesen von tools/checks/preise_check.py. Entscheidungen trifft der Inhaber; die Unterlage dazu liegt intern (intern/masar-2027/PRICE-DECISIONS-2027.md, nicht im Repository). Keine Vorschlagspreise, Kosten oder Margen in diese Datei (öffentliches Repository). „offen“ = bei jedem Prüferlauf sichtbar (Hinweis mit PD-ID), „geprueft“ = kein Widerspruch zur Preisquelle, Quelle angegeben. Punkt erledigt → Eintrag entfernen, Unterlage nachziehen. Erzeugt mit intern/masar-2027/preis_entscheidungen/erzeugen.py.",
+ "stand": "2026-12-14",
+ "fundstellen": [
+  {
+   "pd": "PD-01",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "angebote/index.html",
+   "ort": "text",
+   "betrag": 529,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Studio-Start“ 529 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-02",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "angebote/index.html",
+   "ort": "text",
+   "betrag": 699,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Makler-Start“ 699 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-03",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "angebote/index.html",
+   "ort": "text",
+   "betrag": 619,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Akademie-Start“ 619 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-04",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "aussenwerbung-berlin.html",
+   "ort": "text",
+   "betrag": 29,
+   "id": "schilder",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Banner ab 29 €/m² = Listenpreis PVC-Banner",
+   "quelle": "preisliste.json pvc_banner (Berlin 29 €/m², günstigste Bannerart)"
+  },
+  {
+   "pd": "PD-05",
+   "status": "offen",
+   "befund": "P-04",
+   "datei": "blog/fahrzeugbeschriftung-kosten-berlin.html",
+   "ort": "description",
+   "betrag": 390,
+   "id": "fahrzeug_teil",
+   "art": "widerspruch",
+   "nr": 1,
+   "kurz": "Fahrzeug-Ratgeber: Beträge 390/690 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-06",
+   "status": "offen",
+   "befund": "P-04",
+   "datei": "blog/fahrzeugbeschriftung-kosten-berlin.html",
+   "ort": "description",
+   "betrag": 690,
+   "id": "fahrzeug_teil",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Fahrzeug-Ratgeber: Beträge 390/690 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-07",
+   "status": "offen",
+   "befund": "P-04",
+   "datei": "blog/fahrzeugbeschriftung-kosten-berlin.html",
+   "ort": "og:description",
+   "betrag": 390,
+   "id": "fahrzeug_teil",
+   "art": "widerspruch",
+   "nr": 1,
+   "kurz": "Fahrzeug-Ratgeber: Beträge 390/690 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-08",
+   "status": "offen",
+   "befund": "P-04",
+   "datei": "blog/fahrzeugbeschriftung-kosten-berlin.html",
+   "ort": "og:description",
+   "betrag": 690,
+   "id": "fahrzeug_teil",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Fahrzeug-Ratgeber: Beträge 390/690 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-09",
+   "status": "offen",
+   "befund": "P-04",
+   "datei": "blog/fahrzeugbeschriftung-kosten-berlin.html",
+   "ort": "twitter:description",
+   "betrag": 390,
+   "id": "fahrzeug_teil",
+   "art": "widerspruch",
+   "nr": 1,
+   "kurz": "Fahrzeug-Ratgeber: Beträge 390/690 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-10",
+   "status": "offen",
+   "befund": "P-04",
+   "datei": "blog/fahrzeugbeschriftung-kosten-berlin.html",
+   "ort": "twitter:description",
+   "betrag": 690,
+   "id": "fahrzeug_teil",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Fahrzeug-Ratgeber: Beträge 390/690 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-11",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "blog/firmenschild-kosten-berlin.html",
+   "ort": "text",
+   "betrag": 714,
+   "id": "einzelbuchstaben",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Rechenbeispiel aus Listenpreisen",
+   "quelle": "6 × 119 € (preisliste.json einzelbuchstaben, Berlin) = 714 €"
+  },
+  {
+   "pd": "PD-12",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "blog/kanzleischild-regeln.html",
+   "ort": "text",
+   "betrag": 749,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Pakete „Kanzlei-Start“/„Kanzlei-Auftritt“ – Entscheidung offen"
+  },
+  {
+   "pd": "PD-13",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "blog/kanzleischild-regeln.html",
+   "ort": "text",
+   "betrag": 749,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 2,
+   "kurz": "Pakete „Kanzlei-Start“/„Kanzlei-Auftritt“ – Entscheidung offen"
+  },
+  {
+   "pd": "PD-14",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "blog/leuchtreklame-kosten-berlin.html",
+   "ort": "text",
+   "betrag": 1192,
+   "id": "leuchtbuchstaben",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Rechenbeispiel aus Listenpreisen",
+   "quelle": "8 × 149 € (preisliste.json leuchtbuchstaben, Berlin) = 1.192 €"
+  },
+  {
+   "pd": "PD-15",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "blog/praxisschild-regeln-kosten.html",
+   "ort": "text",
+   "betrag": 699,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paket „Praxis-Start“ 699/649 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-16",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "blog/praxisschild-regeln-kosten.html",
+   "ort": "text",
+   "betrag": 699,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 2,
+   "kurz": "Paket „Praxis-Start“ 699/649 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-17",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "blog/praxisschild-regeln-kosten.html",
+   "ort": "text",
+   "betrag": 699,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 3,
+   "kurz": "Paket „Praxis-Start“ 699/649 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-18",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "blog/sichtschutz-praxis-fenster.html",
+   "ort": "text",
+   "betrag": 699,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paket „Praxis-Start“ 699/649 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-19",
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "datei": "blog/werbung-fahrschule.html",
+   "ort": "text",
+   "betrag": 790,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Flottenpaket ab 790 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-20",
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "datei": "blog/werbung-fahrschule.html",
+   "ort": "text",
+   "betrag": 790,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 2,
+   "kurz": "Flottenpaket ab 790 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-21",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "blog/werbung-kosmetikstudio.html",
+   "ort": "text",
+   "betrag": 529,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Studio-Start“ 529 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-22",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "blog/werbung-kosmetikstudio.html",
+   "ort": "text",
+   "betrag": 529,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 2,
+   "kurz": "Paketpreis „Studio-Start“ 529 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-23",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "blog/werbung-sprachschule-akademie.html",
+   "ort": "text",
+   "betrag": 619,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Akademie-Start“ 619 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-24",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "blog/werbung-sprachschule-akademie.html",
+   "ort": "text",
+   "betrag": 619,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 2,
+   "kurz": "Paketpreis „Akademie-Start“ 619 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-25",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "grafikdesign-berlin.html",
+   "ort": "twitter:description",
+   "betrag": 1890,
+   "id": "logo",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Corporate-Design-Paket ab 1.890 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-26",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "grafikdesign-berlin.html",
+   "ort": "json-ld",
+   "betrag": 790,
+   "id": "logo",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "„Logo + Basis-CI“ ab 790 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-27",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "praxisbeschilderung-berlin.html",
+   "ort": "json-ld",
+   "betrag": 649,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paket „Praxis-Start“ 699/649 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-28",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "praxisbeschilderung-berlin.html",
+   "ort": "text",
+   "betrag": 69,
+   "id": "praxisschild",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Türschilder = Listenpreis Tür-/Klingelschild",
+   "quelle": "preisliste.json tuerschild (Berlin 69 €)"
+  },
+  {
+   "pd": "PD-29",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "praxisbeschilderung-berlin.html",
+   "ort": "text",
+   "betrag": 649,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paket „Praxis-Start“ 699/649 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-30",
+   "status": "offen",
+   "befund": "P-09",
+   "datei": "pvc-banner-berlin.html",
+   "ort": "description",
+   "betrag": 29,
+   "id": "blockout_banner",
+   "art": "archiv_nah",
+   "nr": 1,
+   "kurz": "Sammelangabe Banner „ab 29 €/m²“ (PVC/Mesh/Blockout) – Entscheidung offen"
+  },
+  {
+   "pd": "PD-31",
+   "status": "offen",
+   "befund": "P-09",
+   "datei": "pvc-banner-berlin.html",
+   "ort": "og:description",
+   "betrag": 29,
+   "id": "blockout_banner",
+   "art": "archiv_nah",
+   "nr": 1,
+   "kurz": "Sammelangabe Banner „ab 29 €/m²“ (PVC/Mesh/Blockout) – Entscheidung offen"
+  },
+  {
+   "pd": "PD-32",
+   "status": "offen",
+   "befund": "P-09",
+   "datei": "pvc-banner-berlin.html",
+   "ort": "twitter:description",
+   "betrag": 29,
+   "id": "blockout_banner",
+   "art": "archiv_nah",
+   "nr": 1,
+   "kurz": "Sammelangabe Banner „ab 29 €/m²“ (PVC/Mesh/Blockout) – Entscheidung offen"
+  },
+  {
+   "pd": "PD-33",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "schaufenster-weihnachten-black-friday.html",
+   "ort": "text",
+   "betrag": 149,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-34",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "schaufenster-weihnachten-black-friday.html",
+   "ort": "text",
+   "betrag": 179,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-35",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "schaufenster-weihnachten-black-friday.html",
+   "ort": "text",
+   "betrag": 179,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 2,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-36",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "schaufensterfolie-store-eroeffnung.html",
+   "ort": "json-ld",
+   "betrag": 229,
+   "id": "schaufensterbeschriftung",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "229 € = Aktionsfolie NRW/Hamburg (Listenpreis)",
+   "quelle": "preisliste.json aktionsfolie (NRW/Hamburg 229 €) und schaufensterbeschriftung (NRW/Hamburg 179 €)"
+  },
+  {
+   "pd": "PD-37",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "schaufensterfolie-store-eroeffnung.html",
+   "ort": "text",
+   "betrag": 149,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-38",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "schaufensterfolie-store-eroeffnung.html",
+   "ort": "text",
+   "betrag": 179,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-39",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "schaufensterfolie-store-eroeffnung.html",
+   "ort": "text",
+   "betrag": 179,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 2,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-40",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "ort": "json-ld",
+   "betrag": 619,
+   "id": "firmenschild",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Akademie-Start“ 619 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-41",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "ort": "text",
+   "betrag": 619,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Akademie-Start“ 619 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-42",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-akademie-sprachschule-berlin.html",
+   "ort": "text",
+   "betrag": 619,
+   "id": "firmenschild",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Akademie-Start“ 619 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-43",
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "datei": "werbung-fahrschule-berlin.html",
+   "ort": "description",
+   "betrag": 790,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Flottenpaket ab 790 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-44",
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "datei": "werbung-fahrschule-berlin.html",
+   "ort": "og:description",
+   "betrag": 790,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Flottenpaket ab 790 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-45",
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "datei": "werbung-fahrschule-berlin.html",
+   "ort": "twitter:description",
+   "betrag": 790,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Flottenpaket ab 790 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-46",
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "datei": "werbung-fahrschule-berlin.html",
+   "ort": "json-ld",
+   "betrag": 790,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Flottenpaket ab 790 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-47",
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "datei": "werbung-fahrschule-berlin.html",
+   "ort": "text",
+   "betrag": 790,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Flottenpaket ab 790 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-48",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "ort": "text",
+   "betrag": 699,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Makler-Start“ 699 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-49",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "ort": "json-ld",
+   "betrag": 529,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Studio-Start“ 529 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-50",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "ort": "text",
+   "betrag": 529,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Studio-Start“ 529 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-51",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-kosmetikstudio-berlin.html",
+   "ort": "text",
+   "betrag": 529,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Studio-Start“ 529 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-52",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "llms-full.txt",
+   "ort": "text",
+   "betrag": 149,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-53",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "llms-full.txt",
+   "ort": "text",
+   "betrag": 179,
+   "id": "aktionsfolie",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Beschriftung = Schaufensterbeschriftung (Listenpreis)",
+   "quelle": "preisliste.json schaufensterbeschriftung (Berlin 149 €, NRW/Hamburg 179 €), aktionsfolie (NRW/Hamburg 229 €)"
+  },
+  {
+   "pd": "PD-54",
+   "status": "geprueft",
+   "befund": "–",
+   "datei": "llms-full.txt",
+   "ort": "text",
+   "betrag": 69,
+   "id": "praxisschild",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Türschilder = Listenpreis Tür-/Klingelschild",
+   "quelle": "preisliste.json tuerschild (Berlin 69 €)"
+  },
+  {
+   "pd": "PD-55",
+   "status": "offen",
+   "befund": "P-01",
+   "datei": "llms-full.txt",
+   "ort": "text",
+   "betrag": 649,
+   "id": "sichtschutz",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paket „Praxis-Start“ 699/649 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-56",
+   "status": "offen",
+   "befund": "P-09",
+   "datei": "assistent.js",
+   "ort": "assistent",
+   "eintrag": "LED-Neon innen",
+   "id": "",
+   "art": "unbekannt",
+   "werte": "249/None",
+   "nr": 1,
+   "kurz": "Assistent: LED-Neon in NRW/Hamburg ohne Preisangabe – Entscheidung offen"
+  },
+  {
+   "pd": "PD-57",
+   "status": "offen",
+   "befund": "P-02, P-08",
+   "datei": "assistent.js",
+   "ort": "assistent",
+   "eintrag": "Aufkleber & Folien",
+   "id": "",
+   "art": "unbekannt",
+   "werte": "45/None",
+   "nr": 1,
+   "kurz": "Assistent: „Aufkleber & Folien“ ab 45 € – Entscheidung offen"
+  },
+  {
+   "pd": "PD-58",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "assistent.js",
+   "ort": "assistent",
+   "eintrag": "Logo + Basis-CI",
+   "id": "",
+   "art": "unbekannt",
+   "werte": "790/790",
+   "nr": 1,
+   "kurz": "„Logo + Basis-CI“ ab 790 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-59",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "ort": "description",
+   "betrag": 699,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Makler-Start“ 699 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-60",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "ort": "og:description",
+   "betrag": 699,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Makler-Start“ 699 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-61",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "ort": "twitter:description",
+   "betrag": 699,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Makler-Start“ 699 € – Freigabe offen"
+  },
+  {
+   "pd": "PD-62",
+   "status": "offen",
+   "befund": "P-08",
+   "datei": "werbung-immobilienmakler-berlin.html",
+   "ort": "json-ld",
+   "betrag": 699,
+   "id": "social_media",
+   "art": "unbekannt",
+   "nr": 1,
+   "kurz": "Paketpreis „Makler-Start“ 699 € – Freigabe offen"
+  }
+ ],
+ "zusatz": [
+  {
+   "pd": "PD-67",
+   "ausgabe": "einzeln",
+   "kurz": "Fahrzeug-Ratgeber: Tabelle und Rechenbeispiel 390/690 € – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Teilbeschriftung Standard\\s+PKW[\\s\\S]{0,300}?ab (?P<b>390) € netto"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Premium\\s+Transporter / Sprinter[\\s\\S]{0,300}?ab (?P<b>690) € netto"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Teilbeschriftung beidseitig à (?P<b>690) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Gesamtkosten: (?P<b>3\\.450) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-04",
+   "anzahl": {
+    "blog/fahrzeugbeschriftung-kosten-berlin.html": 4
+   }
+  },
+  {
+   "pd": "PD-68",
+   "ausgabe": "einzeln",
+   "kurz": "Foliendruck: Sichtschutz/Milchglas-Optik „Ab 55 €“ – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(foliendruck-berlin\\.html|llms-full\\.txt)$",
+     "text": "Milchglas-Optik, Sichtschutz oder vollflächig bedruckt\\.[\\s\\S]{0,200}?Ab (?P<b>55) € netto"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-02",
+   "anzahl": {
+    "foliendruck-berlin.html": 1
+   }
+  },
+  {
+   "pd": "PD-69",
+   "ausgabe": "summe",
+   "kurz": "Foliendruck: Startpreise 25/35/45 € – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(foliendruck-berlin\\.html|llms-full\\.txt)$",
+     "text": "(?:Klebefolie|Klebefolien|(?<!Logo-)Aufkleber|Fensterfolie|Individuell bedruckt|Sicherheits-Siegel\\.)[^€\\n]{0,160}?[Aa]b (?:ca\\. )?(?P<b>25|35|45) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-02",
+   "anzahl": {
+    "foliendruck-berlin.html": 11,
+    "llms-full.txt": 1
+   }
+  },
+  {
+   "pd": "PD-70",
+   "ausgabe": "einzeln",
+   "kurz": "Saisonfolie „ca. 80–150 € netto“ – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(blog/schaufensterbeschriftung-tipps\\.html|llms-full\\.txt)$",
+     "text": "Saisonfolie beginnen bei ca\\. 80–(?P<b>150) € netto"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-10",
+   "anzahl": {
+    "blog/schaufensterbeschriftung-tipps.html": 1
+   }
+  },
+  {
+   "pd": "PD-71",
+   "ausgabe": "summe",
+   "kurz": "Messe-Displays (Roll-up, Premium-Displays, Beachflag, Messetische, Gestaltung) – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(messebeschriftung-berlin\\.html|werbung-akademie-sprachschule-berlin\\.html|blog/werbung-sprachschule-akademie\\.html|llms-full\\.txt)$",
+     "text": "Roll-up[^€\\n]{0,120}?(?:[Aa]b |ca\\. )(?P<b>99)(?:–149)? €"
+    },
+    {
+     "datei": "^(messebeschriftung-berlin\\.html|llms-full\\.txt)$",
+     "text": "Premium-Displays[^€\\n]{0,80}?129–(?P<b>199) €"
+    },
+    {
+     "datei": "^(messebeschriftung-berlin\\.html|llms-full\\.txt)$",
+     "text": "Beachflag[^€\\n]{0,240}?[Aa]b (?P<b>129) €"
+    },
+    {
+     "datei": "^(messebeschriftung-berlin\\.html|llms-full\\.txt)$",
+     "text": "(?:Messetische|Preisaushänge)[^€\\n]{0,80}?Ab (?P<b>69) €"
+    },
+    {
+     "datei": "^(messebeschriftung-berlin\\.html|llms-full\\.txt)$",
+     "text": "Gestaltung ab (?P<b>119) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08, P-10",
+   "anzahl": {
+    "blog/werbung-sprachschule-akademie.html": 1,
+    "llms-full.txt": 6,
+    "messebeschriftung-berlin.html": 13,
+    "werbung-akademie-sprachschule-berlin.html": 3
+   }
+  },
+  {
+   "pd": "PD-72",
+   "ausgabe": "einzeln",
+   "kurz": "Marktwert „Vollfolierung LKW/Auflieger ab 5.000 €“ (data-preis=\"extern\") – Entscheidung offen",
+   "extern": [
+    "Vollfolierung LKW/Auflieger: ab 5.000 €"
+   ],
+   "status": "offen",
+   "befund": "P-05, PL-03",
+   "anzahl": {
+    "blog/fahrzeugbeschriftung-tipps.html": 1
+   }
+  },
+  {
+   "pd": "PD-73",
+   "ausgabe": "einzeln",
+   "kurz": "Marktwerte Digital Signage – Entscheidung offen",
+   "extern": [
+    "Outdoor-Displays (wetterfest, IP65): ab 2.500 €",
+    "LED-Videowand (modularer Aufbau): ab 8.000 €"
+   ],
+   "muster": [
+    {
+     "datei": "^(blog/werbetechnik-trends-2026\\.html|llms-full\\.txt)$",
+     "text": "Indoor-Displays[^€\\n]{0,30}?ab (?P<b>800) € inkl\\. Player-Hardware"
+    },
+    {
+     "datei": "^(blog/werbetechnik-trends-2026\\.html|llms-full\\.txt)$",
+     "text": "Lösungen ab 800–(?P<b>1\\.200) € verfügbar"
+    },
+    {
+     "datei": "^(blog/werbetechnik-trends-2026\\.html|llms-full\\.txt)$",
+     "text": "Cloud-CMS \\(Inhaltsverwaltung\\): ca\\. 30–(?P<b>80) €/Monat"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-05, PL-03",
+   "anzahl": {
+    "blog/werbetechnik-trends-2026.html": 5
+   }
+  },
+  {
+   "pd": "PD-74",
+   "ausgabe": "summe",
+   "kurz": "Preisspannen in Ratgebern (Fahrzeug, Leuchtreklame) – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Magnetfolie \\(einfach, für PKW-Tür\\)[^€\\n]{0,12}?80–(?P<b>150) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Teilbeschriftung PKW \\(Tür \\+ Heck\\)[^€\\n]{0,12}?300–(?P<b>600) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Vollfolierung Transporter \\(z\\. B\\. VW Crafter\\)[^€\\n]{0,12}?1\\.500–(?P<b>3\\.500) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Car Wrapping mit Digitaldruckmotiv[^€\\n]{0,12}?2\\.500–(?P<b>5\\.000) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Teilfolierung \\(Türen/Seite\\) Transporter[^€\\n]{0,12}?250–(?P<b>600) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Vollverklebung \\(Wrap\\) PKW[^€\\n]{0,12}?800–(?P<b>1\\.800) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Vollverklebung \\(Transporter\\) VW T6, Sprinter[^€\\n]{0,12}?1\\.400–(?P<b>3\\.200) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Neonröhre[^€\\n]{0,12}?300–(?P<b>800) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "LED-Kasten[^€\\n]{0,12}?400–(?P<b>900) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "LED-Einzelbuchstaben[^€\\n]{0,12}?600–(?P<b>2\\.500) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "LED-Panel \\(digital\\)[^€\\n]{0,12}?1\\.500–(?P<b>8\\.000) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "Dann sparen Sie[^€\\n]{0,12}?50–(?P<b>150) €"
+    },
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|blog/werbetechnik-trends-2026\\.html|blog/fahrzeugbeschriftung-kosten-berlin\\.html|llms-full\\.txt)$",
+     "text": "rechnen Sie mit[^€\\n]{0,12}?79–(?P<b>200) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-04, P-05",
+   "anzahl": {
+    "blog/fahrzeugbeschriftung-kosten-berlin.html": 2,
+    "blog/fahrzeugbeschriftung-tipps.html": 4,
+    "blog/werbetechnik-trends-2026.html": 7
+   }
+  },
+  {
+   "pd": "PD-75",
+   "ausgabe": "einzeln",
+   "kurz": "Demontage 100–300 € – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(blog/fahrzeugbeschriftung-tipps\\.html|llms-full\\.txt)$",
+     "text": "Demontage alter Beschriftung: 100–(?P<b>300) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-05",
+   "anzahl": {
+    "blog/fahrzeugbeschriftung-tipps.html": 1
+   }
+  },
+  {
+   "pd": "PD-76",
+   "ausgabe": "summe",
+   "kurz": "Flottenpaket ab 790 € – weitere Fundstellen, Entscheidung offen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "(?:[Ff]lotte|Flotten\\w*|drei Fahrzeugen)[^€]{0,120}?ab (?P<b>790) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-05, P-08",
+   "anzahl": {
+    "angebote/index.html": 1,
+    "blog/fahrzeugbeschriftung-pflegedienst.html": 3,
+    "blog/pflegekraefte-finden-werbung.html": 1,
+    "blog/reinigungsfirma-werbung.html": 1,
+    "blog/werbung-fahrschule.html": 1,
+    "blog/werbung-handwerker.html": 3,
+    "werbung-fahrschule-berlin.html": 3,
+    "werbung-handwerker-berlin.html": 8,
+    "werbung-pflegedienst-berlin.html": 9,
+    "werbung-reinigungsfirma-berlin.html": 3
+   }
+  },
+  {
+   "pd": "PD-77",
+   "ausgabe": "summe",
+   "kurz": "Weitere Branchenpakete – Freigabe offen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "Praxis-Eröffnung[^€]{0,120}?ab (?P<b>1\\.149) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Studio-Komplett[^€]{0,120}?ab (?P<b>1\\.290) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Akademie-Auftritt[^€]{0,120}?ab (?P<b>1\\.129) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Makler-Auftritt[^€]{0,120}?ab (?P<b>1\\.229) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Fahrschul-Start[^€]{0,120}?ab (?P<b>829) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Pflege-Auftritt[^€]{0,120}?ab (?P<b>829) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Baustellen-Auftritt[^€]{0,120}?ab (?P<b>699) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Firmenauftritt[^€]{0,120}?ab (?P<b>729) €"
+    },
+    {
+     "datei": "^(angebote/index\\.html|llms-full\\.txt)$",
+     "text": "Pakete ab (?P<b>729) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08",
+   "anzahl": {
+    "angebote/index.html": 1,
+    "blog/reinigungsfirma-werbung.html": 1,
+    "llms-full.txt": 1,
+    "praxisbeschilderung-berlin.html": 1,
+    "werbung-akademie-sprachschule-berlin.html": 1,
+    "werbung-fahrschule-berlin.html": 1,
+    "werbung-handwerker-berlin.html": 1,
+    "werbung-immobilienmakler-berlin.html": 1,
+    "werbung-kosmetikstudio-berlin.html": 1,
+    "werbung-pflegedienst-berlin.html": 1,
+    "werbung-reinigungsfirma-berlin.html": 1
+   }
+  },
+  {
+   "pd": "PD-78",
+   "ausgabe": "summe",
+   "kurz": "Design-Einzelpreise – Freigabe offen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "(?:Visitenkarten|Terminkarten|Gutschein)[\\w /-]{0,30}?Design[^€\\n]{0,80}?ab (?P<b>190) €"
+    },
+    {
+     "datei": ".*",
+     "text": "(?:Flyer|Broschüren|Kursprogramm|Preisaushang|Exposé|Preisliste|Praxisbroschüren)[\\w /-]{0,30}?Design[^€\\n]{0,80}?ab (?P<b>290) €"
+    },
+    {
+     "datei": ".*",
+     "text": "(?<![\\w-])Design ab (?P<b>190|290) € netto"
+    },
+    {
+     "datei": ".*",
+     "text": "Leistungsflyer ab (?P<b>290) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Social-Media-Vorlagen[^€]{0,160}?ab (?P<b>390) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Druckdatenaufbereitung[^€\\n]{0,80}?ab (?P<b>90) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Druckdaten-Check inklusive ab (?P<b>49) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08",
+   "anzahl": {
+    "blog/reinigungsfirma-werbung.html": 1,
+    "grafikdesign-berlin.html": 6,
+    "kanzleischild-berlin.html": 3,
+    "llms-full.txt": 9,
+    "praxisbeschilderung-berlin.html": 1,
+    "pvc-banner-berlin.html": 1,
+    "pvc-banner-nrw.html": 1,
+    "werbung-akademie-sprachschule-berlin.html": 4,
+    "werbung-fahrschule-berlin.html": 4,
+    "werbung-handwerker-berlin.html": 2,
+    "werbung-immobilienmakler-berlin.html": 5,
+    "werbung-kosmetikstudio-berlin.html": 3,
+    "werbung-pflegedienst-berlin.html": 2,
+    "werbung-reinigungsfirma-berlin.html": 2
+   }
+  },
+  {
+   "pd": "PD-79",
+   "ausgabe": "summe",
+   "kurz": "Social-Media-Stufen 890/1.490 €/Monat – Freigabe offen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "(?<![\\d.,])ab (?P<b>890|1\\.490) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08",
+   "anzahl": {
+    "digital.html": 2,
+    "leistungen.html": 2,
+    "llms-full.txt": 6,
+    "werbeagentur-bochum.html": 2,
+    "werbeagentur-dortmund.html": 2,
+    "werbeagentur-duesseldorf.html": 2,
+    "werbeagentur-essen.html": 2,
+    "werbeagentur-hamburg.html": 2,
+    "werbeagentur-koeln.html": 2,
+    "werbeagentur-nrw.html": 2,
+    "werbetechnik-brandenburg.html": 2,
+    "werbetechnik-potsdam.html": 2
+   }
+  },
+  {
+   "pd": "PD-80",
+   "ausgabe": "summe",
+   "kurz": "Schilder-Varianten ohne eigenen Listenpreis (Objektschild, Großformat/Bauschild, Logo-Aufkleber) – Entscheidung offen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "(?:Objektschild|Büroschild|Großformatschild|Großformat|Bauschild|Logo-Aufkleber|Aufkleber für Maschinen)[^€\\n]{0,160}?[Aa]b (?P<b>35|149|290) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08",
+   "anzahl": {
+    "blog/reinigungsfirma-werbung.html": 1,
+    "blog/werbung-handwerker.html": 2,
+    "blog/werbung-immobilienmakler.html": 1,
+    "llms-full.txt": 1,
+    "schilder-berlin.html": 1,
+    "werbung-handwerker-berlin.html": 6,
+    "werbung-immobilienmakler-berlin.html": 3,
+    "werbung-reinigungsfirma-berlin.html": 1
+   }
+  },
+  {
+   "pd": "PD-81",
+   "ausgabe": "summe",
+   "kurz": "Fassadenbeschriftung: Startpreise 179/240/290 €, Digitaldruckfolie Fassade 390 € – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^(aussenwerbung-berlin\\.html|llms-full\\.txt)$",
+     "text": "Fassadenbeschriftungen beginnen ab ca\\. (?P<b>179) €"
+    },
+    {
+     "datei": "^(aussenwerbung-berlin\\.html|llms-full\\.txt)$",
+     "text": "Für jeden Untergrund geeignet\\. Ab (?P<b>290) €"
+    },
+    {
+     "datei": "^(schilder-berlin\\.html|llms-full\\.txt)$",
+     "text": "Fassadenbeschriftung mit Folie[^€\\n]{0,60}?ab (?P<b>240) €"
+    },
+    {
+     "datei": "^(blog/aussenwerbung-berlin-ratgeber\\.html|llms-full\\.txt)$",
+     "text": "Folienbeklebung Fassade[^€]{0,120}?ab (?P<b>290) €"
+    },
+    {
+     "datei": "^(blog/aussenwerbung-berlin-ratgeber\\.html|llms-full\\.txt)$",
+     "text": "Digitaldruckfolie Fassade[^€]{0,120}?ab (?P<b>390) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-03",
+   "anzahl": {
+    "aussenwerbung-berlin.html": 3,
+    "blog/aussenwerbung-berlin-ratgeber.html": 2,
+    "llms-full.txt": 2,
+    "schilder-berlin.html": 2
+   }
+  },
+  {
+   "pd": "PD-82",
+   "ausgabe": "einzeln",
+   "kurz": "Rollout-Karte „Mehrere Filialen gleichzeitig“ mit Preis – Entscheidung offen",
+   "muster": [
+    {
+     "datei": "^schaufenster-weihnachten-black-friday\\.html$",
+     "text": "Mehrere Filialen gleichzeitig\\s*\\n[\\s\\S]{0,400}?ab (?P<b>229) € netto"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-05",
+   "anzahl": {
+    "schaufenster-weihnachten-black-friday.html": 1
+   }
+  },
+  {
+   "pd": "PD-83",
+   "art": "leistungen",
+   "feld": "montage",
+   "kurz": "Partner-Montage im ab-Preis enthalten? – Angabe offen",
+   "status": "offen",
+   "befund": "P-07"
+  },
+  {
+   "pd": "PD-84",
+   "art": "leistungen",
+   "feld": "lieferung",
+   "kurz": "Lieferung im ab-Preis enthalten? – Angabe offen",
+   "status": "offen",
+   "befund": "P-07"
+  },
+  {
+   "pd": "PD-85",
+   "art": "leistungen",
+   "feld": "elektro",
+   "kurz": "Elektroanschluss im ab-Preis der Leuchtbuchstaben enthalten? – Angabe offen",
+   "status": "offen",
+   "befund": "P-07"
+  },
+  {
+   "pd": "PD-86",
+   "art": "leistungen",
+   "feld": "design",
+   "kurz": "Gestaltung im ab-Preis enthalten? – Angabe offen",
+   "status": "offen",
+   "befund": "P-07"
+  },
+  {
+   "pd": "PD-87",
+   "ausgabe": "summe",
+   "kurz": "Vergleichspreise = Summe der Einzelpreise",
+   "muster": [
+    {
+     "datei": "^werbung-akademie-sprachschule-berlin\\.html$",
+     "text": "statt (?P<b>1\\.267|687) € einzeln"
+    },
+    {
+     "datei": "^werbung-immobilienmakler-berlin\\.html$",
+     "text": "statt (?P<b>1\\.366|786) € einzeln"
+    },
+    {
+     "datei": "^werbung-kosmetikstudio-berlin\\.html$",
+     "text": "statt (?P<b>1\\.458|588) € einzeln"
+    },
+    {
+     "datei": "^blog/werbung-kosmetikstudio\\.html$",
+     "text": "statt (?P<b>588) € einzeln"
+    },
+    {
+     "datei": "^blog/werbung-sprachschule-akademie\\.html$",
+     "text": "statt (?P<b>687) € einzeln"
+    },
+    {
+     "datei": "^werbung-handwerker-berlin\\.html$",
+     "text": "statt (?P<b>870|770) € einzeln"
+    },
+    {
+     "datei": "^blog/werbung-immobilienmakler\\.html$",
+     "text": "statt (?P<b>786) € einzeln"
+    },
+    {
+     "datei": "^werbung-reinigungsfirma-berlin\\.html$",
+     "text": "statt (?P<b>870|805) € einzeln"
+    },
+    {
+     "datei": "^blog/fahrzeugbeschriftung-pflegedienst\\.html$",
+     "text": "statt (?P<b>870) € einzeln"
+    },
+    {
+     "datei": "^werbung-fahrschule-berlin\\.html$",
+     "text": "statt (?P<b>870|919) € einzeln"
+    },
+    {
+     "datei": "^werbung-pflegedienst-berlin\\.html$",
+     "text": "statt (?P<b>870|919) € einzeln"
+    }
+   ],
+   "status": "geprueft",
+   "befund": "–",
+   "quelle": "Summe der Einzelpreise derselben Seite, nachgerechnet 14.12.2026 (PRICE-AUDIT P-01)",
+   "anzahl": {
+    "blog/fahrzeugbeschriftung-pflegedienst.html": 1,
+    "blog/werbung-immobilienmakler.html": 1,
+    "blog/werbung-kosmetikstudio.html": 1,
+    "blog/werbung-sprachschule-akademie.html": 1,
+    "werbung-akademie-sprachschule-berlin.html": 4,
+    "werbung-fahrschule-berlin.html": 4,
+    "werbung-handwerker-berlin.html": 4,
+    "werbung-immobilienmakler-berlin.html": 4,
+    "werbung-kosmetikstudio-berlin.html": 4,
+    "werbung-pflegedienst-berlin.html": 4,
+    "werbung-reinigungsfirma-berlin.html": 4
+   }
+  },
+  {
+   "pd": "PD-88",
+   "ausgabe": "summe",
+   "kurz": "Paket „Praxis-Start“ 699/649 € – weitere Fundstellen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "Praxis-Start[^€]{0,160}?ab (?P<b>699|649) €"
+    },
+    {
+     "datei": "^(praxisbeschilderung-berlin\\.html|llms-full\\.txt)$",
+     "text": "Pakete ab (?P<b>699) € netto"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-01",
+   "anzahl": {
+    "llms-full.txt": 2,
+    "praxisbeschilderung-berlin.html": 6
+   }
+  },
+  {
+   "pd": "PD-89",
+   "ausgabe": "summe",
+   "kurz": "Pakete „Kanzlei-Start“/„Kanzlei-Auftritt“ – weitere Fundstellen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "Kanzlei-(?:Start|Auftritt)[^€]{0,160}?ab (?P<b>749|2\\.090) €"
+    },
+    {
+     "datei": ".*",
+     "text": "Kanzlei[^€\\n]{0,160}?Pakete ab (?P<b>749) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-01",
+   "anzahl": {
+    "angebote/index.html": 1,
+    "blog/kanzleischild-regeln.html": 1,
+    "kanzleischild-berlin.html": 4,
+    "llms-full.txt": 3
+   }
+  },
+  {
+   "pd": "PD-90",
+   "ausgabe": "summe",
+   "kurz": "Paket „Studio-Start“ 529 € – weitere Fundstellen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "Studio-Start[^€]{0,160}?ab (?P<b>529) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08",
+   "anzahl": {
+    "blog/sichtschutz-praxis-fenster.html": 1,
+    "blog/werbung-kosmetikstudio.html": 1,
+    "werbung-kosmetikstudio-berlin.html": 1
+   }
+  },
+  {
+   "pd": "PD-91",
+   "ausgabe": "summe",
+   "kurz": "Paket „Makler-Start“ 699 € – weitere Fundstellen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "Makler-Start[^€]{0,160}?ab (?P<b>699) €"
+    },
+    {
+     "datei": "^(blog/werbung-immobilienmakler\\.html|llms-full\\.txt)$",
+     "text": "Objektschildern und Visitenkarten zahlen Sie ab (?P<b>699) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08",
+   "anzahl": {
+    "blog/werbung-immobilienmakler.html": 2,
+    "werbung-immobilienmakler-berlin.html": 3
+   }
+  },
+  {
+   "pd": "PD-92",
+   "ausgabe": "summe",
+   "kurz": "Paket „Akademie-Start“ 619 € – weitere Fundstellen",
+   "muster": [
+    {
+     "datei": ".*",
+     "text": "Akademie-Start[^€]{0,160}?ab (?P<b>619) €"
+    }
+   ],
+   "status": "offen",
+   "befund": "P-08",
+   "anzahl": {
+    "blog/werbung-sprachschule-akademie.html": 1,
+    "werbung-akademie-sprachschule-berlin.html": 1
+   }
+  }
+ ]
+}

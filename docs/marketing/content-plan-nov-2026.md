@@ -7,7 +7,7 @@ Grundregeln für alle Posts
 - Nur Projekte zeigen, die auf referenzen.html öffentlich sind. Kunden nur markieren, wenn sie zustimmen.
 - Keine erfundenen Zahlen, Bewertungen oder Garantien. Es gilt die gesetzliche Gewährleistung (2 Jahre).
 - Fertigung: „Partnerwerkstatt“ (Druck, Plott, Schilder, Folien); Leuchtreklame bauen und montieren „eingetragene Partnerbetriebe“. Nie „eigene Werkstatt“.
-- NRW und Hamburg: „Team vor Ort“, keine Adresse/Filiale. Messebau, Express und Foto/Video nur Berlin.
+- NRW und Hamburg: „Partnerbetriebe vor Ort“ (selbständige Partner, keine eigenen Teams), keine Adresse/Filiale. Messebau, Express und Foto/Video nur Berlin.
 - Lieferzeit „rund 3 Wochen nach Freigabe und Anzahlung“ nur bei Schildern/Leuchtreklame nennen.
 - Links im Instagram-Text sind nicht klickbar: URL in die Bio bzw. als Link-Sticker in der Story. Auf Facebook die URL direkt einfügen.
 - Hochformat-Reels (1080 × 1920) liegen in `videos/reels/`. Die übrigen Videos sind 16:9 (1280 × 720) – im Feed als Querformat posten oder mit Navy-Rand (#132E50) auf 9:16 setzen.
@@ -51,7 +51,7 @@ Text:
 ```
 Vorher, während, nachher: die Schaufensterfront von LIVE Physio in Berlin.
 
-Bedruckte Folien, Logo-Blenden und Milchglas zur Eröffnung. Gedruckt in unserer Partnerwerkstatt in Berlin, geklebt von unserem Team vor Ort. Schon vor dem Start stand „Wir gehen bald live“ an der Scheibe – so wirbt die Baustelle mit.
+Bedruckte Folien, Logo-Blenden und Milchglas zur Eröffnung. Gedruckt in unserer Partnerwerkstatt in Berlin, vor Ort verklebt. Schon vor dem Start stand „Wir gehen bald live“ an der Scheibe – so wirbt die Baustelle mit.
 
 Schaufensterbeschriftung ab 149 € netto (177,31 € brutto), Milchglas/Sichtschutz ab 190 € netto (226,10 € brutto).
 

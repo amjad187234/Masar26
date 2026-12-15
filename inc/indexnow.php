@@ -6,6 +6,10 @@
  * sobald sich sitemap.xml geändert hat). Gemeldet werden nur URLs, deren <lastmod>
  * sich seit der letzten Meldung geändert hat; der Stand liegt in data/indexnow.json.
  * Der Schlüssel ist öffentlich (so verlangt es IndexNow).
+ *
+ * Seit 14.12.2026 (SEO-08): Nach einer Fehlantwort (z. B. 403/422/429) wird nicht alle 10 Minuten neu gesendet,
+ * sondern mit steigender Wartezeit (1 h, 6 h, 24 h); nach einer erfolgreichen Meldung gilt wieder die kurze Pause.
+ * Die Vollmeldung (?alle=1 in /indexnow.php) braucht den Cron-Schlüssel.
  */
 
 declare(strict_types=1);
@@ -16,14 +20,23 @@ const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow';
 const INDEXNOW_SITEMAP  = __DIR__ . '/../sitemap.xml';
 const INDEXNOW_STAND    = __DIR__ . '/../data/indexnow.json';
 const INDEXNOW_PAUSE    = 600;
+const INDEXNOW_WARTEN   = [3600, 21600, 86400];   // Wartezeit nach dem 1., 2., ab dem 3. Fehler in Folge
+
+/** Pause bis zum nächsten Versuch: 10 Minuten, nach Fehlern in Folge 1 h, 6 h, 24 h. */
+function indexnow_pause(array $stand): int
+{
+    $f = (int) ($stand['fehler'] ?? 0);
+    return $f <= 0 ? INDEXNOW_PAUSE : INDEXNOW_WARTEN[min($f, count(INDEXNOW_WARTEN)) - 1];
+}
 
 /**
- * @return array{status:string,urls:array<int,string>,code:int,antwort:string,zeit:int,gesamt:int}
+ * @return array{status:string,urls:array<int,string>,code:int,antwort:string,zeit:int,gesamt:int,warten:int,fehler:int}
  * status: fehler_sitemap | aktuell | test | pause | gemeldet | fehler
  */
 function indexnow_melden(bool $alle = false, bool $test = false): array
 {
-    $erg = ['status' => 'fehler_sitemap', 'urls' => [], 'code' => 0, 'antwort' => '', 'zeit' => 0, 'gesamt' => 0];
+    $erg = ['status' => 'fehler_sitemap', 'urls' => [], 'code' => 0, 'antwort' => '', 'zeit' => 0, 'gesamt' => 0, 'warten' => 0, 'fehler' => 0];
+    if (function_exists('anf_konfig') && !empty(anf_konfig()['vorschau'])) { $erg['status'] = 'vorschau'; return $erg; }   // Vorschau/Staging: kein IndexNow
     $xml = @simplexml_load_file(INDEXNOW_SITEMAP);
     if ($xml === false) { return $erg; }
     $aktuell = [];
@@ -31,7 +44,7 @@ function indexnow_melden(bool $alle = false, bool $test = false): array
         $loc = trim((string) $u->loc);
         if ($loc !== '' && parse_url($loc, PHP_URL_HOST) === INDEXNOW_HOST) { $aktuell[$loc] = trim((string) $u->lastmod); }
     }
-    $stand = ['zeit' => 0, 'urls' => [], 'sitemap' => 0];
+    $stand = ['zeit' => 0, 'urls' => [], 'sitemap' => 0, 'fehler' => 0];
     if (is_readable(INDEXNOW_STAND)) {
         $d = json_decode((string) file_get_contents(INDEXNOW_STAND), true);
         if (is_array($d)) { $stand = array_merge($stand, $d); }
@@ -40,10 +53,11 @@ function indexnow_melden(bool $alle = false, bool $test = false): array
     foreach ($aktuell as $loc => $lastmod) {
         if ($alle || !isset($stand['urls'][$loc]) || $stand['urls'][$loc] !== $lastmod) { $neu[] = $loc; }
     }
-    $erg['urls'] = $neu; $erg['zeit'] = (int) $stand['zeit']; $erg['gesamt'] = count($aktuell);
+    $erg['urls'] = $neu; $erg['zeit'] = (int) $stand['zeit']; $erg['gesamt'] = count($aktuell); $erg['fehler'] = (int) $stand['fehler'];
     if (!$neu)  { $erg['status'] = 'aktuell'; indexnow_stand_sitemap($stand); return $erg; }
     if ($test)  { $erg['status'] = 'test'; return $erg; }
-    if (time() - (int) $stand['zeit'] < INDEXNOW_PAUSE) { $erg['status'] = 'pause'; return $erg; }
+    $pause = indexnow_pause($stand);
+    if (time() - (int) $stand['zeit'] < $pause) { $erg['status'] = 'pause'; $erg['warten'] = $pause - (time() - (int) $stand['zeit']); return $erg; }
 
     // max. 10.000 URLs pro Anfrage laut IndexNow
     $body = json_encode([
@@ -73,14 +87,16 @@ function indexnow_melden(bool $alle = false, bool $test = false): array
     }
     $erg['code'] = $code; $erg['antwort'] = $antwort;
 
-    // Stand immer mit Zeit schreiben, damit ein Fehler nicht alle 5 Minuten wiederholt wird
+    // Stand immer mit Zeit schreiben; Fehler in Folge zählen (steigende Wartezeit statt Dauerversuch alle 10 Minuten)
     $stand['zeit'] = time();
     if ($code === 200 || $code === 202) {   // 202 = angenommen, Schlüssel wird noch geprüft
         foreach ($neu as $loc) { $stand['urls'][$loc] = $aktuell[$loc]; }
+        $stand['fehler'] = 0;
         $erg['status'] = 'gemeldet';
         indexnow_stand_sitemap($stand);
     } else {
-        $erg['status'] = 'fehler';
+        $stand['fehler'] = (int) ($stand['fehler'] ?? 0) + 1;
+        $erg['status'] = 'fehler'; $erg['fehler'] = $stand['fehler']; $erg['warten'] = indexnow_pause($stand);
         @file_put_contents(INDEXNOW_STAND, json_encode($stand, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT), LOCK_EX);
     }
     return $erg;
@@ -107,6 +123,6 @@ function indexnow_auto(): string
     }
     $e = indexnow_melden();
     if ($e['status'] === 'gemeldet') { return 'IndexNow: ' . count($e['urls']) . ' URL(s) gemeldet'; }
-    if ($e['status'] === 'fehler')   { return 'IndexNow: Fehler ' . $e['code']; }
+    if ($e['status'] === 'fehler')   { return 'IndexNow: Fehler ' . $e['code'] . ' (nächster Versuch in ' . (int) round($e['warten'] / 3600) . ' h)'; }
     return '';
 }

@@ -1,16 +1,19 @@
-"""Leistungserbringung offenlegen (Wunsch des Inhabers, 05.11.2026).
+"""Leistungserbringung offenlegen (Wunsch des Inhabers, 05.11.2026; Geschäftsmodell-Wording 14.12.2026).
 
-Masar plant, gestaltet, koordiniert und steuert Projekte. Arbeiten, für die eine Eintragung in die
-Handwerksrolle oder eine besondere Qualifikation nötig ist (Bau/Montage beleuchteter Werbeanlagen –
-Schilder- und Lichtreklamehersteller ist seit 14.02.2020 wieder zulassungspflichtig –, elektrische
-Anschlüsse durch einen eingetragenen Elektrofachbetrieb, Montagen mit Hubarbeitsbühne, Messestandbau,
-Fahrzeug-Vollfolierung), führen qualifizierte Partnerbetriebe aus. Rechtsprechung (z. B. OLG Koblenz
-9 U 1015/25, 02.06.2026; OLG Rostock 2 U 11/20): Der Hinweis auf Partner/Subunternehmer muss sich aus der
-Werbung selbst ergeben – deshalb steht er im Footer jeder Seite und als Kasten auf den Leistungsseiten.
+Masar Werbeagentur ist eine Full-Service-Werbeagentur und kein Handwerksbetrieb: Beratung, Gestaltung, Planung und
+Projektkoordination liegen bei uns. Druck, Plott, Schilder und Folien fertigt eine Partnerwerkstatt in Berlin, die Montage
+übernehmen Partnerbetriebe. Bau und Montage beleuchteter Werbeanlagen (Schilder- und Lichtreklamehersteller, Anlage A HwO)
+und elektrische Anschlüsse führen in die Handwerksrolle eingetragene Fachbetriebe aus; dazu Montagen mit Hubarbeitsbühne,
+Messestandbau und Fahrzeugfolierung (Teil- und Vollfolierung) durch spezialisierte Partner. Der Hinweis auf Partnerbetriebe
+soll sich aus der Werbung selbst ergeben (nicht erst aus Vertrag oder Impressum) – deshalb steht er im Footer jeder Seite und
+als Kasten auf den Leistungsseiten. Rechtsprechung dazu vor einer Verwendung in Rechtstexten am Volltext prüfen.
 
-Das Skript (idempotent, Marker `partner-hinweis` / `foot-partner`):
-1. setzt im Footer aller öffentlichen Seiten eine Zeile mit Link auf impressum.html#leistungserbringung,
-2. setzt auf Leuchtreklame-, Messe-, Fahrzeug-, Schilder- und Regionsseiten einen kurzen Hinweis vor das Kontaktformular,
+Das Skript (idempotent, Marker `partner-hinweis` / `foot-partner`, Fassung VERSION):
+1. setzt im Footer aller öffentlichen Seiten eine Zeile mit Link auf impressum.html#leistungserbringung –
+   eine vorhandene Zeile (auch eine ältere Fassung) wird durch die aktuelle ersetzt,
+2. setzt auf Leuchtreklame-, Messe-, Fahrzeug-, Schilder- und Regionsseiten einen kurzen Hinweis vor das Kontaktformular
+   (<section id="kontakt"> oder <div … id="kontakt">) – ein vorhandener Kasten (auch eine ältere Fassung) wird durch den
+   aktuellen Text ersetzt; steht er hinter dem Kontaktblock, wird er davor gesetzt (Dezember 2026, Audit H-07),
 3. ersetzt auf den Leuchtreklame-Seiten Formulierungen, die eigene Herstellung/Montage beleuchteter Anlagen behaupten
    (dieselben Texte stehen in tools/folien/nrw_pages.py, nrw_staedte.py und tools/seo/referenzen_einbau.py).
 
@@ -20,35 +23,48 @@ Aufruf: python3 tools/seo/partner_hinweis.py   (--dry zeigt nur, was sich änder
 import os, re, sys, glob
 
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
-AUSNAHMEN = ('admin/', 'tools/', 'node_modules/', 'data/', 'docs/', 'angebote/')
+AUSNAHMEN = ('admin/', 'tools/', 'node_modules/', 'data/', 'docs/', 'angebote/', 'intern/', 'destadsmuur/')   # destadsmuur: eigenständige Kundenseite (build_all.EIGENSTAENDIG)
+
+VERSION = 3   # Fassung der Texte; vorhandene Footer-Zeilen und Kästen werden immer auf die aktuelle Fassung gebracht
 
 FOOT = ('<p class="foot-partner" style="margin:1.1rem 0 0;font-size:13px;line-height:1.6;color:rgba(255,255,255,.75);max-width:100%">'
-        'Masar Werbeagentur plant, gestaltet und koordiniert Ihr Projekt. Arbeiten, für die eine Eintragung in die Handwerksrolle '
-        'oder eine Elektrofachkraft nötig ist – etwa Bau und Montage beleuchteter Werbeanlagen und elektrische Anschlüsse –, '
-        'führen eingetragene Partnerbetriebe in unserem Auftrag aus. '
+        'Masar Werbeagentur ist eine Werbeagentur und kein Handwerksbetrieb: Wir übernehmen Beratung, Gestaltung, Planung und '
+        'Projektkoordination. Druck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin, die Montage übernehmen '
+        'qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Werbeanlagen sowie elektrische Anschlüsse führen in die '
+        'Handwerksrolle eingetragene Fachbetriebe aus. '
         '<a href="/impressum.html#leistungserbringung" style="color:#58d0bd">Mehr zur Leistungserbringung</a></p>')
+FOOT_RE = re.compile(r'<p class="foot-partner"[^>]*>.*?</p>', re.S)
 
 TEXT = {
-    'licht': ('<strong>So arbeiten wir bei Leuchtreklame:</strong> Wir gestalten, planen und koordinieren Ihr Projekt und klären die Genehmigung. '
-              'Gebaut und montiert wird die beleuchtete Anlage von einem in die Handwerksrolle eingetragenen Partnerbetrieb; '
+    'licht': ('<strong>So arbeiten wir bei Leuchtreklame:</strong> Wir sind eine Werbeagentur und kein Handwerksbetrieb. '
+              'Wir gestalten, planen und koordinieren Ihr Projekt und klären die Genehmigung. '
+              'Gebaut und montiert wird die beleuchtete Anlage von einem in die Handwerksrolle eingetragenen Partnerbetrieb, '
               'den elektrischen Anschluss übernimmt ein eingetragener Elektrofachbetrieb aus unserem Partnernetz. '
-              'Ihr Vertragspartner und Ansprechpartner bleiben wir.'),
-    'messe': ('<strong>So arbeiten wir beim Messestand:</strong> Planung, 3D-Entwurf, Grafik und die Koordination von Auf- und Abbau liegen bei uns. '
-              'Elektroarbeiten am Stand und individuell gefertigte Bauteile, für die eine besondere Qualifikation nötig ist, '
-              'übernehmen qualifizierte Partnerbetriebe in unserem Auftrag. Ihr Vertragspartner und Ansprechpartner bleiben wir.'),
-    'fahrzeug': ('<strong>So arbeiten wir bei Fahrzeugen:</strong> Gestaltung, Druckdaten und die Steuerung des Projekts liegen bei uns. '
-                 'Vollfolierungen und Arbeiten, die eine besondere Ausrüstung oder Qualifikation erfordern, setzen wir mit spezialisierten '
-                 'Partnerbetrieben aus unserem Netzwerk um. Ihr Vertragspartner und Ansprechpartner bleiben wir.'),
-    'allg': ('<strong>Wer was ausführt:</strong> Wir planen, gestalten und koordinieren Ihr Projekt. Arbeiten, für die eine Eintragung in die '
-             'Handwerksrolle oder eine besondere Qualifikation nötig ist – etwa Bau und Montage beleuchteter Anlagen, elektrische Anschlüsse '
-             'oder Montagen mit Hubarbeitsbühne –, führen qualifizierte Partnerbetriebe in unserem Auftrag aus. '
-             'Ihr Vertragspartner und Ansprechpartner bleiben wir.'),
+              'Ihr Ansprechpartner für das ganze Projekt bleiben wir.'),
+    'messe': ('<strong>So arbeiten wir beim Messestand:</strong> Wir sind eine Werbeagentur und kein Messebau- oder Handwerksbetrieb. '
+              'Planung, 3D-Entwurf, Grafik und die Koordination von Auf- und Abbau liegen bei uns. '
+              'Stand, Bauteile und Druck fertigen qualifizierte Partnerbetriebe und unsere Partnerwerkstatt in Berlin, '
+              'Auf- und Abbau führen unsere Messebau-Partner aus, Elektroarbeiten am Stand eingetragene Fachbetriebe. '
+              'Ihr Ansprechpartner für das ganze Projekt bleiben wir.'),
+    'fahrzeug': ('<strong>So arbeiten wir bei Fahrzeugen:</strong> Wir sind eine Werbeagentur und kein Handwerksbetrieb. '
+                 'Gestaltung, Druckdaten und die Steuerung des Projekts liegen bei uns. Die Folien entstehen in unserer Partnerwerkstatt in Berlin; '
+                 'Beschriftung und Folierung – Teilbeschriftungen ebenso wie Vollfolierungen – führen spezialisierte Partnerbetriebe '
+                 'aus unserem Netzwerk aus. Ihr Ansprechpartner für das ganze Projekt bleiben wir.'),
+    'allg': ('<strong>Wer was ausführt:</strong> Wir sind eine Werbeagentur und kein Handwerksbetrieb: Wir beraten, gestalten, planen '
+             'und koordinieren Ihr Projekt. Druck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin, die Montage '
+             'übernehmen qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Anlagen und elektrische Anschlüsse führen in die '
+             'Handwerksrolle eingetragene Fachbetriebe aus, Montagen mit Hubarbeitsbühne spezialisierte Partner. '
+             'Ihr Ansprechpartner für das ganze Projekt bleiben wir.'),
 }
 LINK = ' <a href="/impressum.html#leistungserbringung" style="color:#177567;font-weight:600">Mehr dazu</a>'
+# vorhandener Kasten – jede Fassung (ohne oder mit Versionsnummer im Marker)
+BOX_RE = re.compile(r'<!-- partner-hinweis(?: v\d+)? -->\n<div class="partner-hinweis"[^>]*><p[^>]*>.*?</p></div>\n', re.S)
+# Kontaktblock: <section id="kontakt"> (Leistungsseiten) oder <div class="cta-strip" id="kontakt"> (NRW-, Städte-, Brandenburg-Seiten)
+KONTAKT_RE = re.compile(r'<(?:section|div)\b[^>]*\bid="kontakt"')
 
 
 def box(art):
-    return ('<!-- partner-hinweis -->\n<div class="partner-hinweis" role="note" style="max-width:1100px;margin:2rem auto;padding:0 16px;box-sizing:border-box">'
+    return (f'<!-- partner-hinweis v{VERSION} -->\n<div class="partner-hinweis" role="note" style="max-width:1100px;margin:2rem auto;padding:0 16px;box-sizing:border-box">'
             '<p style="margin:0;background:#f4f7f7;border-left:4px solid #58d0bd;border-radius:10px;padding:1rem 1.2rem;'
             f'font-size:15px;line-height:1.6;color:#1a2a2a">{TEXT[art]}{LINK}</p></div>\n')
 
@@ -69,14 +85,14 @@ def art_fuer(rel):
     return None
 
 
-# Leuchtreklame-Seiten: eigene Herstellung/Montage beleuchteter Anlagen nicht behaupten
+# Leuchtreklame-Seiten: eigene Herstellung/Montage beleuchteter Anlagen nicht behaupten.
+# Schlüssel = Texte, wie sie die Generatoren (nrw_pages.py, nrw_staedte.py) erzeugen – ältere Fassungen bleiben als Schlüssel stehen.
 LICHT_ERSETZEN = [
     ('So sehen Arbeiten aus, die wir gebaut und montiert haben.',
      'So sehen Projekte aus, die wir geplant und mit unseren Partnerbetrieben umgesetzt haben.'),
-    ('Leuchtreklame <em>aus unseren Projekten</em>', 'Leuchtreklame <em>aus unseren Projekten</em>'),
-    ('Leuchtreklame aus unseren Projekten', 'Leuchtreklame aus unseren Projekten'),
-    ('Außenwerbung aus unseren Projekten', 'Außenwerbung aus unseren Projekten'),
     ('Alles aus einer Hand – Gestaltung, Produktion und Montage durch unser Team in NRW.',
+     'Alles aus einer Hand – Gestaltung und Koordination durch uns, Bau, Montage und Anschluss durch eingetragene Partnerbetriebe.'),
+    ('Alles aus einer Hand – Gestaltung und Koordination durch uns, Fertigung in unserer Partnerwerkstatt, Montage durch Partnerbetriebe in NRW.',
      'Alles aus einer Hand – Gestaltung und Koordination durch uns, Bau, Montage und Anschluss durch eingetragene Partnerbetriebe.'),
     ('Nach Ihrer Freigabe produzieren wir und montieren am vereinbarten Termin bei Ihnen.',
      'Nach Ihrer Freigabe fertigt ein eingetragener Partnerbetrieb die Anlage und montiert sie am vereinbarten Termin bei Ihnen.'),
@@ -84,12 +100,16 @@ LICHT_ERSETZEN = [
      'Den Anschluss an das Hausnetz übernimmt ein eingetragener Elektrofachbetrieb aus unserem Partnernetz;'),
     ('Ihren verbindlichen Festpreis inklusive Montage durch unser Team in NRW bekommen Sie',
      'Ihren verbindlichen Festpreis inklusive Montage durch eingetragene Partnerbetriebe bekommen Sie'),
+    ('Ihren verbindlichen Festpreis inklusive Montage durch unsere Partnerbetriebe in NRW bekommen Sie',
+     'Ihren verbindlichen Festpreis inklusive Montage durch eingetragene Partnerbetriebe bekommen Sie'),
     ('Wir gestalten, produzieren und klären vorab, was an Ihrer Fassade erlaubt ist – unser Team in NRW misst auf und montiert bei Ihnen vor Ort.',
-     'Wir gestalten, klären vorab, was an Ihrer Fassade erlaubt ist, und koordinieren alles Weitere – unser Team in NRW misst bei Ihnen auf, Bau, Montage und Anschluss übernehmen eingetragene Partnerbetriebe.'),
+     'Wir gestalten, klären vorab, was an Ihrer Fassade erlaubt ist, und koordinieren alles Weitere – Aufmaß, Bau, Montage und Anschluss übernehmen eingetragene Partnerbetriebe vor Ort.'),
     ('Unser Team in NRW kommt für Aufmaß und Montage zu Ihnen.',
-     'Unser Team in NRW kommt zum Aufmaß zu Ihnen, die Montage übernimmt ein eingetragener Partnerbetrieb.'),
+     'Aufmaß und Montage übernimmt ein eingetragener Partnerbetrieb vor Ort.'),
+    ('Für Aufmaß und Montage kommen unsere Partnerbetriebe in NRW zu Ihnen.',
+     'Aufmaß und Montage übernimmt ein eingetragener Partnerbetrieb vor Ort.'),
     ('Unser Team in NRW misst auf und montiert bei Ihnen vor Ort.',
-     'Unser Team in NRW misst bei Ihnen auf, die Montage übernimmt ein eingetragener Partnerbetrieb.'),
+     'Aufmaß und Montage übernimmt ein eingetragener Partnerbetrieb vor Ort.'),
     ('Wir gestalten, klären die Genehmigung und unser Team in NRW montiert bei Ihnen vor Ort.',
      'Wir gestalten, klären die Genehmigung und koordinieren Bau und Montage mit eingetragenen Partnerbetrieben vor Ort.'),
     ('Genehmigung geprüft, Montage durch unser Team vor Ort.', 'Genehmigung geprüft, Montage durch eingetragene Partnerbetriebe.'),
@@ -97,8 +117,10 @@ LICHT_ERSETZEN = [
 ]
 LICHT_RE = [
     (re.compile(r'Ja\. Unser Team in NRW kommt für Aufmaß und Montage zu Ihnen – '),
-     'Ja. Unser Team in NRW kommt zum Aufmaß zu Ihnen, die Montage übernimmt ein eingetragener Partnerbetrieb – '),
+     'Ja. Aufmaß und Montage übernimmt ein eingetragener Partnerbetrieb vor Ort – '),
     (re.compile(r'Unser Team montiert bei Ihnen in ([A-ZÄÖÜ][\wäöüß-]+)\.'),
+     r'Die Montage in \1 übernimmt ein eingetragener Partnerbetrieb.'),
+    (re.compile(r'Die Montage übernehmen unsere Partnerbetriebe in ([A-ZÄÖÜ][\wäöüß-]+)\.'),
      r'Die Montage in \1 übernimmt ein eingetragener Partnerbetrieb.'),
 ]
 
@@ -111,12 +133,23 @@ def bearbeiten(rel, s):
             neu = neu.replace(alt, ers)
         for muster, ers in LICHT_RE:
             neu = muster.sub(ers, neu)
-    if art and 'partner-hinweis' not in neu:
-        m = re.search(r'<section[^>]*\bid="kontakt"', neu)
-        pos = m.start() if m else neu.find('</main>')
-        if pos > 0:
-            neu = neu[:pos] + box(art) + neu[pos:]
-    if 'foot-partner' not in neu and '<div class="foot-bottom">' in neu:
+    if art:
+        b, k = BOX_RE.search(neu), KONTAKT_RE.search(neu)
+        if b and k and b.start() > k.start():
+            # Kasten steht hinter dem Kontaktblock (ältere Fassung fand <div class="cta-strip" id="kontakt"> nicht und setzte
+            # ihn vor </main>) → einmal vor den Kontaktblock verschieben (Audit H-07); danach wird er dort erneuert.
+            neu = neu[:b.start()] + neu[b.end():]
+            k = KONTAKT_RE.search(neu)
+            neu = neu[:k.start()] + box(art) + neu[k.start():]
+        elif b:
+            neu = BOX_RE.sub(lambda _m: box(art), neu, count=1)
+        elif 'partner-hinweis' not in neu:
+            pos = k.start() if k else neu.find('</main>')
+            if pos > 0:
+                neu = neu[:pos] + box(art) + neu[pos:]
+    if FOOT_RE.search(neu):
+        neu = FOOT_RE.sub(lambda _m: FOOT, neu, count=1)
+    elif '<div class="foot-bottom">' in neu:
         neu = neu.replace('<div class="foot-bottom">', FOOT + '\n    <div class="foot-bottom">', 1)
     return neu
 

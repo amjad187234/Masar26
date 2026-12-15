@@ -89,7 +89,7 @@ WERKZEUG = f'''    <div class="kf" id="konfig">
         <p class="kf-gen" id="kf-gen"></p>
         <div class="kf-act">
           <button type="button" class="btn btn-teal" id="kf-anfrage">Festpreis-Angebot anfordern</button>
-          <button type="button" class="btn kf-btn2" id="kf-wa">Per WhatsApp senden</button>
+          <button type="button" class="btn kf-btn2" id="kf-wa">Anfrage per WhatsApp senden</button>
           <button type="button" class="kf-again" id="kf-png">Vorschau speichern (PNG)</button>
         </div>
         <p class="kf-small">Die Vorschau ist eine Näherung. Vor der Fertigung bekommen Sie einen maßstabsgerechten Entwurf zur Freigabe.</p>
@@ -213,7 +213,7 @@ P = dict(file='leuchtbuchstaben-konfigurator.html', crumb='Konfigurator', img='k
  ],
  preis_h2='Was kostet <em>mein Schild?</em>',
  preis_html=table('Startpreise Schilder', ['Leistung', 'Berlin', 'NRW'], [
-     ['Leuchtbuchstaben (je Buchstabe)', 'ab 149&nbsp;€', 'ab 179&nbsp;€'], ['Einzelbuchstaben', 'ab 119&nbsp;€', 'ab 139&nbsp;€'],
+     ['Leuchtbuchstaben (je Buchstabe)', 'ab 149&nbsp;€', 'ab 179&nbsp;€'], ['Einzelbuchstaben (je Buchstabe)', 'ab 119&nbsp;€', 'ab 139&nbsp;€'],
      ['Firmenschild', 'ab 149&nbsp;€', 'ab 179&nbsp;€'], ['Schaufensterbeschriftung', 'ab 149&nbsp;€', 'ab 179&nbsp;€']]) + '''
 <p style="margin-top:1.2rem">Alle Preise netto zzgl. 19&nbsp;% MwSt., Startpreise für einfache Ausführungen. Den genauen Preis bestimmen Größe, Material, Licht, Montage und Genehmigung. Schicken Sie uns Ihren Entwurf aus dem Konfigurator – Sie bekommen ein <strong>Festpreis-Angebot</strong>, in der Regel innerhalb von 24 Stunden.</p>''',
  recht_ey='So rechnen wir', recht_h2='Lesbarkeit und <em>Genehmigung</em>', recht_sub=None,
@@ -259,6 +259,6 @@ if __name__ == '__main__':
     s = s.replace('<a href="#kontakt" class="btn btn-teal">Angebot anfordern</a>', '<a href="#planen" class="btn btn-teal">Jetzt Schild planen</a>', 1)
     s = s.replace('Kostenloses Angebot <em>anfordern</em>', 'Festpreis-Angebot <em>für Ihren Entwurf</em>', 1)
     s = s.replace('</head>', CSS + '\n<script type="application/ld+json">\n' + json.dumps(APP, ensure_ascii=False, indent=2) + '\n</script>\n</head>', 1)
-    s = s.replace('</body>', '<script src="/konfigurator.js?v=3" defer></script>\n</body>', 1)
+    s = s.replace('</body>', '<script src="/konfigurator.js?v=4" defer></script>\n</body>', 1)
     open(path, 'w', encoding='utf-8').write(s)
     print(f, len(s))

@@ -39,11 +39,23 @@ return [
     // 'telegram_token' => '123456789:ABC…',
     // 'telegram_chat'  => '123456789',
 
+    // ── Zeitplan cron.php (Erinnerungs-E-Mail 24 h vor dem Termin, IndexNow, Telegram-Berichte) ──
+    // Eigener geheimer Schlüssel, mindestens 24 Zeichen – /admin/anfragen.php → Einstellungen schlägt einen vor
+    // und zeigt danach den fertigen Cronjob-Befehl. Ohne cron_key gilt weiter der aus dem Telegram-Token abgeleitete Schlüssel.
+    // 'cron_key' => 'HIER-EINEN-LANGEN-ZUFAELLIGEN-SCHLUESSEL-EINTRAGEN',
+
+    // ── Vorschau/Staging – NUR in der Konfiguration einer Vorschau-Kopie, nie auf der Live-Website ──
+    // 'vorschau' => true,   // keine E-Mail, kein Telegram, kein IndexNow (alles wird nur unterdrückt, nicht gesendet)
+
+    // ── Private Kalkulation /admin/kalkulation.php – eigene Werte nur hier eintragen, nie ins Repository ──
+    // 'kalk_zielmarge_prozent'    => <eigener Wert>,   // Zielmarge in Prozent (Startwert für neue Kalkulationen)
+    // 'kalk_warnschwelle_prozent' => <eigener Wert>,   // darunter erscheint ein deutlicher Warnhinweis
+
     // ── KI-Chatbot-Generator (Versuch) ──
     // Ohne Schlüssel bleibt der Generator auf der Website unsichtbar. Schlüssel aus der Anthropic Console;
     // dort zusätzlich ein monatliches Ausgabenlimit setzen. Prüfung: /admin/ki-check.php
     // 'anthropic_key'       => 'sk-ant-…',
     // 'ki_generator_budget' => 10,                  // Obergrenze je Monat (ca. Euro), danach pausiert der Generator
-    // 'ki_generator_model'  => 'claude-haiku-5-5',  // günstigstes Modell (Standard)
+    // 'ki_generator_model'  => 'claude-haiku-5-5',  // günstigstes Modell (Standard); erlaubt: claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5
     // 'ki_generator_aus'    => true,                // Notschalter
 ];

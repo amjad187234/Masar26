@@ -9,7 +9,7 @@
   "leuchtreklamen.webp",
   "Werbeagentur Hamburg",
   "Werbeagentur für Hamburg",
-  "Schilder · Leuchtreklame · Folien · Druck · Design"
+  "Schaufenster · Schilder · Leuchtreklame · Folien"
  ],
  "blog/werbeanlage-koeln.html": [
   "leuchtreklamen.webp",
@@ -244,5 +244,107 @@
   "KI für Handwerker",
   "Keine Anfrage geht mehr verloren",
   "Anfrage-Assistent, Online-Termine, Nachricht aufs Handy"
+ ],
+ "ueber-uns.html": [
+  null,
+  "Über uns",
+  "Ein Ansprechpartner für Ihre Werbung",
+  "Masar Werbeagentur · Berlin-Wedding"
+ ],
+ "einsatzgebiete.html": [
+  "aussenwerbung.webp",
+  "Standort & Einsatzgebiete",
+  "Berlin, Brandenburg & NRW",
+  "Studio in Berlin-Wedding · Partnerbetriebe vor Ort"
+ ],
+ "fahrzeugbeschriftung-nrw.html": [
+  "fahrzeug.webp",
+  "Fahrzeugbeschriftung",
+  "Fahrzeugbeschriftung NRW",
+  "Partner vor Ort · ab 340 € netto"
+ ],
+ "leuchtreklame-nrw.html": [
+  "leuchtreklamen.webp",
+  "Nordrhein-Westfalen",
+  "Leuchtreklame NRW",
+  "Partner vor Ort · Genehmigung geprüft"
+ ],
+ "lkw-beschriftung-nrw.html": [
+  "lkw-beschriftung.webp",
+  "Nordrhein-Westfalen",
+  "LKW-Beschriftung NRW",
+  "Partner vor Ort · Montage auf Ihrem Hof"
+ ],
+ "werbeagentur-nrw.html": [
+  "leuchtreklamen.webp",
+  "Nordrhein-Westfalen",
+  "Werbeagentur NRW",
+  "Partnerbetriebe vor Ort · Werbetechnik, Druck & Design"
+ ],
+ "werbetechnik-berlin-wedding.html": [
+  "aussenwerbung.webp",
+  "Berlin-Wedding",
+  "Werbetechnik Berlin-Wedding",
+  "Studio & Beratung vor Ort"
+ ],
+ "leuchtreklame-bochum.html": [
+  "leuchtreklamen.webp",
+  "Leuchtreklame",
+  "Leuchtreklame Bochum",
+  "ab 179 € / Buchstabe netto · Montage vor Ort"
+ ],
+ "leuchtreklame-dortmund.html": [
+  "leuchtreklamen.webp",
+  "Leuchtreklame",
+  "Leuchtreklame Dortmund",
+  "ab 179 € / Buchstabe netto · Montage vor Ort"
+ ],
+ "leuchtreklame-duesseldorf.html": [
+  "leuchtreklamen.webp",
+  "Leuchtreklame",
+  "Leuchtreklame Düsseldorf",
+  "ab 179 € / Buchstabe netto · Montage vor Ort"
+ ],
+ "leuchtreklame-essen.html": [
+  "leuchtreklamen.webp",
+  "Leuchtreklame",
+  "Leuchtreklame Essen",
+  "ab 179 € / Buchstabe netto · Montage vor Ort"
+ ],
+ "leuchtreklame-koeln.html": [
+  "leuchtreklamen.webp",
+  "Leuchtreklame",
+  "Leuchtreklame Köln",
+  "ab 179 € / Buchstabe netto · Montage vor Ort"
+ ],
+ "pvc-banner-berlin.html": [
+  "pvc-banner.webp",
+  "Bannerdruck",
+  "PVC-Banner Berlin",
+  "ab 29 € / m² netto · mit oder ohne Ösen"
+ ],
+ "pvc-banner-nrw.html": [
+  "pvc-banner.webp",
+  "Nordrhein-Westfalen",
+  "PVC-Banner NRW",
+  "ab 34 € / m² netto · Montage vor Ort"
+ ],
+ "projekt-schaufensterfolie-hamburg.html": [
+  "referenzen/schaufensterfolie-store-hamburg-01.webp",
+  "Referenz · Hamburg",
+  "Store-Eröffnung in Hamburg",
+  "Schaufensterfolie innen, Logo und „Opening Soon“ außen"
+ ],
+ "werbeprojekte-filialisten.html": [
+  "aussenwerbung.webp",
+  "Für Filialisten & Marken",
+  "Werbeprojekte für Filialisten",
+  "Ein Ansprechpartner · Berlin · Brandenburg · Hamburg · NRW"
+ ],
+ "index.html": [
+  "leuchtreklamen.webp",
+  "Full-Service-Werbeagentur",
+  "Werbeagentur Berlin",
+  "Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung."
  ]
 }

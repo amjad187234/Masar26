@@ -11,7 +11,7 @@ P = dict(file='lkw-beschriftung-berlin.html', crumb='LKW-Beschriftung', img='lkw
  desc='LKW-Beschriftung in Berlin für Unternehmen: Fahrerhaus, Kofferaufbau, bedruckte Plane oder Vollfolierung – mit Gestaltung, Produktion und Montage bei Ihnen vor Ort.',
  service_type='LKW-Beschriftung', schema_name='LKW-Beschriftung in Berlin',
  badge='LKW-Beschriftung · Berlin', h1='LKW-Beschriftung <em>Berlin</em>',
- sub='Ein LKW ist jeden Tag auf Autobahn, Stadtstraße und Rampe unterwegs – und damit eine der größten Werbeflächen, die ein Unternehmen haben kann. Wir gestalten, produzieren und montieren die Beschriftung für Fahrerhaus, Kofferaufbau und Plane. Die Montage machen wir bei Ihnen vor Ort in Berlin und Umgebung.',
+ sub='Ein LKW ist jeden Tag auf Autobahn, Stadtstraße und Rampe unterwegs – und damit eine der größten Werbeflächen, die ein Unternehmen haben kann. Wir gestalten die Beschriftung für Fahrerhaus, Kofferaufbau und Plane und koordinieren Produktion und Montage. Montiert wird bei Ihnen vor Ort in Berlin und Umgebung.',
  trust='Fahrerhaus · Kofferaufbau · Plane · Vollfolierung · Flotten',
  usp=['Montage bei Ihnen vor Ort', 'Gestaltung aus einer Hand', 'Einzelfahrzeug bis Flotte', 'Angebot in 24 h'],
  wa='Hallo, ich interessiere mich für eine LKW-Beschriftung. Ich schicke Ihnen Fotos des Fahrzeugs.',
@@ -50,16 +50,16 @@ P = dict(file='lkw-beschriftung-berlin.html', crumb='LKW-Beschriftung', img='lkw
 <p><strong>Licht, Kennzeichen, Scheiben:</strong> Leuchten, Rückstrahler und Kennzeichen bleiben frei. Auch das Sichtfeld des Fahrers durch Front- und Seitenscheiben bleibt unbeklebt.</p>
 <p><strong>Plane:</strong> Folie auf einer vorhandenen Plane hält nur, wenn die Plane in gutem Zustand ist; Folienhersteller geben die volle Gewährleistung oft nur auf neuen Planen. Bei älteren Planen ist eine neue, bedruckte Plane meist die bessere Lösung.</p>
 <p><strong>Abgestellte Werbefahrzeuge:</strong> Ein LKW mit Werbung darf ganz normal am Straßenrand parken. Wird ein Fahrzeug oder Anhänger aber vor allem zu Werbezwecken im öffentlichen Straßenraum abgestellt, kann das eine genehmigungspflichtige Sondernutzung sein.</p>
-<p><strong>Montage bei Ihnen:</strong> Wir kommen zu Ihnen. Für die Montage brauchen wir einen überdachten, trockenen Platz, an dem das Fahrzeug für die Dauer der Arbeiten stehen kann – zum Beispiel eine Halle oder ein Carport. Folie lässt sich nicht bei Regen und nicht bei großer Kälte verkleben.</p>''',
+<p><strong>Montage bei Ihnen:</strong> Montiert wird bei Ihnen vor Ort. Für die Montage brauchen wir einen überdachten, trockenen Platz, an dem das Fahrzeug für die Dauer der Arbeiten stehen kann – zum Beispiel eine Halle oder ein Carport. Folie lässt sich nicht bei Regen und nicht bei großer Kälte verkleben.</p>''',
  ablauf=[
   ('Fotos & Maße', 'Sie schicken uns Fotos des Fahrzeugs von allen Seiten, die Maße des Aufbaus und Ihr Logo – per WhatsApp oder Formular.'),
   ('Entwurf', 'Wir gestalten das Design auf einer Ansicht Ihres Fahrzeugtyps – Sie sehen vorher, wie der LKW aussehen wird.'),
   ('Festpreis & Termin', 'Sie bekommen ein schriftliches Angebot und wir vereinbaren den Montagetermin bei Ihnen vor Ort.'),
-  ('Produktion & Montage', 'Wir produzieren Folie oder Plane und montieren am vereinbarten Tag bei Ihnen.'),
+  ('Produktion & Montage', 'Folie oder Plane werden produziert und am vereinbarten Tag bei Ihnen montiert – durch unsere Partnerbetriebe.'),
  ],
  faq_h2='LKW-Beschriftung – <em>Fragen &amp; Antworten</em>',
  faq=[
-  ('Kommen Sie zu uns auf den Hof?', 'Ja. Wir montieren bei Ihnen vor Ort in Berlin und Umgebung. Wichtig ist ein überdachter, trockener Platz, an dem das Fahrzeug während der Montage stehen kann.'),
+  ('Kommen Sie zu uns auf den Hof?', 'Ja. Montiert wird bei Ihnen vor Ort in Berlin und Umgebung. Wichtig ist ein überdachter, trockener Platz, an dem das Fahrzeug während der Montage stehen kann.'),
   ('Wie lange steht der LKW still?', 'Das hängt vom Umfang ab. Eine Fahrerhaus-Beschriftung ist deutlich schneller erledigt als eine Vollfolierung. Die Dauer nennen wir Ihnen im Angebot, damit Sie die Tour planen können.'),
   ('Plane bedrucken oder Folie auf die Plane?', 'Ist die Plane neu oder in gutem Zustand, ist Folie möglich. Bei älteren Planen empfehlen wir eine neue bedruckte Plane – sie hält besser und lässt sich besser falten und öffnen.'),
   ('Lässt sich die Beschriftung wieder entfernen?', 'Ja. Folienbeschriftung lässt sich später wieder entfernen, zum Beispiel beim Verkauf oder Leasing-Rückgabe. Wie leicht das geht, hängt von Folie, Alter und Lackzustand ab.'),
@@ -108,9 +108,9 @@ N.update(file='lkw-beschriftung-nrw.html', crumb='LKW-Beschriftung NRW',
  desc='LKW-Beschriftung in NRW: Fahrerhaus, Koffer, Planendruck und Vollfolierung für Speditionen in Düsseldorf, Köln und im Ruhrgebiet – Montage vor Ort.',
  service_type='LKW-Beschriftung', schema_name='LKW-Beschriftung in NRW',
  badge='LKW-Beschriftung · NRW', h1='LKW-Beschriftung <em>NRW</em>',
- sub='Zwischen Rhein und Ruhr sind jeden Tag unzählige LKW unterwegs – auf der A1, A2, A3 und A40, in den Häfen und Gewerbegebieten. Machen Sie Ihre Fahrzeuge zur Werbefläche: Wir gestalten und produzieren die Beschriftung für Fahrerhaus, Kofferaufbau und Plane, unser Team in NRW montiert sie bei Ihnen vor Ort.',
+ sub='Zwischen Rhein und Ruhr sind jeden Tag unzählige LKW unterwegs – auf der A1, A2, A3 und A40, in den Häfen und Gewerbegebieten. Machen Sie Ihre Fahrzeuge zur Werbefläche: Wir gestalten die Beschriftung für Fahrerhaus, Kofferaufbau und Plane, unsere Montagepartner in NRW bringen sie bei Ihnen vor Ort an.',
  trust='Düsseldorf · Köln · Ruhrgebiet · Bonn · Wuppertal',
- usp=['Team vor Ort in NRW', 'Montage auf Ihrem Hof', 'Einzelfahrzeug bis Flotte', 'Angebot in 24 h'],
+ usp=['Partnerbetriebe vor Ort in NRW', 'Montage auf Ihrem Hof', 'Einzelfahrzeug bis Flotte', 'Angebot in 24 h'],
  wa='Hallo, ich interessiere mich für eine LKW-Beschriftung in NRW. Ich schicke Ihnen Fotos des Fahrzeugs.',
  angles_ey='Warum LKW', angles_h2='Ihr LKW wirbt <em>auf jeder Tour</em>',
  angles_sub='NRW ist eine der verkehrsreichsten Regionen Deutschlands. Ihr Fahrzeug ist dort jeden Tag sichtbar.',
@@ -128,10 +128,10 @@ N.update(file='lkw-beschriftung-nrw.html', crumb='LKW-Beschriftung NRW',
   ('Fotos & Maße', 'Sie schicken uns Fotos des Fahrzeugs von allen Seiten, die Maße des Aufbaus und Ihr Logo – per WhatsApp oder E-Mail.'),
   ('Entwurf', 'Wir gestalten das Design auf einer Ansicht Ihres Fahrzeugtyps – Sie sehen vorher, wie der LKW aussehen wird.'),
   ('Festpreis & Termin', 'Sie bekommen ein schriftliches Angebot, und wir vereinbaren den Montagetermin bei Ihnen in NRW.'),
-  ('Montage vor Ort', 'Unser Team in NRW montiert am vereinbarten Tag auf Ihrem Hof oder in Ihrer Halle.'),
+  ('Montage vor Ort', 'Unsere Montagepartner in NRW montieren am vereinbarten Tag auf Ihrem Hof oder in Ihrer Halle.'),
  ],
  faq=[
-  ('In welchen Städten in NRW beschriften Sie LKW?', 'Schwerpunkt sind Düsseldorf, Köln, Dortmund, Essen und Bochum, dazu Duisburg, Wuppertal, Bonn und die Städte dazwischen. Unser Team in NRW kommt für die Montage zu Ihnen. Unser Firmensitz ist in Berlin.'),
+  ('In welchen Städten in NRW beschriften Sie LKW?', 'Schwerpunkt sind Düsseldorf, Köln, Dortmund, Essen und Bochum, dazu Duisburg, Wuppertal, Bonn und die Städte dazwischen. Für die Montage kommen unsere Partnerbetriebe in NRW zu Ihnen. Unser Firmensitz ist in Berlin.'),
   ('Kommen Sie zu uns auf den Hof?', 'Ja. Die Montage erfolgt bei Ihnen vor Ort. Wichtig ist ein überdachter, trockener Platz, an dem das Fahrzeug während der Montage stehen kann – zum Beispiel eine Halle.'),
   ('Wie lange steht der LKW still?', 'Das hängt vom Umfang ab. Eine Fahrerhaus-Beschriftung ist deutlich schneller erledigt als eine Vollfolierung. Die Dauer nennen wir im Angebot, damit Sie die Touren planen können.'),
   ('Plane bedrucken oder Folie auf die Plane?', 'Ist die Plane neu oder in gutem Zustand, ist Folie möglich. Bei älteren Planen empfehlen wir eine neue bedruckte Plane – sie hält besser und lässt sich besser öffnen und falten.'),
@@ -141,10 +141,10 @@ N.update(file='lkw-beschriftung-nrw.html', crumb='LKW-Beschriftung NRW',
  links=[('/fahrzeugbeschriftung-nrw.html', 'Fahrzeugbeschriftung NRW'), ('/werbeagentur-nrw.html', 'Werbeagentur NRW'), ('/werbeagentur-duesseldorf.html', 'Düsseldorf'),
         ('/werbeagentur-koeln.html', 'Köln'), ('/werbeagentur-dortmund.html', 'Dortmund'), ('/werbeagentur-essen.html', 'Essen'), ('/werbeagentur-bochum.html', 'Bochum'),
         ('/blog/fahrzeugbeschriftung-tipps.html', 'Fahrzeugbeschriftung: 7 Tipps')],
- form_sub='Schicken Sie uns Fotos des Fahrzeugs, die Maße des Aufbaus und Ihr Logo – Sie bekommen innerhalb von 24 Stunden ein Angebot. Unser Team in NRW montiert bei Ihnen vor Ort.',
+ form_sub='Schicken Sie uns Fotos des Fahrzeugs, die Maße des Aufbaus und Ihr Logo – Sie bekommen innerhalb von 24 Stunden ein Angebot. Unsere Montagepartner in NRW montieren bei Ihnen vor Ort.',
  subject='Anfrage LKW-Beschriftung NRW (Website)', msg_ph='z. B. 3 Sattelzüge mit Curtainsider, Logo auf Fahrerhaus und Plane, Montage auf unserem Hof in Duisburg',
- sticky=('LKW-Beschriftung NRW', 'Team vor Ort, Montage auf Ihrem Hof'))
-N['recht_html'] = P['recht_html'].replace('<p><strong>Montage bei Ihnen:</strong> Wir kommen zu Ihnen.', '<p><strong>Montage bei Ihnen:</strong> Unser Team in NRW kommt zu Ihnen.')
+ sticky=('LKW-Beschriftung NRW', 'Partner vor Ort, Montage auf Ihrem Hof'))
+N['recht_html'] = P['recht_html'].replace('<p><strong>Montage bei Ihnen:</strong> Montiert wird bei Ihnen vor Ort.', '<p><strong>Montage bei Ihnen:</strong> Unsere Partnerbetriebe in NRW kommen zu Ihnen.')
 
 def nrw_kontakt(f):
     """NRW: WhatsApp und E-Mail statt Telefon in Navigation und mobilem Menü (wie fahrzeugbeschriftung-nrw)."""

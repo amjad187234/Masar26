@@ -13,26 +13,26 @@ A, Z = '<!-- slides:start -->', '<!-- slides:ende -->'
 
 # (Datei ohne .webp, Bildunterschrift, Alt-Text)
 KATEGORIEN = [
-    ('leuchtreklame', 'Leuchtreklame', 'Leuchtkästen, Leuchtbuchstaben und Ausleger – produziert und montiert.', [
+    ('leuchtreklame', 'Leuchtreklame', 'Leuchtkästen, Leuchtbuchstaben und Ausleger – geplant, gestaltet und mit eingetragenen Partnerbetrieben umgesetzt.', [
         ('leuchtreklame-berlin-08', 'Barbershop: Fassadenanlage am Eröffnungstag', 'Fassadenbeschriftung eines Barbershops in Berlin am Eröffnungstag'),
-        ('leuchtkasten-speisekarte-burgereat-01', 'Burger Eat: Leuchtkasten mit Speisekarte – von uns gestaltet, gedruckt und montiert', 'Hochformatiger Leuchtkasten mit beleuchteter Speisekarte „Unsere Burger“ von Burger Eat, bei Dunkelheit eingeschaltet'),
+        ('leuchtkasten-speisekarte-burgereat-01', 'Burger Eat: Leuchtkasten mit Speisekarte – von uns gestaltet und umgesetzt', 'Hochformatiger Leuchtkasten mit beleuchteter Speisekarte „Unsere Burger“ von Burger Eat, bei Dunkelheit eingeschaltet'),
         ('leuchtkasten-speisekarte-burgereat-02', 'Burger Eat: Leuchtkasten aus der Nähe, gut lesbar auch bei Dunkelheit', 'Nahaufnahme eines Leuchtkastens mit der Speisekarte „Unsere Burger – Rind & Chicken“ von Burger Eat'),
         ('leuchtreklame-berlin-05', 'Hinterleuchtetes Logo im Innenraum', 'Hinterleuchtetes Logoschild eines Barbershops an einer Innenwand in Berlin'),
         ('leuchtreklame-berlin-09', 'Fassadenschrift über einem Ladengeschäft', 'Goldfarbene Fassadenbeschriftung eines Juweliers in Berlin'),
-        ('buchstaben-3d-innen-01', '3D-Buchstaben aus Acryl über einem Saaleingang, montiert', 'Grüne 3D-Buchstaben „BBK LINDE – Begegnung – Beratung – Kultur“ an einer weißen Wand über einer Holztür'),
+        ('buchstaben-3d-innen-01', '3D-Buchstaben aus Acryl über einem Saaleingang, montiert', 'Grüne 3D-Buchstaben mit dem Namen einer Begegnungs- und Beratungsstätte an einer weißen Wand über einer Holztür'),
         ('leuchtreklame-berlin-04', 'Zweisprachige Anlage, deutsch und arabisch', 'Zweisprachige Leuchtwerbung für einen Eventsaal, deutsch und arabisch'),
         ('leuchtreklame-berlin-01', 'Leuchtlogo und Thekenfront in einem Food-Court', 'Leuchtendes Logo und beleuchtete Thekenfront eines Dessert-Ladens in Berlin'),
         ('leuchtreklame-berlin-03', 'Leuchtlogo über der Theke, daneben die Menü-Bildschirme', 'Rundes Leuchtlogo über einer Café-Theke neben zwei Menü-Bildschirmen'),
     ]),
     ('leuchtlogos', 'Runde Leuchtlogos & Ausleger', 'Ihr Logo als Leuchtkasten – rund oder eckig, einseitig oder als doppelseitiger Ausleger.', [
-        ('leuchtlogo-rund-bside-montiert-01', 'The B-Side Events, Berlin-Wedding: runder Leuchtausleger an der Fassade, montiert', 'Runder, leuchtender Ausleger mit dem Logo „The B-Side Events – Berlin Wedding“ an einer Betonfassade, daneben ein Baum im Herbstlaub'),
-        ('leuchtlogo-rund-bside-01', 'The B-Side Events, Berlin-Wedding: runder Leuchtausleger beim Lichttest', 'Runder, beleuchteter Ausleger mit dem Logo „The B-Side Events – Berlin Wedding“, Schallplatte und Tonarm, im Dunkeln leuchtend'),
+        ('leuchtlogo-rund-bside-montiert-01', 'Eventlocation in Berlin-Wedding: runder Leuchtausleger an der Fassade, montiert', 'Runder, leuchtender Ausleger mit dem Logo einer Eventlocation an einer Betonfassade, daneben ein Baum im Herbstlaub'),
+        ('leuchtlogo-rund-bside-01', 'Eventlocation in Berlin-Wedding: runder Leuchtausleger beim Lichttest', 'Runder, beleuchteter Ausleger mit dem Logo einer Eventlocation, Schallplatte und Tonarm, im Dunkeln leuchtend'),
         ('leuchtlogo-rund-burgereat-montiert-01', 'Burger Eat: runder Leuchtausleger und zwei Leuchtkästen mit Speisekarte, bei der Montage', 'Ladenfront von „Burger Eat“ bei Nacht: runder Leuchtausleger mit Logo an der Fassade und zwei beleuchtete Speisekarten-Leuchtkästen links und rechts vom Eingang, davor eine Leiter'),
         ('leuchtlogo-rund-burgereat-montiert-02', 'Burger Eat: Leuchtausleger an der Fassade, darunter die beleuchteten Speisekarten', 'Runder Leuchtausleger „Burger Eat“ an der Hausfassade, darunter zwei beleuchtete Speisekarten-Leuchtkästen am Eingang, im Vordergrund eine Leiter'),
         ('leuchtlogo-rund-burgereat-01', 'Burger Eat: runder Leuchtkasten mit Fotodruck, eingeschaltet', 'Runder Leuchtkasten mit Burger, Pommes und Getränk und dem Schriftzug „Burger Eat“, hell leuchtend'),
-        ('leuchtlogo-rund-bside-burgereat-01', 'Zwei doppelseitige Ausleger mit Wandhalter, fertig zur Montage', 'Zwei runde Leuchtausleger „The B-Side Events“ und „Burger Eat“ mit schwarzem Wandhalter und Kabel, an eine Wand gelehnt'),
+        ('leuchtlogo-rund-bside-burgereat-01', 'Zwei doppelseitige Ausleger mit Wandhalter, fertig zur Montage', 'Zwei runde Leuchtausleger (Eventlocation und „Burger Eat“) mit schwarzem Wandhalter und Kabel, an eine Wand gelehnt'),
         ('leuchtreklame-berlin-06', 'Ausleger über dem Eingang, während der Montage', 'Runder Ausleger eines Barbershops wird über dem Eingang montiert'),
-        ('leuchtkasten-rund-werkstatt-01', 'Feel Good Food by Omar: runder Leuchtkasten beim Testlauf', 'Runder schwarzer Leuchtkasten mit weiß leuchtendem Logo „Feel Good Food by Omar“ in der Werkstatt'),
+        ('leuchtkasten-rund-werkstatt-01', 'Gastronomie in Berlin: runder Leuchtkasten beim Testlauf', 'Runder schwarzer Leuchtkasten mit weiß leuchtendem Logo eines Gastronomiebetriebs beim Testlauf vor der Montage'),
     ]),
     ('schaufenster', 'Schaufenster & Folien', 'Beschriftung, Druckfolie und Milchglas – von innen oder außen verklebt.', [
         ('schaufensterfolie-store-hamburg-01', 'Oscar Jacobson, Hamburg: Store-Front vor der Eröffnung – rote Folie auf allen Scheiben, Logo und „Opening Soon“ außen', 'Rot leuchtende Schaufensterfront eines Stores in Hamburg bei Nacht mit schwarzem Logo „Oscar Jacobson“ und „Opening Soon“ auf beiden Fenstern, Symbol auf der Tür'),
@@ -40,14 +40,14 @@ KATEGORIEN = [
         ('schaufensterfolie-store-hamburg-04', 'Oscar Jacobson, Hamburg: die Front bei Tag, während der Montage', 'Schaufensterfront in Hamburg bei Tag: Tür, Oberlichter und rechtes Fenster bereits rot foliert, linkes Fenster noch frei'),
         ('schaufensterfolie-store-hamburg-03', 'Oscar Jacobson, Hamburg: Folie wird von innen verklebt', 'Monteur auf einer Leiter verklebt rote Transparentfolie von innen an einer hohen Schaufensterscheibe, daneben die bereits folierte Tür'),
         ('schaufensterfolie-store-hamburg-05', 'Oscar Jacobson, Hamburg: die Schrift wird von außen gesetzt', 'Monteur bringt abends die Webadresse als Folienschrift außen an der rot leuchtenden Schaufensterscheibe an'),
-        ('schaufensterbeschriftung-showroom-berlin-01', 'LAUFEN Berlin Gallery: weiße Schrift und Logo auf beiden Schaufenstern und der Tür, von innen montiert', 'Showroom-Front in Berlin mit weißer Folienschrift „BERLIN GALLERY“ und LAUFEN-Logo auf zwei großen Schaufenstern und der Eingangstür'),
-        ('schaufensterbeschriftung-showroom-berlin-02', 'LAUFEN Berlin Gallery: Folienschrift nach Brand Guide, exakt ausgerichtet', 'Nahaufnahme eines Schaufensters mit weißer Folienschrift „BERLIN GALLERY“ und LAUFEN-Logo, dahinter Showroom mit Leuchten'),
-        ('praxis-schaufenster-berlin-02', 'LIVE Physio, Berlin: Eröffnungsbeklebung, Logo-Blenden und Milchglas', 'Fertig beklebte Schaufensterfront einer neuen Physiotherapiepraxis in Berlin mit bedruckten Folien, Logo-Blenden und Milchglas'),
-        ('praxis-schaufenster-berlin-01', 'LIVE Physio, Berlin: unser Team bei der Montage', 'Schaufenster einer Physiotherapiepraxis mit bedruckter Folie; zwei Monteure kleben weitere Folie'),
-        ('schaufensterfolie-fahrschule-01', 'Fahrschule JAD: bedruckte Schaufensterfolie mit freiem Sichtfenster in der Mitte', 'Bedruckte Schaufensterfolie einer Fahrschule in Blau und Grün mit Leistungen, Website und freiem Sichtfenster'),
-        ('schaufensterfolie-fahrschule-montage-01', 'Fahrschule JAD: Schaufensterfolie direkt nach der Montage', 'Schaufenster einer Fahrschule mit frisch verklebter, bedruckter Folie in Blau und Grün, davor eine Leiter'),
+        ('schaufensterbeschriftung-showroom-berlin-01', 'Showroom einer Badmarke in Berlin: weiße Schrift und Logo auf beiden Schaufenstern und der Tür, von innen montiert', 'Showroom-Front in Berlin mit weißer Folienschrift und Markenlogo auf zwei großen Schaufenstern und der Eingangstür'),
+        ('schaufensterbeschriftung-showroom-berlin-02', 'Showroom einer Badmarke in Berlin: Folienschrift nach Brand Guide, exakt ausgerichtet', 'Nahaufnahme eines Schaufensters mit weißer Folienschrift und Markenlogo, dahinter Showroom mit Leuchten'),
+        ('praxis-schaufenster-berlin-02', 'Physiotherapiepraxis in Berlin: Eröffnungsbeklebung, Logo-Blenden und Milchglas', 'Fertig beklebte Schaufensterfront einer neuen Physiotherapiepraxis in Berlin mit bedruckten Folien, Logo-Blenden und Milchglas'),
+        ('praxis-schaufenster-berlin-01', 'Physiotherapiepraxis in Berlin: bei der Montage', 'Schaufenster einer Physiotherapiepraxis mit bedruckter Folie; zwei Monteure kleben weitere Folie'),
+        ('schaufensterfolie-fahrschule-01', 'Fahrschule in Berlin: bedruckte Schaufensterfolie mit freiem Sichtfenster in der Mitte', 'Bedruckte Schaufensterfolie einer Fahrschule in Blau und Grün mit Leistungen, Website und freiem Sichtfenster'),
+        ('schaufensterfolie-fahrschule-montage-01', 'Fahrschule in Berlin: Schaufensterfolie direkt nach der Montage', 'Schaufenster einer Fahrschule mit frisch verklebter, bedruckter Folie in Blau und Grün, davor eine Leiter'),
         ('fensterbeschriftung-praxis-gold-01', 'Praxis: Schriftzug und Logo in Gold auf dem Oberlicht der Eingangstür', 'Goldene Folienschrift „Physiotherapie“ mit Logo auf dem gewölbten Oberlicht einer Eingangstür'),
-        ('schaufensterbeschriftung-pflegedienst-berlin-01', 'Galileo Pflege GmbH, Berlin: Logo und Firmenname am Fenster, Öffnungszeiten an der Tür', 'Weiße Fensterbeschriftung eines ambulanten Pflegedienstes in Berlin mit Logo, Firmenname und Öffnungszeiten an der Tür'),
+        ('schaufensterbeschriftung-pflegedienst-berlin-01', 'Ambulanter Pflegedienst in Berlin: Logo und Firmenname am Fenster, Öffnungszeiten an der Tür', 'Weiße Fensterbeschriftung eines ambulanten Pflegedienstes in Berlin mit Logo, Firmenname und Öffnungszeiten an der Tür'),
         ('schaufensterbeschriftung-berlin-01', 'Kioskfront, vollflächig bedruckt', 'Vollflächig bedruckte Front eines Imbiss-Kiosks in Berlin'),
     ]),
     ('fahrzeuge', 'Fahrzeuge', 'Teilbeschriftung bis Vollfolierung – vom Transporter bis zum Imbisswagen.', [
@@ -60,16 +60,16 @@ KATEGORIEN = [
         ('fahrzeugfolierung-berlin-03', 'Logo und Illustration auf der Rückseite', 'Folierte Rückwand eines Imbisswagens mit Logo und Illustration'),
     ]),
     ('druck', 'Druck & Gastro-Werbung', 'Menütafeln, Kundenstopper, Blenden und Plakate – gedruckt in unserer Partnerwerkstatt.', [
-        ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarten im Format A3 – von uns gestaltet, gedruckt und laminiert', 'Mehrere schwarze, laminierte Speisekarten im Format A3 mit Burgern, Hot Dogs, Extras und Dips, in der Hand gehalten'),
-        ('menuetafel-imbiss-montiert-01', 'BISSWERK: Menütafel über der Theke, fertig montiert', 'Breite schwarze Menütafel mit Döner, Pasta, Pizza und Burger über der Theke eines Imbisses'),
-        ('imbisswagen-menuetafeln-01', 'Grill Chicken: große Menütafel, Aufsteller und Blenden für den Imbisswagen', 'Gelber Imbisswagen mit großer schwarzer Menütafel, zwei Aufstellern und bedruckten Blenden'),
-        ('grossformatdruck-werkstatt-01', 'Grill Chicken: Blende für den Imbisswagen im Großformatdruck', 'Großformatdrucker druckt eine Blende mit Logo „Grill Chicken“ und „Kalte Getränke“'),
+        ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarten im Format A3 – von uns gestaltet, als laminierte Karten umgesetzt', 'Mehrere schwarze, laminierte Speisekarten im Format A3 mit Burgern, Hot Dogs, Extras und Dips, in der Hand gehalten'),
+        ('menuetafel-imbiss-montiert-01', 'Imbiss in Berlin: Menütafel über der Theke, fertig montiert', 'Breite schwarze Menütafel mit Döner, Pasta, Pizza und Burger über der Theke eines Imbisses'),
+        ('imbisswagen-menuetafeln-01', 'Imbisswagen: große Menütafel, Aufsteller und Blenden', 'Gelber Imbisswagen mit großer schwarzer Menütafel, zwei Aufstellern und bedruckten Blenden'),
+        ('grossformatdruck-werkstatt-01', 'Imbisswagen: Blende im Großformatdruck', 'Großformatdrucker druckt eine Blende mit Logo und „Kalte Getränke“'),
     ]),
-    ('werkstatt', 'Aus der Werkstatt', 'So entstehen die Arbeiten – bevor sie an die Fassade kommen.', [
-        ('werkstatt-kaschieren-menuetafel-01', 'BISSWERK-Menütafel: Druckfolie wird mit Heißluft und Rakel aufgezogen', 'Zwei Hände ziehen bedruckte Folie mit Heißluftföhn und Rakel auf eine schwarze Menütafel'),
+    ('werkstatt', 'Aus der Fertigung', 'So entstehen die Arbeiten in unserer Partnerwerkstatt und bei unseren Partnerbetrieben – bevor sie an die Fassade kommen.', [
+        ('werkstatt-kaschieren-menuetafel-01', 'Menütafel für einen Imbiss: Druckfolie wird mit Heißluft und Rakel aufgezogen', 'Zwei Hände ziehen bedruckte Folie mit Heißluftföhn und Rakel auf eine schwarze Menütafel'),
         ('werkstatt-folie-aufziehen-menuetafel-01', 'Nassverklebung: Folie wird blasenfrei auf die Tafel gerakelt', 'Bedruckte Menütafel mit Seifenwasser, eine Hand rakelt die Folie glatt'),
-        ('leuchtreklame-berlin-07', 'Leuchtbuchstaben, fertig verdrahtet', 'Blau leuchtende Profilbuchstaben für einen Barbershop, aufgebaut in der Werkstatt'),
-        ('leuchtreklame-berlin-02', 'Leuchtkasten mit ausgefrästen Buchstaben, vor der Montage', 'Leuchtkasten für einen Friseursalon mit hinterleuchteten Buchstaben in der Werkstatt'),
+        ('leuchtreklame-berlin-07', 'Leuchtbuchstaben, vor der Montage aufgebaut und geprüft', 'Blau leuchtende Profilbuchstaben für einen Barbershop beim Testlauf vor der Montage'),
+        ('leuchtreklame-berlin-02', 'Leuchtkasten mit ausgefrästen Buchstaben, vor der Montage', 'Leuchtkasten für einen Friseursalon mit hinterleuchteten Buchstaben beim Testlauf vor der Montage'),
         ('werkstatt-farbfaecher-01', 'Farbton wählen wir gemeinsam am Folien-Farbfächer aus', 'Aufgefächerter Farbfächer für Klebefolien in der Hand, viele Farbtöne von Grün bis Gelb'),
     ]),
     ('displays', 'Digital Signage', 'Menü-Bildschirme mit Inhalten von uns.', [
@@ -77,7 +77,7 @@ KATEGORIEN = [
         ('digital-signage-berlin-02', 'Produktvideo auf dem Thekenbildschirm', 'Digitaler Bildschirm mit Produktvideo über einer Café-Theke'),
     ]),
     ('design', 'Grafikdesign', 'Speisekarten, Logos und Druckdaten.', [
-        ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarte von uns gestaltet, im Format A3 gedruckt und laminiert', 'Von Masar gestaltete schwarze Speisekarte für „Burger Eat“ mit Burgern, Hot Dogs, Extras und Dips, als laminierte A3-Karten'),
+        ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarte von uns gestaltet, umgesetzt als laminierte Karten im Format A3', 'Von Masar gestaltete schwarze Speisekarte für „Burger Eat“ mit Burgern, Hot Dogs, Extras und Dips, als laminierte A3-Karten'),
         ('speisekarte-design-berlin-01', 'Speisekarte, Titelseite', 'Gestaltete Titelseite einer Speisekarte mit Logo, Öffnungszeiten und QR-Code'),
         ('speisekarte-design-berlin-02', 'Speisekarte, Innenseite', 'Innenseite einer gestalteten Speisekarte mit Gerichten und Preisen'),
         ('speisekarte-design-berlin-03', 'Speisekarte, Hauptgerichte', 'Seite einer Speisekarte mit Tellergerichten und Produktfotos'),
@@ -144,7 +144,7 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>'''
 
 VA, VZ = '<!-- videos:start -->', '<!-- videos:ende -->'
-FILM = ('digital-signage-cravez-film', 'Werbevideo für CRAVÉZ Berlin', 'Von uns gedreht und geschnitten: Cookies, Eis und Saucen direkt am Tresen – Marketingvideo für die Bildschirme im Laden und für Social Media, 24 Sekunden.')
+FILM = ('digital-signage-cravez-film', 'Werbevideo für einen Dessert-Laden in Berlin', 'Von uns gedreht und geschnitten: Cookies, Eis und Saucen direkt am Tresen – Marketingvideo für die Bildschirme im Laden und für Social Media, 24 Sekunden.')
 # Menütafeln mit hellem Hintergrund (rote Imbiss-Tafeln bewusst nicht auf der Referenzseite)
 TAFELN = [
     ('digital-signage-donuts-01', 'Handmade Donuts', 'Sortiment und Boxpreise im Wechsel mit Produktaufnahmen.'),
@@ -176,7 +176,7 @@ def videoblock():
     karten = ''.join(videokarte(n, t, x + (f' {dauer(n)} Sekunden.' if not x.endswith('Sekunden.') else '')) for n, t, x in TAFELN)
     return (f'{VA}\n<style>.vid-film{{max-width:860px;margin:0 auto 2rem}}.sl-track .vid-card{{flex:0 0 calc((100% - 2rem)/3);scroll-snap-align:start;margin:0}}'
             f'@media(max-width:900px){{.sl-track .vid-card{{flex-basis:calc((100% - 1rem)/2)}}}}@media(max-width:600px){{.sl-track .vid-card{{flex-basis:84%}}}}</style>\n'
-            f'<div class="vid-film">{videokarte(*FILM, eager=True)}</div>\n'
+            f'<div class="vid-film">{videokarte(*FILM)}</div>\n'
             f'<div class="sl-cat" id="ref-menuetafeln"><div class="sl-head"><div><small>{len(TAFELN)} Videos</small><h3>Menütafeln</h3><p>Antippen startet das Video.</p></div>'
             f'<div class="sl-nav"><button class="sl-prev" type="button" aria-label="Menütafeln: vorheriges Video">‹</button><button class="sl-next" type="button" aria-label="Menütafeln: nächstes Video">›</button></div></div>\n'
             f'<div class="sl-track" role="region" aria-label="Bilderstrecke Menütafeln" tabindex="0">\n{karten}</div><div class="sl-dots"></div></div>\n{VZ}\n')
@@ -190,15 +190,29 @@ def bild(name):
     return gross, klein, w, h
 
 
+# Angezeigte Breite der Karten (CSS unten): Handy 84 % der Strecke, Tablet zwei, Computer drei je Zeile (≤ 1160 px)
+GROESSEN = '(max-width: 600px) 75vw, (max-width: 900px) 46vw, 360px'
+
+
+def srcset(klein, w):
+    """Kleinere vorhandene Fassung (-480) mit echter Breite anbieten; sonst kein srcset."""
+    p480 = os.path.join(ROOT, 'referenzen', os.path.basename(klein).replace('-720.webp', '-480.webp'))
+    if not klein.endswith('-720.webp') or not os.path.exists(p480): return ''
+    w480 = Image.open(p480).size[0]
+    if w480 >= w: return ''
+    return f' srcset="/referenzen/{os.path.basename(p480)} {w480}w, {klein} {w}w" sizes="{GROESSEN}"'
+
+
 def block():
     teile = []
     for i, (key, titel, text, bilder) in enumerate(KATEGORIEN):
         karten = ''
         for j, (name, cap, alt) in enumerate(bilder):
             gross, klein, w, h = bild(name)
-            lade = 'eager' if i == 0 and j < 3 else 'lazy'
+            # alle Strecken liegen weit unter dem ersten Bildschirm (Handy ab ~3.700 px, Computer ab ~2.400 px): nur „lazy“,
+            # sonst laden drei Fotos und das Standbild des Films (zusammen ~230 KB) vor allem anderen (Messung 14.12.2026)
             karten += (f'<button class="gal-item" type="button" data-cat="{key}" data-src="{gross}" data-cap="{html.escape(cap, quote=True)}">'
-                       f'<img src="{klein}" alt="{html.escape(alt, quote=True)}" loading="{lade}" width="{w}" height="{h}">'
+                       f'<img src="{klein}"{srcset(klein, w)} alt="{html.escape(alt, quote=True)}" loading="lazy" width="{w}" height="{h}">'
                        f'<span class="sl-cap">{html.escape(cap)}</span></button>\n')
         teile.append(f'''<div class="sl-cat reveal" id="ref-{key}">
   <div class="sl-head"><div><small>{len(bilder)} Bilder</small><h3>{titel}</h3><p>{text}</p></div>
@@ -209,13 +223,15 @@ def block():
 </div>''')
     nav = ''.join(f'<a class="filter-btn" href="#ref-{k}">{t}<span class="filter-count">{len(b)}</span></a>' for k, t, _, b in KATEGORIEN)
     fokus = ('<div class="ref-fokus" id="ref-oscar-jacobson-hamburg">'
-             '<figure class="vid-card ref-fokus-v"><a class="vid-play" href="/videos/folienplott-store-hamburg.mp4" data-video data-w="720" data-h="1280" aria-label="Video abspielen: Folienplott für Oscar Jacobson, Hamburg">'
+             '<figure class="vid-card ref-fokus-v"><a class="vid-play" href="/videos/folienplott-store-hamburg.mp4" data-video data-w="720" data-h="1280" aria-label="Video abspielen: Folienplott „Opening Soon“ am Store von Oscar Jacobson in Hamburg">'
              '<img src="/videos/folienplott-store-hamburg.webp" alt="Schriftzug „Oscar Jacobson – Opening Soon“ auf rot folierter Scheibe – Standbild aus dem Video" loading="lazy" width="720" height="1280">'
              '<span class="vid-icon" aria-hidden="true"></span></a></figure>'
              '<div class="ref-fokus-t"><small>Neu · Projekt im Fokus</small><h3>Oscar Jacobson, Hamburg</h3>'
-             '<p>Store-Eröffnung am Kaufmannshaus: Wir haben die komplette Front vor der Eröffnung foliert – rote, lichtdurchlässige Folie von innen auf allen Scheiben, '
+             # ohne Standort des Stores (kein Gebäudename, Audit H-05) und ohne Aussage, wer geklebt hat (nicht dokumentiert)
+             '<p>Store-Eröffnung in Hamburg: Vor der Eröffnung des Stores wurde die komplette Front foliert – rote, lichtdurchlässige Folie von innen auf allen Scheiben, '
              'Logo, „Opening Soon“ und Webadresse als Folienplott von außen. Im Video: Die Übertragungsfolie wird abgezogen, die Schrift bleibt auf dem Glas. 14 Sekunden.</p>'
-             '<p><a href="#ref-schaufenster">Fotos vom Projekt ansehen ↓</a> · <a href="/schaufensterfolie-store-eroeffnung.html">Schaufensterfolie zur Store-Eröffnung →</a></p></div></div>\n')
+             '<p><a href="/projekt-schaufensterfolie-hamburg.html">Zum Projekt: Ablauf, Fotos, Video →</a> · <a href="#ref-schaufenster">Fotos in der Bilderstrecke ↓</a><br>'
+             '<a href="/werbeagentur-hamburg.html">Werbeagentur Hamburg →</a> · <a href="/schaufensterfolie-store-eroeffnung.html">Schaufensterfolie zur Store-Eröffnung →</a></p></div></div>\n')
     # zweites Projekt mit Video: Burger Eat (Einverständnis des Kunden laut Inhaber, 02.12.2026)
     fokus += ('<div class="ref-fokus ref-quer" id="ref-burger-eat">'
               '<figure class="vid-card ref-fokus-v ref-fokus-q"><a class="vid-play" href="/videos/leuchtkasten-speisekarte-burgereat-quer.mp4" data-video data-w="1280" data-h="720" aria-label="Video abspielen: Vom Druck zum Leuchtkasten, Burger Eat (Querformat)">'
@@ -225,7 +241,7 @@ def block():
               '<img src="/videos/leuchtkasten-speisekarte-burgereat.webp" alt="Beleuchtete Speisekarte „Unsere Burger“ im Leuchtkasten – Standbild aus dem Video" loading="lazy" width="720" height="1280">'
               '<span class="vid-icon" aria-hidden="true"></span></a></figure>'
               '<div class="ref-fokus-t"><small>Aus der Arbeit · Burger Eat</small><h3>Vom Druck zum Leuchtkasten</h3>'
-              '<p>Für Burger Eat haben wir die Speisekarte gestaltet und als zwei Leuchtkästen am Eingang montiert, dazu einen runden Leuchtausleger an der Fassade und laminierte Karten im Format A3. '
+              '<p>Für Burger Eat haben wir die Speisekarte gestaltet und das Projekt umgesetzt: zwei Leuchtkästen am Eingang, ein runder Leuchtausleger an der Fassade und laminierte Karten im Format A3. '
               f'Im Video: Druck in unserer Partnerwerkstatt, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten. {dauer("leuchtkasten-speisekarte-burgereat")} Sekunden.</p>'
               '<p><a href="#ref-leuchtreklame">Fotos vom Projekt ansehen ↓</a> · <a href="/leuchtreklame-berlin.html">Leuchtreklame in Berlin →</a></p></div></div>\n')
     return (f'{A}\n{CSS}\n{fokus}<div class="filters" role="navigation" aria-label="Zu einer Leistung springen">{nav}</div>\n'

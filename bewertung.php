@@ -19,6 +19,8 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/inc/schutz.php';   // IP nur als HMAC mit geheimem Salz, keine Fehlerausgabe
+
 date_default_timezone_set('Europe/Berlin');
 
 // ─────────────────────────── Konfiguration ───────────────────────────
@@ -96,8 +98,7 @@ function mit_datei(?callable $aendern = null)
 
 function zu_viele_anfragen(): bool
 {
-    $ip = $_SERVER['REMOTE_ADDR'] ?? 'unbekannt';
-    $datei = sys_get_temp_dir() . '/masar_bew_' . md5($ip) . '.txt';
+    $datei = sys_get_temp_dir() . '/masar_bew_' . masar_schluessel('bew|' . masar_ip()) . '.txt';
     $jetzt = time();
     $zeiten = [];
     if (is_readable($datei)) {

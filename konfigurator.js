@@ -389,7 +389,14 @@
   });
   $('#kf-wa').addEventListener('click', function () {
     var t = 'Hallo, ich habe im Konfigurator auf Ihrer Website ein Schild geplant:\n' + zusammenfassung() + '\nBitte um ein Festpreis-Angebot. Die Vorschau schicke ich als Bild.';
-    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(t), '_blank', 'noopener');
+    // Erst mit Anfragenummer speichern (wie im Anfrage-Assistenten), dann WhatsApp – ältere fertig.js: direkt WhatsApp
+    if (window.MasarFertig && MasarFertig.whatsapp) {
+      MasarFertig.whatsapp({ text: t, einstieg: 'konfigurator', leistung: 'Konfigurator: ' + TYPEN[S.typ] + (S.typ === 'buchstaben' ? ' – ' + OPT[S.opt] : ''),
+        details: zusammenfassung(), ort: { berlin: 'Berlin', hamburg: 'Hamburg' }[S.region] || '' });
+      return;
+    }
+    var w = null; try { w = window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(t), '_blank'); } catch (e) {}
+    if (w) { try { w.opener = null; } catch (e) {} }
   });
   $('#kf-anfrage').addEventListener('click', function () {
     var ta = document.getElementById('fo-nachricht'), fi = document.getElementById('fo-datei'), sel = document.getElementById('fo-folie');
@@ -397,7 +404,7 @@
     if (sel) { for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text.indexOf(S.typ === 'buchstaben' ? (S.opt === 'unbel' ? 'Einzelbuchstaben' : 'Leuchtbuchstaben') : TYPEN[S.typ].split(' ')[0]) === 0) { sel.selectedIndex = i; break; } }
     bildBlob(function (b) {
       try { if (fi && window.DataTransfer) { var dt = new DataTransfer(); dt.items.add(new File([b], 'schild-vorschau.png', { type: 'image/png' })); fi.files = dt.files; } } catch (e) {}
-      var k = document.getElementById('kontakt'); if (k) k.scrollIntoView({ behavior: 'smooth' });
+      var k = document.getElementById('kontakt'); if (k) k.scrollIntoView({ behavior: (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth') });
       setTimeout(function () { var n = document.getElementById('fo-name'); if (n) n.focus({ preventScroll: true }); }, 600);
     });
   });

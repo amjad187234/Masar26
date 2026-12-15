@@ -44,7 +44,7 @@ GENERATOR = '''<section class="section bg-alt" id="generator" hidden>
     <div class="sec-head center reveal">
       <span class="eyebrow">Kostenlos ausprobieren</span>
       <h2 class="sec-title">Ein Assistent für <em>Ihre Website – in einer Minute</em></h2>
-      <p class="sec-sub">Geben Sie die Adresse Ihrer Website ein. Der Assistent liest Ihre öffentlichen Seiten und beantwortet Fragen so, wie es Ihre Kunden erleben würden. Eine Vorführung – nichts wird auf Ihrer Website verändert.</p>
+      <p class="sec-sub">Geben Sie die Adresse Ihrer Website ein. Der Assistent liest Ihre öffentlichen Seiten und beantwortet Fragen so, wie es Ihre Kunden erleben würden. Eine Vorführung – nichts wird auf Ihrer Website verändert. Für diese Vorführung nutzen wir einen KI-Dienst in den USA (Anthropic); Einzelheiten sehen Sie vor dem Start und in der <a href="/datenschutz.html#ki-generator">Datenschutzerklärung</a>.</p>
     </div>
     <div data-ki-generator class="reveal"></div>
   </div>
@@ -59,7 +59,7 @@ FILM_PRAXIS = '''<section class="section" id="film" style="padding:3rem 0 1rem">
     </div>
     <figure class="reveal" style="max-width:340px;margin:0 auto;text-align:center">
       <video controls playsinline preload="none" poster="/videos/ki-arztpraxen-film.webp" width="720" height="1280" aria-label="Kurzfilm: Das Praxistelefon klingelt, während am Tresen jemand wartet. Ein digitaler Assistent nimmt Terminwünsche und Rezeptanfragen schriftlich auf, das Praxisteam entscheidet." style="display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--border);background:#f4f7f7"><source src="/videos/ki-arztpraxen-film.mp4" type="video/mp4"></video>
-      <figcaption style="font-size:14px;color:var(--muted);margin-top:.7rem">Kurzfilm mit Ton und Beispieldaten. Keine medizinische Beratung – im Notfall 112.</figcaption>
+      <figcaption style="font-size:14px;color:var(--muted);margin-top:.7rem">Kurzfilm mit Ton und Beispieldaten; die Bilder wurden mit KI erstellt. Keine medizinische Beratung – im Notfall 112.</figcaption>
     </figure>
   </div>
 </section>
@@ -67,7 +67,7 @@ FILM_PRAXIS = '''<section class="section" id="film" style="padding:3rem 0 1rem">
 
 RECHT = '''<p><strong>Klarer KI-Hinweis:</strong> Wer mit dem Assistenten schreibt, erfährt gleich zu Beginn, dass es ein digitaler Assistent ist – so verlangt es die EU-KI-Verordnung (Art.&nbsp;50) seit dem 2.&nbsp;August&nbsp;2026.</p>
 <p><strong>Keine medizinische Beratung:</strong> Der Assistent stellt keine Diagnose, bewertet keine Beschwerden und fragt nicht nach Symptomen. Bei Notfall-Wörtern verweist er sofort an 112{bereit}.</p>
-<p><strong>So wenig Daten wie möglich:</strong> Terminart per Auswahl statt Freitext, feste Löschfristen, Hosting und KI-Modell in der EU. Was nicht gebraucht wird, wird nicht erfasst.</p>
+<p><strong>So wenig Daten wie möglich:</strong> Terminart per Auswahl statt Freitext, feste Löschfristen; in Ihrem Projekt laufen Hosting und KI-Modell in der EU. Was nicht gebraucht wird, wird nicht erfasst.</p>
 <p><strong>Vertraglich sauber:</strong> Wir arbeiten als Auftragsverarbeiter mit AV-Vertrag nach Art.&nbsp;28 DSGVO und unterschreiben eine Verschwiegenheitsverpflichtung nach §&nbsp;203 StGB. Sie bekommen dazu die Liste der technischen Maßnahmen, der Unterauftragnehmer und eine Vorlage für die Datenschutz-Folgenabschätzung.</p>
 <p><strong>WhatsApp nur richtig angebunden:</strong> Nicht über die normale App auf dem Praxis-Handy, sondern über die WhatsApp Business Platform mit EU-Anbieter, nur nach Einwilligung und ohne Gesundheitsangaben in der Nachricht. Ein anderer Weg (E-Mail oder SMS) bleibt immer möglich.</p>
 <p><strong>Ihr Team entscheidet:</strong> Antwortentwürfe und Terminvorschläge gibt ein Mensch frei. Der Assistent ergänzt Ihre {software} – er ersetzt sie nicht.</p>
@@ -203,7 +203,7 @@ PFLEGE['extra'] = demo('pflege', 'Angehörigen und Ihr Team')
 
 RECHT_FIRMA = '''<p><strong>Klarer KI-Hinweis:</strong> Wer mit dem Assistenten schreibt, erfährt gleich zu Beginn, dass es ein digitaler Assistent ist – so verlangt es die EU-KI-Verordnung (Art.&nbsp;50) seit dem 2.&nbsp;August&nbsp;2026.</p>
 <p><strong>Das Angebot schreiben Sie:</strong> Der Assistent nimmt die Anfrage auf und nennt höchstens die Preisrahmen, die Sie ihm vorgeben. Verbindliche Angebote und Zusagen gibt weiterhin Ihr Betrieb.</p>
-<p><strong>So wenig Daten wie möglich:</strong> Abgefragt wird nur, was Sie für ein Angebot brauchen. Feste Löschfristen, Hosting und KI-Modell in der EU.</p>
+<p><strong>So wenig Daten wie möglich:</strong> Abgefragt wird nur, was Sie für ein Angebot brauchen. Feste Löschfristen; in Ihrem Projekt laufen Hosting und KI-Modell in der EU.</p>
 <p><strong>Vertraglich sauber:</strong> Wir arbeiten als Auftragsverarbeiter mit AV-Vertrag nach Art.&nbsp;28 DSGVO und liefern die Texte für Ihre Datenschutzerklärung.</p>
 <p><strong>WhatsApp nur richtig angebunden:</strong> Nicht über die normale App auf dem Firmenhandy, sondern über die WhatsApp Business Platform mit EU-Anbieter und nur nach Einwilligung. Ein anderer Weg (E-Mail oder Formular) bleibt immer möglich.</p>
 <p style="font-size:13px;">Allgemeine Hinweise, keine Rechtsberatung. Grundlagen: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener noreferrer">KI-Verordnung (EU) 2024/1689</a>, <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener noreferrer">DSGVO</a>.</p>'''
@@ -249,7 +249,7 @@ HANDWERK.update(file='ki-fuer-handwerker-berlin.html', crumb='KI für Handwerker
  preis_html='''<p>Das hängt davon ab, welche Anfragen der Assistent aufnehmen soll, über welche Wege (Website, WhatsApp, Online-Termine) und ob Ihre vorhandene Website weiter genutzt wird. Deshalb nennen wir keinen Pauschalpreis.</p>
 <p>Wir beginnen mit einem <strong>kostenlosen Erstgespräch</strong> und der einen Anfrage, die bei Ihnen am häufigsten kommt. Danach bekommen Sie ein <strong>Festpreis-Angebot</strong> für Einrichtung und Betreuung.</p>
 <p>Lieber gleich zeigen lassen? <a href="/termin.html?thema=Demo%20digitaler%20Assistent" data-termin-link style="font-weight:700">Demo-Termin buchen</a> – per Telefon oder Video, kostenlos.</p>''',
- recht_ey='Datenschutz &amp; KI-Hinweis', recht_h2='Kundendaten <em>bleiben in der EU</em>', recht_sub=None,
+ recht_ey='Datenschutz &amp; KI-Hinweis', recht_h2='Ihre Kundendaten <em>bleiben in der EU</em>', recht_sub=None,
  recht_html=RECHT_FIRMA,
  ablauf=[
   ('Erstgespräch', 'Wir klären, welche Anfrage bei Ihnen am häufigsten kommt und welche Angaben Sie für ein Angebot brauchen.'),
@@ -305,7 +305,7 @@ def nachbearbeiten(p):
         h = h.replace('</head>', '<style id="ki-hero">.hero-demo{color:rgba(255,255,255,.85)}.hero-visual .hero-demo .kd{max-width:380px}.hero-visual>.hero-demo{max-width:380px!important}@media(max-width:900px){.hero-visual .kd-in{height:500px}}@media(max-width:420px){.hero-visual .kd-in{height:470px}.kd-w{max-height:104px}}</style>\n</head>', 1)
     h = h.replace('Foto per WhatsApp schicken', 'Per WhatsApp schreiben').replace('<a href="#kontakt" class="btn btn-teal">Angebot anfordern</a>', '<a href="#kontakt" class="btn btn-teal">Erstgespräch anfragen</a>', 1)
     if '/ki-demo.js' not in h:
-        h = h.replace('</body>', '<script src="/ki-demo.js?v=4" defer></script>\n</body>', 1)
+        h = h.replace('</body>', '<script src="/ki-demo.js?v=6" defer></script>\n</body>', 1)
     open(f, 'w', encoding='utf-8').write(h)
 
 

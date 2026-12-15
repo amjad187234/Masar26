@@ -1,0 +1,124 @@
+# Website-Prüfungen (MASAR 2027) – läuft bei Pull Requests, Pushes auf main und claude/** und von Hand.
+#
+# Prüft dieselben Befehle wie lokal (tools/README.md):
+#   1. Pipeline-Ausgaben sind committet: build_all.py --dry muss „0 Dateien würden sich ändern“ melden
+#   2. Pipeline ist idempotent, Prüfer (Preise, Aussagen, JSON-LD, KI-Dateien) ohne Fehler: build_all.py --check
+#   3. check_site.py, seo/seo_check.py --kurz, checks/alle.py --kurz
+#   4. Syntax: php -l für alle versionierten .php, node --check für alle versionierten .js/.mjs
+#   5. Kritische Tests des Anfragesystems mit synthetischer Konfiguration: bash tests/run.sh
+# Hinweise der Prüfer sind Warnungen (gelb, Lauf bleibt grün); Fehler und fehlgeschlagene Tests lassen den Lauf scheitern.
+#
+# Sicherheit: Das Repository ist öffentlich. Der Workflow braucht keine Geheimnisse und liest nur (permissions: contents: read,
+# persist-credentials: false). Er sendet nichts: Die Tests nutzen eine synthetische kontakt-config.php ohne SMTP-Zugang,
+# Telegram-Token oder KI-Schlüssel; mail() schreibt in eine Datei, ausgehende Verbindungen des PHP-Testservers laufen auf
+# einen toten Proxy. Aktionen von Drittanbietern sind auf den vollständigen Commit-Hash festgelegt (Tag als Kommentar);
+# Python-Pakete mit Version und Hashwert in tools/requirements.txt.
+name: Website-Prüfungen
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'claude/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      TZ: Europe/Berlin
+    steps:
+      - name: Repository holen
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+
+      - name: PHP 8.3
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: '8.3'
+          extensions: pdo_sqlite, sqlite3, mbstring, fileinfo, curl
+          coverage: none
+          tools: none
+
+      - name: Node 22
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+
+      - name: Python-Pakete (fest, mit Hashwert)
+        run: python -m pip install --disable-pip-version-check --require-hashes -r tools/requirements.txt
+
+      - name: ffprobe (Videolängen auf referenzen.html)
+        run: |
+          command -v ffprobe || { sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg; }
+          ffprobe -version | head -1
+
+      - name: Versionen
+        run: |
+          python --version
+          php --version | head -1
+          php -m | grep -i -E '^(pdo_sqlite|mbstring|fileinfo)$'
+          node --version
+
+      - name: Pipeline-Ausgaben committet (build_all --dry)
+        run: |
+          python tools/build_all.py --dry | tee build-dry.log
+          grep -q 'Erster Lauf: 0 Dateien würden sich ändern' build-dry.log || {
+            echo "::error::Pipeline würde Dateien ändern – lokal 'python3.13 tools/build_all.py' ausführen und die Ausgaben committen."
+            exit 1
+          }
+
+      - name: Idempotenz und Prüfer (build_all --check)
+        run: python tools/build_all.py --check
+
+      - name: check_site.py
+        run: python tools/check_site.py
+
+      - name: seo_check.py
+        run: |
+          python tools/seo/seo_check.py --kurz | tee seo.log
+          code=${PIPESTATUS[0]}
+          grep -E '[0-9]+ Fehler, [1-9][0-9]* Hinweis' seo.log | sed 's/^/::warning title=seo_check::/' || true
+          exit $code
+
+      - name: Prüfer tools/checks (Preise, Aussagen, JSON-LD, KI-Dateien)
+        run: |
+          python tools/checks/alle.py --kurz | tee checks.log
+          code=${PIPESTATUS[0]}
+          grep -E '[0-9]+ Fehler, [1-9][0-9]* Hinweis|PD-' checks.log | head -20 | sed 's/^/::warning title=Prüfer::/' || true
+          exit $code
+
+      - name: PHP-Syntax (php -l)
+        run: |
+          fehler=0
+          while IFS= read -r -d '' f; do
+            php -l "$f" > /dev/null || { echo "::error file=$f::PHP-Syntaxfehler"; fehler=1; }
+          done < <(git ls-files -z '*.php')
+          exit $fehler
+
+      - name: JS-Syntax (node --check)
+        run: |
+          fehler=0
+          while IFS= read -r -d '' f; do
+            node --check "$f" || { echo "::error file=$f::JS-Syntaxfehler"; fehler=1; }
+          done < <(git ls-files -z '*.js' '*.mjs')
+          exit $fehler
+
+      - name: Anfragesystem (synthetische Konfiguration)
+        run: bash tests/run.sh

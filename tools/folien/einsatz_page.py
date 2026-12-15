@@ -7,21 +7,22 @@ us = open(os.path.join(HERE, 'umland_pages.py'), encoding='utf-8').read()
 exec(us[us.index('CITIES = ['):us.index('NRW_NEAR')])
 
 F = 'einsatzgebiete.html'; URL = BASE + F
-TITLE = 'Einsatzgebiete: Berlin, Brandenburg & NRW | Masar'
-DESC = 'Masar Werbeagentur: Studio in Berlin-Wedding, Einsatz in Berlin, Brandenburg und NRW (Montageteam, keine Filiale). Welche Leistung wo – mit allen Stadtseiten.'
+# SEO-09 (14.12.2026): Hamburg (seit 23.10.2026) und Dresden (betreut aus Berlin, 27.11.2026) gehören in Titel/Beschreibung
+TITLE = 'Einsatzgebiete: Berlin, Brandenburg, NRW & Hamburg | Masar'
+DESC = 'Studio in Berlin-Wedding, keine Filiale: Projekte in Berlin, Brandenburg, NRW und Hamburg mit Partnerbetrieben, Dresden betreut aus Berlin. Welche Leistung wo.'
 FAQ = [
- ('Wo sitzt Masar Werbeagentur?', 'Unser Studio ist in der Bristolstraße 19E, 13349 Berlin-Wedding. Das ist unser einziger Standort. Besuche nach Terminvereinbarung, Montag bis Samstag 08:00–20:00 Uhr.'),
- ('Haben Sie eine Niederlassung in NRW?', 'Nein. In Nordrhein-Westfalen arbeitet ein eigenes Montageteam für uns, das Aufmaß, Montage und Beschriftung vor Ort übernimmt. Anfragen aus NRW laufen über dieselbe Nummer, dieselbe E-Mail und denselben Anfrage-Assistenten.'),
+ ('Wo sitzt Masar Werbeagentur?', 'Unser Studio ist in der Bristolstraße 19E, 13349 Berlin-Wedding. Das ist unser einziger Standort. Besuche nach Terminvereinbarung; erreichbar sind wir Montag bis Samstag, 08:00–20:00 Uhr, per Telefon, WhatsApp und E-Mail.'),
+ ('Haben Sie eine Niederlassung in NRW?', 'Nein. In Nordrhein-Westfalen übernehmen Partnerbetriebe in unserem Auftrag Aufmaß, Montage und Beschriftung vor Ort. Anfragen aus NRW laufen über dieselbe Nummer, dieselbe E-Mail und denselben Anfrage-Assistenten.'),
  ('Welche Leistungen gibt es nur in Berlin?', 'Messebau und Expressdruck (Druck und Folie am selben Tag) bieten wir nur in Berlin an. Foto- und Videoaufnahmen machen wir in Berlin, nicht in NRW.'),
  ('Kostet die Anfahrt nach Brandenburg extra?', 'Die Anfahrt ist im Festpreis enthalten und dort einzeln ausgewiesen. Sie wissen vorher genau, was Sie zahlen. Für reine Druck- und Designaufträge fällt keine Anfahrt an.'),
- ('Gelten in NRW andere Preise?', 'Ja. In NRW arbeitet ein eigenes Montageteam vor Ort, deshalb liegen die Startpreise dort leicht über Berlin – zum Beispiel Firmenschild ab 179 € statt ab 149 € netto, LED-Leuchtbuchstaben ab 179 € statt ab 149 € pro Buchstabe.'),
+ ('Gelten in NRW andere Preise?', 'Ja. In NRW liegen die Startpreise leicht über Berlin – zum Beispiel Firmenschild ab 179 € statt ab 149 € netto, LED-Leuchtbuchstaben ab 179 € statt ab 149 € pro Buchstabe.'),
  ('Wie schnell bekomme ich ein Angebot?', 'In der Regel innerhalb von 24 Stunden. Ein Foto vom Ort und Ihr Logo reichen für ein erstes Angebot; den verbindlichen Festpreis nennen wir nach Fotos oder Aufmaß.'),
  ('In welchen Sprachen beraten Sie?', 'Auf Deutsch, Englisch, Arabisch und Türkisch.'),
 ]
 ROWS = [
- ('Schilder & Leuchtreklame', '✓', '✓', '✓ (Montageteam)'),
- ('Schaufenster & Fensterfolien', '✓', '✓', '✓ (Montageteam)'),
- ('Fahrzeug- & LKW-Beschriftung', '✓', '✓', '✓ (Montageteam)'),
+ ('Schilder & Leuchtreklame', '✓', '✓', '✓ (Partnerbetriebe)'),
+ ('Schaufenster & Fensterfolien', '✓', '✓', '✓ (Partnerbetriebe)'),
+ ('Fahrzeug- & LKW-Beschriftung', '✓', '✓', '✓ (Partnerbetriebe)'),
  ('PVC-Banner & Druck', '✓', '✓ (Lieferung/Montage)', '✓ (Lieferung/Montage)'),
  ('Expressdruck am selben Tag', '✓', '–', '–'),
  ('Messebau', '✓ (Berliner Messen)', '–', '–'),
@@ -76,14 +77,14 @@ def build():
     nrw_c = [('werbeagentur-koeln', 'Köln'), ('werbeagentur-duesseldorf', 'Düsseldorf'), ('werbeagentur-dortmund', 'Dortmund'), ('werbeagentur-essen', 'Essen'),
              ('werbeagentur-bochum', 'Bochum')]
     nrw_o = ['Herne', 'Mülheim an der Ruhr', 'Bottrop']   # ohne eigene Seite (27.11.2026 zusammengeführt)
-    nn = ''.join(f'<a href="/{u}.html">{n}<small>Montageteam NRW</small></a>' for u, n in nrw_c) + ''.join(f'<span>{n}<small>Montageteam NRW</small></span>' for n in nrw_o)
+    nn = ''.join(f'<a href="/{u}.html">{n}<small>Partnerbetriebe NRW</small></a>' for u, n in nrw_c) + ''.join(f'<span>{n}<small>Partnerbetriebe NRW</small></span>' for n in nrw_o)
     w = wa('Hallo, ich habe eine Anfrage: ')
     body = f'''<section class="hero" id="main-content" role="main" tabindex="-1" style="min-height:auto;padding-bottom:3rem">
   <div class="hero-lines"></div>
   <div class="container"><div style="max-width:820px">
     <div class="hero-badge">{I['star']}Standort &amp; Einsatzgebiete</div>
     <h1>Wo wir <em>für Sie arbeiten</em></h1>
-    <p class="hero-sub">Masar Werbeagentur hat einen Standort: unser Studio in Berlin-Wedding. Von hier aus arbeiten wir in Berlin und Brandenburg; für Werbetechnik, Druck und Design in Nordrhein-Westfalen gibt es ein eigenes Montageteam – ohne Niederlassung.</p>
+    <p class="hero-sub">Masar Werbeagentur hat einen Standort: unser Studio in Berlin-Wedding. Von hier aus arbeiten wir in Berlin und Brandenburg; in Nordrhein-Westfalen setzen wir Werbetechnik, Druck und Design mit Partnerbetrieben vor Ort um – ohne Niederlassung.</p>
     <div class="hero-btns"><a href="#anfrage" class="btn btn-teal">Anfrage starten</a><a href="{w}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">{I['wa']}WhatsApp</a></div>
   </div></div>
 </section>
@@ -95,17 +96,17 @@ def build():
       <div><b>Kontakt</b><span>Telefon / WhatsApp 0178 514 3918<br>info@masar-werbeagentur.de</span></div>
       <div><b>Erreichbar</b><span>Montag bis Samstag, 08:00–20:00 Uhr; Besuche vor Ort nach Vereinbarung</span></div>
       <div><b>Sprachen</b><span>Deutsch, Englisch, Arabisch, Türkisch</span></div>
-      <div><b>Arbeitsweise</b><span>Gestaltung, Produktion und Montage aus einer Hand; Angebot in der Regel innerhalb von 24 Stunden; Preise netto zzgl. 19&nbsp;% MwSt.</span></div>
+      <div><b>Arbeitsweise</b><span>Gestaltung und Projektkoordination aus einer Hand, Fertigung und Montage durch Partnerbetriebe; Angebot in der Regel innerhalb von 24 Stunden; Preise netto zzgl. 19&nbsp;% MwSt.</span></div>
     </div>
     <div class="blog-prose" style="max-width:820px;margin:1.6rem auto 0">
       <p>Wir machen Werbetechnik und Design für Unternehmen: <a href="/schilder-berlin.html">Schilder</a>, <a href="/leuchtreklame-berlin.html">Leuchtreklame</a>, <a href="/fahrzeugbeschriftung-berlin.html">Fahrzeug-</a> und <a href="/lkw-beschriftung-berlin.html">LKW-Beschriftung</a>, <a href="/schaufensterbeschriftung-berlin.html">Schaufensterbeschriftung</a>, <a href="/fensterfolie-berlin.html">Fensterfolien</a> (Sonnenschutz, Sichtschutz, Sicherheit), <a href="/pvc-banner-berlin.html">PVC-Banner</a>, <a href="/print.html">Druck</a>, <a href="/grafikdesign-berlin.html">Grafikdesign</a>, <a href="/webdesign-berlin.html">Webdesign</a>, <a href="/digital.html">Social Media</a>, <a href="/messebau-berlin.html">Messebau</a>, <a href="/digital-signage-berlin.html">Digital Signage</a> und <a href="/ki-loesungen/">KI-Lösungen</a>. Eigene Arbeiten zeigen wir unter <a href="/referenzen.html">Referenzen</a>.</p>
     </div>''', icon='check')
-    body += sec('Leistungen je Region', 'Was wir <em>wo anbieten</em>', 'Nicht jede Leistung gibt es überall – hier steht, was gilt.', tbl(['Leistung', 'Berlin', 'Brandenburg', 'NRW'], ROWS, 'Leistungen je Region') + '<p class="price-note">Montageteam NRW: Aufmaß, Montage und Beschriftung vor Ort – unser Firmensitz bleibt Berlin.</p>', alt=True, icon='tag')
+    body += sec('Leistungen je Region', 'Was wir <em>wo anbieten</em>', 'Nicht jede Leistung gibt es überall – hier steht, was gilt.', tbl(['Leistung', 'Berlin', 'Brandenburg', 'NRW'], ROWS, 'Leistungen je Region') + '<p class="price-note">Partnerbetriebe NRW: Aufmaß, Montage und Beschriftung vor Ort – unser Firmensitz bleibt Berlin.</p>', alt=True, icon='tag')
     body += sec('Preise', 'Berlin &amp; Brandenburg <em>oder NRW</em>', 'Startpreise netto zzgl. 19 % MwSt.; Festpreis nach Fotos oder Aufmaß.', tbl(['Leistung', 'Berlin & Brandenburg', 'NRW'], PRICES, 'Startpreise je Region') + '<p class="price-note">Bei Montage außerhalb Berlins ist die Anfahrt im Festpreis enthalten und einzeln ausgewiesen.</p>', icon='tag')
     body += sec('Berlin', 'Berlin <em>– alle Bezirke</em>', 'Von unserem Studio im Wedding sind wir in der ganzen Stadt unterwegs.', '''    <div class="blog-prose" style="max-width:820px;margin:0 auto"><p>Mitte, Friedrichshain-Kreuzberg, Pankow, Charlottenburg-Wilmersdorf, Spandau, Steglitz-Zehlendorf, Tempelhof-Schöneberg, Neukölln, Treptow-Köpenick, Marzahn-Hellersdorf, Lichtenberg und Reinickendorf. Mehr zu unserem Standort: <a href="/werbetechnik-berlin-wedding.html">Werbetechnik Berlin-Wedding</a>.</p></div>''', alt=True, icon='check')
     body += sec('Brandenburg', 'Brandenburg <em>&amp; Berliner Umland</em>', 'Betreut aus Berlin – Montage vor Ort.', f'    <div class="eg-city"><a href="/werbetechnik-potsdam.html">Potsdam<small>Landeshauptstadt</small></a><a href="/werbetechnik-brandenburg.html">Brandenburg – Übersicht<small>alle Regionen</small></a>{bb}<span>Dresden<small>Sachsen · betreut aus Berlin</small></span></div>', icon='check')
-    body += sec('Nordrhein-Westfalen', 'NRW <em>– mit eigenem Montageteam</em>', 'Keine Niederlassung, aber ein Team vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in NRW nicht an.', f'    <div class="eg-city"><a href="/werbeagentur-nrw.html">Werbeagentur NRW<small>Übersicht</small></a>{nn}</div>', alt=True, icon='check')
-    body += sec('Hamburg', 'Hamburg <em>– mit eigenem Team vor Ort</em>', 'Keine Niederlassung, aber ein Team vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in Hamburg nicht an.', '    <div class="eg-city"><a href="/werbeagentur-hamburg.html">Werbeagentur Hamburg<small>Übersicht · alle sieben Bezirke</small></a></div>', icon='check')
+    body += sec('Nordrhein-Westfalen', 'NRW <em>– mit Partnerbetrieben vor Ort</em>', 'Keine Niederlassung, aber Partnerbetriebe vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in NRW nicht an.', f'    <div class="eg-city"><a href="/werbeagentur-nrw.html">Werbeagentur NRW<small>Übersicht</small></a>{nn}</div>', alt=True, icon='check')
+    body += sec('Hamburg', 'Hamburg <em>– mit Partnerbetrieben vor Ort</em>', 'Keine Niederlassung, aber Partnerbetriebe vor Ort. Messebau, Expressdruck und Foto/Video bieten wir in Hamburg nicht an.', '    <div class="eg-city"><a href="/werbeagentur-hamburg.html">Werbeagentur Hamburg<small>Übersicht · alle sieben Bezirke</small></a></div>', icon='check')
     fqh = ''.join(f'\n      <div class="faq-item"><button class="faq-q">{q}</button><div class="faq-a"><p>{a}</p></div></div>' for q, a in FAQ)
     body += sec('Häufige Fragen', 'Standort &amp; Einsatz – <em>Fragen &amp; Antworten</em>', None, f'    <div class="faq-wrap">{fqh}\n    </div>', icon='faq')
     body += f'''<section class="section bg-alt" id="anfrage"><div class="container">
@@ -113,12 +114,12 @@ def build():
   <div data-assistent></div>
   <noscript><p style="text-align:center">Schreiben Sie uns an <a href="mailto:info@masar-werbeagentur.de">info@masar-werbeagentur.de</a> oder per <a href="{w}">WhatsApp</a>.</p></noscript>
 </div></section>
-{'' if 'assistent.js' in FOOT else '<script src="/assistent.js?v=14" defer></script>'}
+{'' if 'assistent.js' in FOOT else '<script src="/assistent.js?v=16" defer></script>'}
 '''
     out = HEAD_A + meta + js(page) + js(bc) + js(fq) + HEAD_B
     out = out.replace('</head>', css + '\n</head>', 1) + body + '\n' + FOOT
     import re as _re
-    out = _re.sub(r'<(?:div|a) class="scta-txt"[^>]*>.*?</(?:div|a)>', f'<div class="scta-txt">{I["star"]}<span>Masar Werbeagentur</span> – Berlin, Brandenburg &amp; NRW</div>', out, count=1, flags=_re.S)
+    out = _re.sub(r'<(?:div|a) class="scta-txt"[^>]*>.*?</(?:div|a)>', f'<div class="scta-txt">{I["star"]}<span>Masar Werbeagentur</span> – Berlin, Brandenburg, NRW &amp; Hamburg</div>', out, count=1, flags=_re.S)
     out = out.replace('href="#kontakt"', 'href="#anfrage"')   # die Seite hat kein #kontakt, die Anfrage steht unter #anfrage
     open(ROOT + F, 'w', encoding='utf-8').write(out)
     return F, len(out), len(TITLE), len(DESC)

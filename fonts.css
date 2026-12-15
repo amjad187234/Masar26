@@ -99,6 +99,8 @@
 }
 
 /* fallback:start */
-@font-face{font-family:'Barlow Fallback';src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('Helvetica');size-adjust:94.4%;ascent-override:105.9%;descent-override:21.2%;line-gap-override:0%}
-@font-face{font-family:'Barlow Condensed Fallback';src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('Arial');font-weight:100 900;size-adjust:76.9%;ascent-override:130%;descent-override:26%;line-gap-override:0%}
+@font-face{font-family:'Barlow Fallback';src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('Helvetica');size-adjust:96.3%;ascent-override:103.8%;descent-override:20.8%;line-gap-override:0%}
+@font-face{font-family:'Barlow Fallback';src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('Helvetica Bold');font-weight:600 900;size-adjust:91%;ascent-override:109.9%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Barlow Condensed Fallback';src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('Arial');font-weight:100 799;size-adjust:68%;ascent-override:147.1%;descent-override:29.4%;line-gap-override:0%}
+@font-face{font-family:'Barlow Condensed Fallback';src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('Arial');font-weight:800 900;size-adjust:70%;ascent-override:142.9%;descent-override:28.6%;line-gap-override:0%}
 /* fallback:ende */

@@ -7,8 +7,8 @@ import os, re
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
 A, Z = '<!-- kopf:start -->', '<!-- kopf:ende -->'
 A2, Z2 = '<!-- kopf-zusagen:start -->', '<!-- kopf-zusagen:ende -->'
-B_MONT = 'Montage durch unser Team in Berlin'
-N_MONT = 'Montage durch unser Team vor Ort'
+B_MONT = 'Montage durch unsere Partnerbetriebe in Berlin'
+N_MONT = 'Montage durch Partnerbetriebe vor Ort'
 L_MONT = 'Bau und Montage durch eingetragene Partnerbetriebe'  # Leuchtreklame: zulassungspflichtiges Handwerk (HwO), siehe partner_hinweis.py
 SEITEN = {
     'fahrzeugbeschriftung-berlin.html': ('ab 290 € netto', 'Teilbeschriftung · Entwurf inklusive', B_MONT),
@@ -17,8 +17,8 @@ SEITEN = {
     'schaufensterbeschriftung-berlin.html': ('ab 149 € netto', 'Sichtschutz ab 190 € · Lochfolie ab 45 €/m²', B_MONT),
     'fensterfolie-berlin.html': ('Sichtschutz ab 190 € netto', 'Glas wird vor der Montage geprüft', B_MONT),
     'sichtschutzfolie-berlin.html': ('ab 190 € netto', 'Milchglas nach Maß ab 240 €', B_MONT),
-    'pvc-banner-berlin.html': ('ab 29 €/m² netto', 'Mesh ab 34 €/m² · Blockout ab 42 €/m²', 'Druck in Berlin-Wedding'),
-    'aussenwerbung-berlin.html': ('Leuchtbuchstaben ab 149 €', 'Schilder ab 45 € · Banner ab 29 €/m²', L_MONT),
+    'pvc-banner-berlin.html': ('ab 29 €/m² netto', 'Mesh ab 34 €/m² · Blockout ab 42 €/m²', 'Druck in Berlin'),
+    'aussenwerbung-berlin.html': ('Leuchtbuchstaben ab 149 € je Buchstabe', 'Schilder ab 45 € · Banner ab 29 €/m²', L_MONT),
     'leuchtreklame-nrw.html': ('ab 179 € je Buchstabe', 'Werbesatzung Ihrer Stadt geprüft', L_MONT),
     'schilder-nrw.html': ('ab 59 € netto', 'Firmenschild ab 179 € · Praxisschild ab 339 €', N_MONT),
     'fahrzeugbeschriftung-nrw.html': ('ab 340 € netto', 'Teilbeschriftung · Entwurf inklusive', N_MONT),
@@ -27,7 +27,7 @@ SEITEN = {
     'pvc-banner-nrw.html': ('ab 34 €/m² netto', 'Mesh ab 39 €/m² · Blockout ab 48 €/m²', N_MONT),
 }
 FOTO = {
-    'fahrzeugbeschriftung-berlin.html': ('fahrzeugbeschriftung-berlin-04', 'Von Masar beschrifteter Transporter mit Logo, Leistungen und Kontakt'),
+    'fahrzeugbeschriftung-berlin.html': ('fahrzeugbeschriftung-berlin-04', 'Transporter mit Logo, Leistungen und Kontakt – ein Projekt von Masar'),
     'leuchtreklame-berlin.html': ('leuchtreklame-berlin-09', 'Fassadenschrift über einem Ladengeschäft in Berlin – ein Projekt von Masar'),
 }
 CSS = ('<style id="kopf-klar">.kopf-preis{display:inline-flex;align-items:baseline;gap:.5rem;flex-wrap:wrap;background:rgba(88,208,189,.14);'
@@ -39,13 +39,35 @@ CSS = ('<style id="kopf-klar">.kopf-preis{display:inline-flex;align-items:baseli
        'font-weight:900;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:.2rem}</style>')
 
 
+def breite(rel):
+    """Echte Pixelbreite einer Bilddatei (für ehrliche srcset-Angaben); None, wenn sie fehlt."""
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, rel.lstrip('/'))) as b: return b.size[0]
+    except Exception:
+        return None
+
+
+def hero_foto(name, alt):
+    """Projektfoto im Seitenkopf: srcset nur mit vorhandenen Varianten und ihrer echten Breite (vorher stand für eine
+    1080-px-Datei „1200w“ und die 720er-Fassung fehlte – Handys mit doppelter Pixeldichte luden das Original)."""
+    teile = []
+    for v in ('-480', '-720', ''):
+        rel = f'/referenzen/{name}{v}.webp'
+        b = breite(rel)
+        if b and all(not t.endswith(f' {b}w') for t in teile): teile.append(f'{rel} {b}w')
+    voll = breite(f'/referenzen/{name}.webp') or 1080
+    return (f'<img class="hero-shot" src="/referenzen/{name}.webp" srcset="{", ".join(teile)}" '
+            f'sizes="(max-width: 600px) 340px, 360px" width="{voll}" height="{voll}" alt="{alt}" loading="eager" fetchpriority="high" style="aspect-ratio:1/1;object-fit:cover">')
+
+
 def main():
     n = 0
     for f, (preis, zusatz, montage) in SEITEN.items():
         p = os.path.join(ROOT, f)
         if not os.path.exists(p): continue
         s = open(p, encoding='utf-8').read()
-        alt = s
+        vorher = s
         preis_blk = f'{A}<div class="kopf-preis"><b>{preis}</b><span>{zusatz}</span></div>{Z}'
         checks = (f'<ul class="kopf-checks"><li>Festpreis nach Fotos – Angebot in der Regel in 24 Stunden</li>'
                   f'<li>Entwurf inklusive, Genehmigung wird geprüft</li><li>{montage}</li></ul>')
@@ -68,11 +90,9 @@ def main():
             s = s.replace('</head>', CSS + '\n</head>', 1)
         if f in FOTO:
             name, alt = FOTO[f]
-            s = re.sub(r'<img class="hero-shot"[^>]*>',
-                       f'<img class="hero-shot" src="/referenzen/{name}.webp" srcset="/referenzen/{name}-480.webp 480w, /referenzen/{name}.webp 1200w" '
-                       f'sizes="360px" width="1080" height="1080" alt="{alt}" loading="eager" fetchpriority="high" style="aspect-ratio:1/1;object-fit:cover">', s, count=1)
+            s = re.sub(r'<img class="hero-shot"[^>]*>', lambda _m: hero_foto(name, alt), s, count=1)
         n += 1
-        if s != alt: open(p, 'w', encoding='utf-8').write(s)
+        if s != vorher: open(p, 'w', encoding='utf-8').write(s)
     print(n, 'Seiten mit klarem Kopf')
 
 

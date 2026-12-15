@@ -16,14 +16,14 @@ const VIDEOS = [
   { name: 'werbung-leuchtreklame-berlin', eyebrow: 'Leuchtreklame · Berlin', titel: 'Leuchtreklame,<br><em>die man sieht.</em>', sub: 'Entwurf · Genehmigung · Montage',
     szenen: [
       ['leuchtreklame-berlin-08', 'Fassadenanlage am Eröffnungstag', 'Sichtbar – bei Tag und Nacht.'],
-      ['leuchtlogo-rund-bside-montiert-01', 'The B-Side Events: runder Leuchtausleger', 'Ihr Logo als Leuchtkasten.'],
+      ['leuchtlogo-rund-bside-montiert-01', 'Eventlocation: runder Leuchtausleger', 'Ihr Logo als Leuchtkasten.'],
       ['leuchtreklame-berlin-07', 'Leuchtbuchstaben, fertig verdrahtet', 'Gebaut von eingetragenen Partnerbetrieben.'],
       ['leuchtreklame-berlin-04', 'Zweisprachige Leuchtwerbung für einen Eventsaal', 'Die Genehmigung prüfen wir mit.']],
     cta: 'Festpreis-Angebot nach Fotos' },
   { name: 'werbung-schaufenster-berlin', eyebrow: 'Schaufenster · Folien', titel: 'Schaufenster,<br><em>die verkaufen.</em>', sub: 'Beschriftung · Milchglas · Aktionsfolie',
     szenen: [
       ['praxis-schaufenster-berlin-02', 'Praxis: Eröffnungsbeklebung und Milchglas', 'Sichtschutz, der gut aussieht.'],
-      ['schaufensterfolie-fahrschule-01', 'Fahrschule JAD: bedruckte Schaufensterfolie', 'Ihr Angebot – rund um die Uhr im Fenster.'],
+      ['schaufensterfolie-fahrschule-01', 'Fahrschule: bedruckte Schaufensterfolie', 'Ihr Angebot – rund um die Uhr im Fenster.'],
       ['fensterbeschriftung-praxis-gold-01', 'Schriftzug in Gold auf dem Oberlicht', 'Edel bis ins Detail.'],
       ['schaufensterbeschriftung-pflegedienst-berlin-01', 'Pflegedienst: Logo und Öffnungszeiten', 'Öffnungszeiten immer im Blick.']],
     cta: 'Festpreis-Angebot nach Fotos' },

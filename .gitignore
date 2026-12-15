@@ -54,3 +54,6 @@ __pycache__/
 
 # ─── Claude-Arbeitskopien ─────────────────────────────────────
 .claude/worktrees/
+
+# ─── Interne Projektunterlagen Masar 2027 (vertraulich, nur Drive) ─
+intern/

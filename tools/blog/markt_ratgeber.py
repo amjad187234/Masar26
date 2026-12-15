@@ -477,12 +477,23 @@ def bauen(a, vorlage):
 
 
 def llms():
+    """Neue Ratgeber in llms.txt eintragen (idempotent: schon verlinkte Artikel werden übersprungen).
+    Ziel ist die Linkliste im Abschnitt „## Ratgeber Werbetechnik: …“ (ein Link je Zeile, am Ende des Abschnitts) –
+    nicht das Dateiende, dort steht „## Optional“. Ältere Fassung der Datei (eine Zeile „- Ratgeber Werbetechnik: …“):
+    Links dort anhängen; ganz ohne passende Stelle wie früher eine Zeile „- Ratgeber: …“ am Ende."""
     p = os.path.join(W.ROOT, 'llms.txt'); s = open(p, encoding='utf-8').read()
     neu = [a for a in ARTIKEL if f'blog/{a["file"]})' not in s]
     if not neu: return
-    m = re.search(r'^- Ratgeber Werbetechnik: .*$', s, re.M)
-    zus = ', '.join(f'[{a["llms"]}]({BASE}blog/{a["file"]})' for a in neu)
-    s = s[:m.end()] + ', ' + zus + s[m.end():] if m else s.rstrip('\n') + '\n- Ratgeber: ' + zus + '\n'
+    abschnitt = re.search(r'^## Ratgeber Werbetechnik:.*$', s, re.M)
+    if abschnitt:
+        folgend = re.search(r'^## ', s[abschnitt.end():], re.M)
+        ende = abschnitt.end() + folgend.start() if folgend else len(s)
+        liste = s[abschnitt.end():ende].rstrip('\n') + ''.join(f'\n- [{a["llms"]}]({BASE}blog/{a["file"]})' for a in neu)
+        s = s[:abschnitt.end()] + liste + ('\n\n' + s[ende:] if folgend else '\n')
+    else:
+        m = re.search(r'^- Ratgeber Werbetechnik: .*$', s, re.M)
+        zus = ', '.join(f'[{a["llms"]}]({BASE}blog/{a["file"]})' for a in neu)
+        s = s[:m.end()] + ', ' + zus + s[m.end():] if m else s.rstrip('\n') + '\n- Ratgeber: ' + zus + '\n'
     open(p, 'w', encoding='utf-8').write(s)
 
 

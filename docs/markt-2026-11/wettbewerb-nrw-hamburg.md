@@ -107,7 +107,7 @@ einer Betriebsstätte prüfen). Kein virtuelles Büro, keine Coworking-Adresse o
 7. **Service-Lücke Wartung/LED-Umrüstung beobachten:** Gräbo und Werbekaiser werben mit LED-Umrüstung/Reparatur. Nur anbieten,
    wenn die Partnerbetriebe das in NRW/Hamburg wirklich leisten – Inhaber fragen.
 8. **Ehrlich gegen Fernanbieter abgrenzen:** Stadtteilseiten (leuchtreklame.net) und Ortsseiten (POS, Lightvertise) haben kein
-   Team vor Ort. Masar: „Team vor Ort, Fertigung in der Partnerwerkstatt, Auftragsstand online (`status.html`)“ – ohne neue
+   Team vor Ort. Masar: „Partnerbetriebe vor Ort, Fertigung in der Partnerwerkstatt, Auftragsstand online (`status.html`)“ – ohne neue
    Städteseiten mit getauschtem Ortsnamen (Doorway-Regel in CLAUDE.md).
 
 Ergänzend möglich: Google-Ads mit Standort-Ausrichtung auf Essen/Köln/Düsseldorf/Dortmund/Hamburg brauchen keine Adresse

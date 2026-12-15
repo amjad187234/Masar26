@@ -5,25 +5,35 @@ Ob ein Basiseintrag kostenlos ist, bitte beim Anlegen prüfen – kostenpflichti
 
 ## Firmendaten zum Kopieren (immer exakt so)
 
+Stand 14.12.2026 (Masar 2027): Positionierung als Full-Service-Werbeagentur – Beratung, Gestaltung, Planung und
+Projektkoordination; Fertigung und Montage durch qualifizierte Partnerbetriebe. Keine Ladenöffnungszeiten angeben,
+sondern die Erreichbarkeit; Studio-Besuche nur nach Vereinbarung. Dieselben Angaben stehen im JSON-LD der Startseite
+(`tools/seo/entitaet.py`) und in `llms.txt`.
+
 ```
 Masar Werbeagentur
 Bristolstraße 19E, 13349 Berlin
-Telefon: 0178 514 3918
+Telefon/WhatsApp: 0178 514 3918
 E-Mail: info@masar-werbeagentur.de
 Website: https://masar-werbeagentur.de
-Öffnungszeiten: Mo–Sa 08:00–20:00
-Kategorie: Werbeagentur / Werbetechnik (Schilder, Leuchtreklame, Beschriftung)
+Erreichbar: Mo–Sa 08:00–20:00 (Telefon, WhatsApp, E-Mail) · Studio-Besuche nach Vereinbarung
+Hauptkategorie: Werbeagentur
 ```
+
+Hinweis Öffnungszeiten: Wo ein Verzeichnis nur „Öffnungszeiten“ kennt, die Erreichbarkeit eintragen und – falls möglich –
+„nach Vereinbarung“ wählen. Dieselbe Angabe wie im Google-Unternehmensprofil verwenden (dort vorher prüfen).
 
 Kurztext (bis 250 Zeichen):
 ```
-Masar Werbeagentur aus Berlin-Wedding: Schilder, Leuchtreklame, Schaufenster- und Fahrzeugbeschriftung, Druck und Design. Festpreis nach Foto, Entwurf inklusive. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
+Masar Werbeagentur aus Berlin-Wedding: Beratung, Gestaltung, Planung und Projektkoordination für Schilder, Leuchtreklame, Beschriftung, Druck und Webdesign. Fertigung und Montage durch qualifizierte Partnerbetriebe.
 ```
 
 Langtext:
 ```
-Masar Werbeagentur plant, gestaltet und montiert Werbung für Geschäfte, Praxen und Handwerksbetriebe in Berlin und Brandenburg – mit Teams auch in NRW und Hamburg. Leistungen: Firmen- und Praxisschilder, Leuchtreklame und Leuchtbuchstaben, Schaufenster- und Fensterfolien, Fahrzeugbeschriftung, Banner, Textildruck, Logo- und Webdesign. Gefertigt wird in einer Partnerwerkstatt, beleuchtete Anlagen bauen und montieren eingetragene Partnerbetriebe. Sie schicken ein Foto und erhalten einen Festpreis mit Entwurf. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
+MASAR – Full-Service-Werbeagentur für Design, Werbeprojekte und professionelle Projektkoordination. Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe. Leistungen: Firmen- und Praxisschilder, Leuchtreklame, Schaufenster- und Fahrzeugbeschriftung, Fensterfolien, Banner, Textildruck, Logo- und Webdesign, Social Media. Studio in Berlin-Wedding (einziger Standort); Projekte in Berlin und Brandenburg, in Nordrhein-Westfalen und Hamburg mit Partnerbetrieben vor Ort, keine Niederlassung. Festpreis nach Fotos oder Aufmaß. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
 ```
+
+Vor dem Einfügen die Länge je Verzeichnis prüfen. Keine Garantien, keine Bewertungsversprechen, keine Partnernamen.
 
 ## Reihenfolge (wichtigste zuerst)
 
@@ -48,7 +58,7 @@ Masar Werbeagentur plant, gestaltet und montiert Werbung für Geschäfte, Praxen
 
 ## Echte Links von Partnern (wertvoller als Verzeichnisse)
 
-- Kunden mit Website fragen, ob sie „Beschriftung: Masar Werbeagentur“ mit Link nennen (z. B. im Impressum oder unter „Partner“).
+- Kunden mit Website fragen, ob sie „Gestaltung: Masar Werbeagentur“ mit Link nennen (z. B. im Impressum oder unter „Partner“).
 - Partnerwerkstatt und Partnerbetriebe: gegenseitige Nennung.
 - Lieferanten mit Händler-/Verarbeiterliste.
 - Lokale Presse/Kiezblogs bei besonderen Projekten (nur echte Meldungen).

@@ -75,7 +75,7 @@ Stand auf der Website: alle genannten Crawler sind erlaubt (Wildcard), Trainings
    `python3 tools/seo/ki_logs.py access.log` ausführen. Bekommt ein Crawler 403/429, sperrt Hostinger/CDN ihn.
 3. **Google-Unternehmensprofil**: vorhanden (Bewertungslink `/google-bewertung`). Fehlt im Schema: die
    Karten-Adresse des Profils für `sameAs`/`hasMap` – bitte den „Teilen“-Link des Profils schicken.
-   Profil vollständig halten: Leistungen, Fotos echter Projekte, Öffnungszeiten wie auf der Website.
+   Profil vollständig halten: Leistungen, Fotos echter Projekte, Erreichbarkeit wie auf der Website (Mo–Sa 08:00–20:00, Studio-Besuche nach Vereinbarung; seit 14.12.2026 im JSON-LD als contactPoint.hoursAvailable statt Öffnungszeiten).
 4. **Bing Places** und **Apple Business Connect** anlegen (gleiche Schreibweise: Masar Werbeagentur,
    Bristolstraße 19E, 13349 Berlin, 0178 514 3918). **Bing Webmaster Tools** und **Search Console** für die Messung.
 5. **Bewertungen** echter Kunden auf Google; **Verzeichnisse** (Gelbe Seiten, Das Örtliche, 11880, Cylex, wlw),

@@ -110,7 +110,7 @@ P = dict(file='genehmigungs-check.html', crumb='Genehmigungs-Check', img='aussen
   ('Fragen beantworten', 'Region, Art, Größe und Gebäude – das Ergebnis erscheint sofort.'),
   ('Ergebnis lesen', 'Verfahrensfrei, Antrag oder Gehweg-Erlaubnis – mit Paragraf und Link zum passenden Ratgeber.'),
   ('Mit uns klären', 'Schicken Sie uns Ihr Ergebnis und ein Foto – wir prüfen den Standort und machen ein Angebot.'),
-  ('Umsetzen', 'Nach Freigabe fertigen und montieren wir – bei Bedarf mit Genehmigung.'),
+  ('Umsetzen', 'Nach Freigabe koordinieren wir Fertigung und Montage – bei Bedarf mit Genehmigung.'),
  ],
  faq_h2='Genehmigung – <em>Fragen &amp; Antworten</em>',
  faq=[
@@ -143,6 +143,6 @@ if __name__ == '__main__':
     s = s.replace('Foto per WhatsApp schicken</a>', 'Per WhatsApp fragen</a>', 1)
     s = s.replace('Kostenloses Angebot <em>anfordern</em>', 'Genehmigung <em>mit uns klären</em>', 1)
     s = s.replace('</head>', CSS + '\n<script type="application/ld+json">\n' + json.dumps(APP, ensure_ascii=False, indent=2) + '\n</script>\n</head>', 1)
-    s = s.replace('</body>', '<script src="/genehmigung.js?v=2" defer></script>\n</body>', 1)
+    s = s.replace('</body>', '<script src="/genehmigung.js?v=3" defer></script>\n</body>', 1)
     open(path, 'w', encoding='utf-8').write(s)
     print(f, len(s))

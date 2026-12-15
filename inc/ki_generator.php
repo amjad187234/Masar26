@@ -8,7 +8,7 @@
  * Einrichtung in kontakt-config.php (nur auf dem Server):
  *   'anthropic_key'           => 'sk-ant-…'          // ohne Schlüssel bleibt der Generator unsichtbar
  *   'ki_generator_budget'     => 10                  // Obergrenze je Monat (ca. Euro), Standard 10
- *   'ki_generator_model'      => 'claude-haiku-5-5'  // Standard: günstigstes aktuelles Modell
+ *   'ki_generator_model'      => 'claude-haiku-5-5'  // Standard: günstigstes aktuelles Modell; nur Modelle aus KG_PREISE
  *   'ki_generator_aus'        => true                // Notschalter
  *
  * Schutz: nur http/https auf Port 80/443, Ziel-IP muss öffentlich sein und wird für die Verbindung
@@ -37,7 +37,9 @@ const KG_MSG_TAG     = 400;       // Nachrichten je Tag insgesamt
 const KG_MSG_LAENGE  = 300;       // Zeichen je Nachricht
 const KG_HALTBAR     = 86400;     // Sekunden bis zur Löschung
 
-// US-Dollar je 1 Mio. Tokens (Eingabe, Ausgabe). Unbekannte Modelle werden wie das teuerste gerechnet.
+const KG_START_ZEIT  = 25;        // Sekunden für alle Abrufe einer Vorführung zusammen
+
+// US-Dollar je 1 Mio. Tokens (Eingabe, Ausgabe). Nur diese Modelle sind erlaubt; andere schalten den Generator ab.
 const KG_PREISE = [
     'claude-haiku-5-5'  => [0.10, 0.50],
     'claude-sonnet-5-5' => [2.00, 10.00],
@@ -69,6 +71,8 @@ function kg_db(): ?PDO
         $pdo->exec('CREATE INDEX IF NOT EXISTS nutzung_tag ON nutzung (tag, typ)');
         // Aufräumen: Inhalte und Verläufe nach 24 Stunden löschen (die Zählung bleibt ohne Inhalt)
         $pdo->prepare('DELETE FROM sitzung WHERE zeit < ?')->execute([time() - KG_HALTBAR]);
+        // IP-Hashwerte werden nur für die Tagesgrenze gebraucht: ab dem Folgetag leeren (Datenschutz Abschnitt 6b)
+        $pdo->prepare("UPDATE nutzung SET ip = '' WHERE tag < ? AND ip <> ''")->execute([date('Y-m-d')]);
     } catch (Throwable $e) { error_log('ki-generator db: ' . $e->getMessage()); $pdo = null; }
     return $pdo;
 }
@@ -106,11 +110,34 @@ function kg_buche(string $typ, string $domain, float $kosten = 0.0): void
        ->execute([time(), date('Y-m-d'), date('Y-m'), $typ, kg_ip(), $domain, $kosten]);
 }
 
+function kg_modell_ok(string $modell): bool
+{
+    return isset(KG_PREISE[$modell]);
+}
+
+/**
+ * Modellabhängige Parameter der Anfrage (Stand Claude-API 2026-10-21):
+ * • claude-haiku-5-5: Denken aus ({type: disabled}, erlaubt bis Effort high; Standard medium)
+ * • claude-sonnet-5-5: {type: disabled} gibt 400 – Denken aus heißt dort {type: between_tools}; Effort low
+ * • claude-opus-5-5: Denken lässt sich nicht abschalten (disabled/budget_tokens → 400) – weglassen, Effort low;
+ *   mehr max_tokens, weil das Denken mitzählt
+ */
+function kg_modell_parameter(string $modell, int $maxTokens): array
+{
+    switch ($modell) {
+        case 'claude-haiku-5-5':  return ['max_tokens' => $maxTokens, 'thinking' => ['type' => 'disabled']];
+        case 'claude-sonnet-5-5': return ['max_tokens' => $maxTokens, 'thinking' => ['type' => 'between_tools'], 'output_config' => ['effort' => 'low']];
+        case 'claude-opus-5-5':   return ['max_tokens' => $maxTokens * 4, 'output_config' => ['effort' => 'low']];
+    }
+    return ['max_tokens' => $maxTokens];
+}
+
 /** '' = verfügbar, sonst der Grund (für die Anzeige). */
 function kg_gesperrt(): string
 {
     $c = kg_cfg();
     if ($c['aus'] || $c['key'] === '') return 'aus';
+    if (!kg_modell_ok($c['model'])) { error_log('ki-generator: Modell ' . $c['model'] . ' nicht unterstützt (erlaubt: ' . implode(', ', array_keys(KG_PREISE)) . ')'); return 'aus'; }
     if (!function_exists('curl_init') || !kg_db()) return 'aus';
     if (kg_kosten_monat() >= $c['budget']) return 'budget';
     return '';
@@ -158,17 +185,23 @@ function kg_url_pruefen(string $url, ?callable $aufloesen = null)
     return ['url' => $schema . '://' . $host . $pfad, 'schema' => $schema, 'host' => $host, 'port' => $port, 'ip' => (string) $ips[0], 'pfad' => $pfad];
 }
 
-/** Eine Seite holen, ohne automatische Weiterleitung; die geprüfte IP wird festgeschrieben. */
-function kg_abruf(array $z): array
+/** Eine Seite holen, ohne automatische Weiterleitung; die geprüfte IP wird festgeschrieben. $bis = späteste Endzeit (0 = ohne). */
+function kg_abruf(array $z, float $bis = 0.0): array
 {
     $daten = ''; $zuGross = false;
+    $zeit = 9;
+    if ($bis > 0) {
+        $rest = (int) floor($bis - microtime(true));
+        if ($rest < 2) return ['status' => 0, 'typ' => '', 'ziel' => '', 'body' => ''];
+        $zeit = min($zeit, $rest);
+    }
     $ch = curl_init($z['url']);
     curl_setopt_array($ch, [
         CURLOPT_RESOLVE        => [$z['host'] . ':' . $z['port'] . ':' . $z['ip']],
         CURLOPT_FOLLOWLOCATION => false,
         CURLOPT_PROTOCOLS      => CURLPROTO_HTTP | CURLPROTO_HTTPS,
-        CURLOPT_CONNECTTIMEOUT => 5,
-        CURLOPT_TIMEOUT        => 9,
+        CURLOPT_CONNECTTIMEOUT => min(5, $zeit),
+        CURLOPT_TIMEOUT        => $zeit,
         CURLOPT_USERAGENT      => KG_UA,
         CURLOPT_HTTPHEADER     => ['Accept: text/html,application/xhtml+xml,text/plain;q=0.8', 'Accept-Language: de,en;q=0.7'],
         CURLOPT_ENCODING       => '',
@@ -187,12 +220,13 @@ function kg_abruf(array $z): array
 }
 
 /** Seite mit höchstens 3 einzeln geprüften Weiterleitungen holen. Rückgabe [Ziel-Array, Antwort] oder Fehlertext. */
-function kg_holen(string $url)
+function kg_holen(string $url, float $bis = 0.0)
 {
     for ($i = 0; $i < 4; $i++) {
         $z = kg_url_pruefen($url);
         if (is_string($z)) return $z;
-        $r = kg_abruf($z);
+        if ($bis > 0 && microtime(true) > $bis - 2) return 'Die Website hat zu langsam geantwortet.';
+        $r = kg_abruf($z, $bis);
         if ($r['status'] >= 300 && $r['status'] < 400 && $r['ziel'] !== '') { $url = $r['ziel']; continue; }
         return [$z, $r];
     }
@@ -200,9 +234,9 @@ function kg_holen(string $url)
 }
 
 /** robots.txt: verbietet sie allen (oder uns) die ganze Website, wird nichts gelesen. */
-function kg_robots_erlaubt(array $z): bool
+function kg_robots_erlaubt(array $z, float $bis = 0.0): bool
 {
-    $r = kg_abruf(['url' => $z['schema'] . '://' . $z['host'] . '/robots.txt'] + $z);
+    $r = kg_abruf(['url' => $z['schema'] . '://' . $z['host'] . '/robots.txt'] + $z, $bis);
     if ($r['status'] !== 200 || strpos($r['typ'], 'text/plain') === false) return true;
     $gilt = false; $verboten = false; $gruppeNeu = true;
     foreach (preg_split('/\r?\n/', $r['body']) as $zeile) {
@@ -262,18 +296,25 @@ function kg_start(string $url): array
     if (kg_zaehle('start', true) >= KG_TAG_IP) return ['ok' => false, 'fehler' => 'Heute sind ' . KG_TAG_IP . ' Vorführungen möglich. Morgen geht es weiter – oder schreiben Sie uns direkt.'];
     if (kg_zaehle('start', false) >= KG_TAG_GESAMT) return ['ok' => false, 'fehler' => 'Heute wurden schon sehr viele Vorführungen erstellt. Bitte morgen noch einmal versuchen.'];
 
-    $e = kg_holen($url);
+    // Adresse vorab prüfen (ohne Abruf): Tippfehler kosten keinen der Tagesversuche
+    $vorab = kg_url_pruefen($url);
+    if (is_string($vorab)) return ['ok' => false, 'fehler' => $vorab];
+    // Vor dem ersten Abruf zählen: auch fehlgeschlagene Abrufe, Weiterleitungsketten und Zeitüberschreitungen
+    // verbrauchen einen Versuch (sonst ließe sich der Server unbegrenzt als Abrufer benutzen)
+    kg_buche('start', $vorab['host']);
+    $bis = microtime(true) + KG_START_ZEIT;              // Gesamtzeit aller Abrufe dieser Vorführung
+    $e = kg_holen($url, $bis);
     if (is_string($e)) return ['ok' => false, 'fehler' => $e];
     [$z, $r] = $e;
-    kg_buche('start', $z['host']);                       // zählt auch Fehlversuche (Schutz vor Missbrauch)
     if ($r['status'] !== 200) return ['ok' => false, 'fehler' => 'Die Website hat nicht geantwortet (Status ' . ($r['status'] ?: '–') . ').'];
     if (strpos($r['typ'], 'html') === false) return ['ok' => false, 'fehler' => 'Unter dieser Adresse liegt keine Webseite.'];
-    if (!kg_robots_erlaubt($z)) return ['ok' => false, 'fehler' => 'Diese Website erlaubt automatisches Lesen nicht (robots.txt). Schreiben Sie uns – wir richten die Vorführung von Hand ein.'];
+    if (microtime(true) > $bis - 2) return ['ok' => false, 'fehler' => 'Die Website hat zu langsam geantwortet. Bitte später noch einmal versuchen.'];   // robots.txt muss geprüft werden können
+    if (!kg_robots_erlaubt($z, $bis)) return ['ok' => false, 'fehler' => 'Diese Website erlaubt automatisches Lesen nicht (robots.txt). Schreiben Sie uns – wir richten die Vorführung von Hand ein.'];
 
     $s = kg_text($r['body']); $titel = $s['titel']; $inhalt = "## Startseite\n" . mb_substr($s['text'], 0, 6000);
     foreach (kg_links($r['body'], $z) as $link) {
-        if (mb_strlen($inhalt) >= KG_MAX_TEXT) break;
-        $e2 = kg_holen($link);
+        if (mb_strlen($inhalt) >= KG_MAX_TEXT || microtime(true) > $bis - 3) break;
+        $e2 = kg_holen($link, $bis);
         if (is_string($e2) || $e2[1]['status'] !== 200 || strpos($e2[1]['typ'], 'html') === false || $e2[0]['host'] !== $z['host']) continue;
         $s2 = kg_text($e2[1]['body']);
         if (mb_strlen($s2['text']) > 100) $inhalt .= "\n\n## " . ($s2['titel'] ?: $link) . "\n" . mb_substr($s2['text'], 0, 4000);
@@ -285,9 +326,10 @@ function kg_start(string $url): array
     kg_db()->prepare('INSERT INTO sitzung (id, domain, titel, inhalt, verlauf, zeit, ip) VALUES (?, ?, ?, ?, ?, ?, ?)')
            ->execute([$id, $z['host'], $titel, $inhalt, '[]', time(), kg_ip()]);
 
-    // Hinweis an den Inhaber: nur die Domain, keine Personendaten
+    // Hinweis an den Inhaber: ohne Domain (eine Domain kann ein Personenname sein, Telegram sitzt außerhalb des EWR) –
+    // die getesteten Domains stehen nur in /admin/ki-check.php
     if (is_readable(__DIR__ . '/sekretaer.php')) {
-        try { require_once __DIR__ . '/sekretaer.php'; sek_senden('🤖 <b>تجربة شات بوت جديدة</b>' . "\n" . 'الموقع: ' . sek_e($z['host'])); } catch (Throwable $t) { /* Hinweis ist nicht nötig */ }
+        try { require_once __DIR__ . '/sekretaer.php'; sek_senden('🤖 <b>تجربة شات بوت جديدة</b>' . "\n" . 'الموقع المُجرَّب ظاهر في /admin/ki-check.php'); } catch (Throwable $t) { /* Hinweis ist nicht nötig */ }
     }
     return ['ok' => true, 'id' => $id, 'domain' => $z['host'], 'titel' => $titel, 'rest' => KG_MSG_SITZUNG,
             'fragen' => ['Was bieten Sie an?', 'Wie erreiche ich Sie?', 'Wann haben Sie geöffnet?']];
@@ -324,14 +366,12 @@ function kg_chat(string $id, string $frage): array
     $website = str_ireplace(['<website>', '</website>'], '', (string) $s['inhalt']);
     $body = [
         'model'      => $c['model'],
-        'max_tokens' => 500,
-        'thinking'   => ['type' => 'disabled'],
         'system'     => [
             ['type' => 'text', 'text' => kg_system((string) $s['domain'])],
             ['type' => 'text', 'text' => "<website>\n" . $website . "\n</website>", 'cache_control' => ['type' => 'ephemeral']],
         ],
         'messages'   => array_merge($verlauf, [['role' => 'user', 'content' => $frage]]),
-    ];
+    ] + kg_modell_parameter($c['model'], 500);          // max_tokens und Denk-Einstellung je Modell
     $ch = curl_init(KG_API);
     curl_setopt_array($ch, [
         CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 40, CURLOPT_CONNECTTIMEOUT => 8,
@@ -346,7 +386,7 @@ function kg_chat(string $id, string $frage): array
         return ['ok' => false, 'fehler' => $code === 429 || $code === 529 ? 'Der Assistent ist gerade ausgelastet. Bitte in einer Minute noch einmal versuchen.' : 'Der Assistent konnte gerade nicht antworten. Bitte noch einmal versuchen.'];
     }
     $u = $a['usage'] ?? [];
-    [$pe, $pa] = KG_PREISE[$c['model']] ?? KG_PREISE['claude-opus-5-5'];
+    [$pe, $pa] = KG_PREISE[$c['model']];
     $kosten = (((int) ($u['input_tokens'] ?? 0)) * $pe + ((int) ($u['cache_creation_input_tokens'] ?? 0)) * $pe * 1.25
              + ((int) ($u['cache_read_input_tokens'] ?? 0)) * $pe * 0.1 + ((int) ($u['output_tokens'] ?? 0)) * $pa) / 1000000;
     kg_buche('chat', (string) $s['domain'], $kosten);

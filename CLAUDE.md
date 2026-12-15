@@ -14,6 +14,10 @@ Unterschriften, Passwörter oder Tokens committen. `kontakt-config.php` liegt nu
 - Entwicklung auf dem zugewiesenen `claude/…`-Branch, danach zusätzlich nach `main` pushen
   (`git push -u origin <branch> && git push origin HEAD:main`). Der Inhaber klickt in Hostinger
   selbst auf „Bereitstellen“.
+  Ausnahme (MASAR 2027, 14.12.2026, Freigabe Deployment offen): Die Umstellung „MASAR 2027“ liegt auf dem Branch
+  `claude/masar-2027-transformation` (Worktree `.claude/worktrees/masar-2027`, Basis `5991493` = `main` vom 14.12.2026) und wird
+  **nicht nach `main` gepusht, bevor der Inhaber sie freigegeben hat**. Interne Berichte dazu (Changelogs, QA, Rechtsentwürfe) liegen
+  in `intern/masar-2027/` (per `.gitignore` nicht im Repository).
 - Kein Force-Push, kein Umschreiben der Historie.
 - Größere Änderungen an URLs, Navigation oder noindex nur nach Freigabe.
 - **Vollmacht für die Website (Inhaber, 10.11.2026):** Preise, neue Seiten/Ratgeber, Rechts- und Leistungstexte darf Claude selbst entscheiden und umsetzen („entscheide du, du hast alle meine Infos“). Grenzen bleiben: nichts erfinden (Zahlen, Bewertungen, Referenzen, Fähigkeiten), Rechtliches mit Quelle prüfen, nur Leistungen nennen, die hier dokumentiert sind; jede Preis-/Leistungsentscheidung im Bericht nennen und hier festhalten. **Kundendateien, Kundenkartei, Belege (Drive, `tools/angebot/privat`, Anfragen-Datenbank) nie anfassen.**
@@ -25,15 +29,29 @@ Unterschriften, Passwörter oder Tokens committen. `kontakt-config.php` liegt nu
 ## Unternehmen und Leistungsgebiet
 
 - Ein Standort: Bristolstraße 19E, 13349 Berlin · Tel./WhatsApp 0178 514 3918 · info@masar-werbeagentur.de
-- NRW: Team vor Ort, aber **keine Adresse/Filiale in NRW** behaupten. NRW-Seiten zeigen in
+- Positionierung (MASAR 2027, 14.12.2026, Freigabe Deployment offen; freigegebene Texte, wörtlich verwenden):
+  Positionierung „MASAR – Full-Service-Werbeagentur für Design, Werbeprojekte und professionelle Projektkoordination.“
+  Headline „Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung.“ (H1 der Startseite nach dem Vorspann „Werbeagentur Berlin“
+  und H1 von `ueber-uns.html`). Beschreibung „Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung.
+  Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte
+  Partnerbetriebe.“ Masar ist **kein Handwerksbetrieb, Meisterbetrieb oder Hersteller**: keine eigene Werkstatt, keine Maschinen, keine
+  eigenen Montageteams, keine Mitarbeiter vor Ort in NRW/Hamburg, keine Filialen oder Adressen außerhalb Berlins. Eigene Leistungen:
+  Beratung, Gestaltung/Design, Planung, Projektmanagement, Beschaffung, Koordination von Fertigung und Montage, dazu Logo, Webdesign,
+  Social Media, KI-Assistenten (Foto/Video nur Berlin). Ist nicht belegt, wer ausgeführt hat, neutral im Passiv formulieren („umgesetzt“).
+  Prüfer: `tools/checks/aussagen_check.py`.
+- NRW: Partnerbetriebe vor Ort (laut Auftrag MASAR 2027; Bestätigung des Inhabers offen), **keine Adresse/Filiale in NRW** behaupten. NRW-Seiten zeigen in
   Navigation/Mobilmenü WhatsApp/E-Mail statt Telefon.
 - WhatsApp: **seit 23.11.2026 überall die Firmennummer 0178 514 3918** (Inhaber: „setz meine Nummer“) – auch auf allen NRW-Seiten, im Assistenten, in der Terminbuchung, im Konfigurator und im Genehmigungs-Check. Die Nummer des NRW-Teams (0178 2410682, vom 28.10. bis 23.11.2026 auf den NRW-Seiten) steht nicht mehr auf der Website; `tools/seo/nrw_whatsapp.py` entfernt sie, falls ein Generator sie wieder einsetzt. Grund: Der Inhaber sah die WhatsApp-Anfragen aus NRW nicht.
-- NRW-Team macht alles außer Foto/Video und Messebau. Messebau und Express nur Berlin.
-  Ausnahme: In Essen gibt es eine Marketing-Kraft (Content, Video, „Gesicht“ für Kundenmarketing) – vom Inhaber am 17.10.2026 genannt.
-- Hamburg (seit 23.10.2026, vom Inhaber bestätigt): eigenes Team vor Ort, **keine Adresse/Filiale**; Leistungen und Preise wie NRW
+- In NRW alles außer Foto/Video und Messebau (bis 14.12.2026 hieß es „NRW-Team“; seit MASAR 2027 über Partnerbetriebe vor Ort, Bestätigung des Inhabers offen). Messebau und Express nur Berlin.
+  Foto, Video und Content Day nur in Berlin (Geschäftsleitung, 15.12.2026). Die frühere Ausnahme Essen (Marketing-Kraft, vom Inhaber am 17.10.2026 genannt) gilt nicht mehr und wird nirgends genannt.
+- Hamburg (seit 23.10.2026, vom Inhaber bestätigt): Partnerbetriebe vor Ort (laut Auftrag MASAR 2027; Bestätigung des Inhabers offen; bis 14.12.2026 stand hier „eigenes Team vor Ort“), **keine Adresse/Filiale**; Leistungen und Preise wie NRW
   (ohne Foto/Video, Messebau, Express). Seite `werbeagentur-hamburg.html` (Generator `tools/folien/hamburg_page.py`),
   Assistent `data-region="hamburg"`, Termin `?region=hamburg`, Region „Hamburg“ in den Anfragen. Genehmigung: bis 1 m²
   genehmigungsfrei nach Anlage 2 HBauO, sonst meist Baugenehmigung; zuständig ist das Bezirksamt.
+  MASAR 2027 (14.12.2026, Freigabe Deployment offen): Projekt Oscar Jacobson mit Video direkt nach dem Seitenkopf, Schwerpunkte mit Ankern
+  (`#schaufenster`, `#filialisten`, `#leuchtreklame`, `#fahrzeuge`, `#werbemontage`, `#folienentfernung`), Tabelle „Preise in Hamburg“ aus
+  `tools/preise/preisliste.json` (Hamburg = NRW), Partnerkasten vor dem Kontaktbereich; Titel/Beschreibung in `tools/seo/snippets.py`.
+  Der Generator bricht ab, wenn ein NRW-Quelltext fehlt – `werbeagentur-nrw.html` und `hamburg_page.py` zusammen ändern.
 - Keine Laternenwerbung anbieten.
 - Genehmigung Werbeanlagen NRW: verfahrensfrei bis 1 m² (§ 62 Abs. 1 Nr. 12 BauO NRW, Flächen nebeneinander zusammengerechnet). Essen: Reklameaufsicht, Lindenallee 10, 45127 Essen, Tel. 0201 88-61114; Gestaltungssatzung Innenstadt in Aufstellung (seit 2025).
 - Zahlung: Überweisung.
@@ -41,7 +59,9 @@ Unterschriften, Passwörter oder Tokens committen. `kontakt-config.php` liegt nu
 - Sprachen der Beratung: Deutsch, Englisch, Arabisch, Türkisch (Türkisch vom Inhaber am 15.10.2026 bestätigt).
 - Recht/Arbeitsweise (Inhaber, 05.11.2026): **keine eigene Werkstatt** behaupten – Masar hat ein Studio in Berlin-Wedding, gefertigt
   (Druck, Plott, Schilder, Folien) wird in einer **Partnerwerkstatt** (`tools/seo/partnerwerkstatt.py`); beleuchtete Anlagen bauen und
-  montieren eingetragene Partnerbetriebe. Kunden: **B2B und Privatkunden** (AGB § 1, Widerrufsbelehrung § 8). Zahlung **60 % Anzahlung,
+  montieren eingetragene Partnerbetriebe. Offenlegung auf der Website: `tools/seo/partner_hinweis.py` (MASAR 2027, 14.12.2026: `VERSION = 2`,
+  Marker `<!-- partner-hinweis v2 -->`; vorhandene Footer-Zeilen und Kästen werden bei jedem Lauf durch die aktuelle Fassung ersetzt;
+  der Kasten steht vor dem Kontaktbereich `<section|div id="kontakt">`). Kunden: **B2B und Privatkunden** (AGB § 1, Widerrufsbelehrung § 8). Zahlung **60 % Anzahlung,
   40 % nach Lieferung/Montage** (7 Tage). **Keine Garantien** – nur gesetzliche Gewährleistung **2 Jahre** (AGB § 11). Inhaber hat
   Ausbildung als Mediengestalter (Abschluss vorhanden).
 
@@ -49,6 +69,13 @@ Unterschriften, Passwörter oder Tokens committen. `kontakt-config.php` liegt nu
 
 Seit 05.11.2026 (Privatkunden, PAngV) steht neben jedem Netto-Preis automatisch der Bruttopreis: `tools/seo/brutto.py` (in `build_all.py`).
 Preise im Text immer als netto schreiben, das Skript ergänzt „(… € brutto)“. Keine Reichweiten-Zahlen wie „70.000 Blickkontakte“ (ohne Quelle entfernt).
+Fremd- und Marktwerte (keine Masar-Preise) stehen in `<span data-preis="extern">…</span>` und bekommen keinen Bruttozusatz.
+
+**Zentrale Preisquelle (MASAR 2027, 14.12.2026, Freigabe Deployment offen):** `tools/preise/preisliste.json` (Lesen/Prüfen mit
+`tools/preise/preise.py`). Daraus entstehen der Abschnitt „## Preise“ in `llms.txt`, `preise.md` und der Leistungskatalog
+(`hasOfferCatalog`) im JSON-LD der Startseite – `LISTENPREISE` in `entitaet.py` gibt es nicht mehr. Die Tabelle unten bleibt als Übersicht,
+muss aber mit der Datei übereinstimmen (`tools/checks/preise_check.py` prüft das). Eine freigegebene Preisänderung also in
+`preisliste.json` **und** hier eintragen, dann `build_all.py`. Brandenburg/Potsdam rechnen mit Berliner Preisen, Hamburg mit NRW-Preisen.
 
 Leuchtbuchstaben (149/179 €) und Praxis-/Kanzleischild (290/339 €) seit 07.11.2026 nach Wettbewerbsvergleich gesenkt (Inhaber: „wie die Konkurrenz … mach das Passende“), Werkzeug `tools/seo/preise_2026_11.py` (einmalig), Berichte `docs/markt-2026-11/wettbewerb-*.md`.
 
@@ -87,11 +114,30 @@ solche Festlegung im Bericht nennen.
   Zusammenfassung; Versand per WhatsApp oder E-Mail). Attribute: `data-start`, `data-region="nrw"`,
   `data-ort`, Karten öffnen ihn mit `data-as-open`. Altes Formular bleibt in `<details class="as-classic">`.
   Einbau mit `tools/add_assistent.py`.
+  MASAR 2027 (14.12.2026, Freigabe Deployment offen): Assistent v3 (`assistent.js?v=15`) mit drei Einstiegen – Schnell-Anfrage,
+  Produkt konfigurieren, Großprojekt / mehrere Standorte. `data-start="schnell"`, `"produkt"`, `"grossprojekt"` (Alias `"projekt"`),
+  weiter auch die alten Leistungs-Werte; von außen `data-as-open="grossprojekt"` bzw. `"schnell"` (oder wie bisher `"schild:0"`).
+  `data-region="nrw"`/`"hamburg"` nur auf Regionsseiten (wählt die Region vor). Großprojekt-Regionen: Berlin, Brandenburg, NRW, Hamburg,
+  sonst „andere Region (bitte angeben)“. **Kein Pflicht-Häkchen für den Datenschutz** mehr – stattdessen ein Hinweis
+  „… zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO)“ mit Link zur Datenschutzerklärung (auch in Terminbuchung und klassischen
+  Formularen). **Telefon ODER E-Mail genügt** (Assistent, `kontakt.php`, klassische Formulare mit Hinweis „Telefon oder E-Mail – eines reicht.“,
+  geprüft von `form-guard.js?v=4`). `kontakt-fehler.html` nennt den Grund aus `?grund=angaben|limit|technik`.
 - Anfragen-System: `inc/anfragen.php` (SQLite `data/anfragen.sqlite`, Nummern `ANF-JJJJ-NNNN`,
   Löschung nach 6 Monaten), `kontakt.php`, `anfrage-log.php` (WhatsApp-Weg), Übersicht
   `/admin/anfragen.php`. Telegram-Hinweise **ohne personenbezogene Daten**.
   Einrichtung auf dem Server in `kontakt-config.php`: `admin_pass_hash`, `telegram_token`,
   `telegram_chat` (siehe `kontakt-config.sample.php`). Datenschutzerklärung Abschnitt 6 beschreibt das.
+  Nummern seit MASAR 2027 mit 4 bis 7 Ziffern (`ANF-JJJJ-NNNN` … `NNNNNNN`, auch in `status.js` und `danke.html`).
+- Sicherheit (MASAR 2027, 14.12.2026, Freigabe Deployment offen): `mail.php` ist ein Platzhalter, der immer „410 Gone“ antwortet
+  (früher offenes Mail-Relay), und ist zusätzlich in `.htaccess` gesperrt. Der alte Print-Shop-Admin (`admin/login.php`,
+  `admin/dashboard.php`, `config.php`, `api/`) ist stillgelegt (404). `inc/schutz.php`: Zähler mit `flock`, IP nur als HMAC mit
+  geheimem Salz, Herkunftsprüfung (Origin/Referer – fremde Websites erhalten 403), Admin-Sitzung nur für `/admin/` (HttpOnly,
+  SameSite=Strict, Abmeldung nach 30 Min. ohne Aktivität, spätestens nach 12 h). Admin-Login: 5 Versuche je IP in 15 Min. und
+  30 je Stunde insgesamt; Passwort mindestens 14 Zeichen. Terminbuchung: höchstens 2 offene Termine je Kontakt und 12 Online-Buchungen
+  in 24 h. Status-Abfrage braucht die **vollständige** Telefonnummer oder E-Mail und sperrt nach 10 Fehlversuchen je Nummer in 24 h.
+  Telegram zeigt nur bekannte Stadt, PLZ-Bereich oder Region. Anfragen über den WhatsApp-Weg gehen zusätzlich per E-Mail an info@.
+  Cronjob mit eigenem `cron_key` in `kontakt-config.php` (ohne ihn gilt weiter der aus dem Telegram-Token abgeleitete Schlüssel).
+  Die Grenzwerte warten noch auf die Bestätigung des Inhabers.
 - Anfragen haben Stadt + Region (Berlin/Brandenburg/NRW/Sonstige), automatisch aus Ortsangabe, PLZ
   oder Herkunftsseite (`anf_stadt()`), in der Detailansicht korrigierbar. Zeiten in Europe/Berlin.
 - Terminbuchung „Kostenlose Beratung“: `termin.html` + `termin.js` + `termin.php`. Arten Telefon,
@@ -129,10 +175,33 @@ solche Festlegung im Bericht nennen.
 - Marketing-Skills (Inhaber, 07.11.2026): 53 Skills aus github.com/coreyhaines31/marketingskills (MIT) in `.claude/skills/` (z. B. seo-audit, ai-seo, copywriting, cro, social, ads, local-relevante Ideen). Allgemein/SaaS-lastig – CLAUDE.md-Regeln gehen vor (keine Kalt-E-Mails, keine erfundenen Zahlen/Bewertungen, keine Garantien). `.claude/.htaccess` sperrt den Ordner auf dem Server.
 - SEO/KI-Suche: JSON-LD `LocalBusiness` mit `@id https://masar-werbeagentur.de/#identity` in
   `index.html`, `llms.txt`, `sitemap.xml`, IndexNow über `/indexnow.php`, Seite `einsatzgebiete.html`
-  (im Footer aller Seiten verlinkt).
+  (im Footer aller Seiten verlinkt). MASAR 2027 (14.12.2026, Freigabe Deployment offen): Typ nur noch
+  `LocalBusiness` + `ProfessionalService` – **`PrintShop` entfernt** (keine eigene Druckerei); Beschreibung = freigegebene Beschreibung.
+- Pipeline-Schritte und Prüfer (MASAR 2027, 14.12.2026, Freigabe Deployment offen): neu in `build_all.py` sind `videos_ld`
+  (`tools/seo/videos_ld.py`, VideoObject für Projekt- und Erklärvideos mit Vorschaubild) und `a11y_2027` (`tools/seo/a11y_2027.py`,
+  direkt nach `umbruch`: setzt `css/a11y-2027.css` als `<style id="a11y-2027">` in alle öffentlichen Seiten, zugängliche Namen,
+  `decoding="async"`, Skript-Versionen). **Nach jeder Änderung an einer JS-Datei die Zahl in `SKRIPTE` (a11y_2027.py) um eins erhöhen** und
+  Generatoren mit festem `?v=` mitziehen (`check_site.py` verlangt einheitliche Versionen). Prüfer in `tools/checks/` (nur lesen):
+  `alle.py` (auch in `build_all.py --check`) mit `preise_check`, `aussagen_check`, `jsonld_check`, `ki_dateien_check` – müssen 0 Fehler melden.
+  `partner_hinweis.py` findet den Kontaktbereich auch als `<div id="kontakt">`; `llms-full.txt` enthält auch die zwei neuen Seiten
+  (unten); `markt_ratgeber.llms()` trägt neue Ratgeber im Abschnitt „Ratgeber Werbetechnik“ von `llms.txt` ein.
 
 ## Getroffene Entscheidungen
 
+- **MASAR 2027 – Entscheidungen der Geschäftsleitung (15.12.2026, Branch `claude/masar-2027-transformation`, nicht bereitgestellt):**
+  - **Keine Analyse-Dienste:** Google Analytics ist entfernt (Cookie-Skript Fassung 5, Datenschutz Abschnitt 4/8). Gemessen wird über die Anfragen-Datenbank (`einstieg`/`kanal`/`quelle_kunde`), den Wochenbericht und `tools/seo/ki_logs.py`. Neue Dienste nur mit Freigabe.
+  - **Content Day nur in Berlin**, auch auf den NRW-, Hamburg- und Brandenburg-Seiten.
+  - **Unbelegte Paket-Ersparnisse entfernt:** „statt … einzeln“ und „günstiger als einzeln“ bei Praxis-Start, Kanzlei-Start und Kanzlei-Auftritt. Die Paketpreise selbst entscheidet der Inhaber.
+  - **Kundennamen ohne schriftliche Freigabe** sind durch neutrale Branchenbeschreibungen ersetzt. Ausnahmen: Oscar Jacobson (schriftlich), Burger Eat (laut Inhaber). Fotos mit sichtbaren Logos und die Werbevideos bleiben – das entscheidet der Inhaber.
+  - **Zielmarge und Warnschwelle** stehen nur in der privaten `kontakt-config.php` (`kalk_zielmarge_prozent`, `kalk_warnschwelle_prozent`). Im Repository stehen keine geschäftlichen Werte.
+  - **Preis-Matrix 2027** gibt es nur als inaktiven Entwurf (intern, Import in `/admin/preise.php`). Einzelbuchstaben 119/139 € und PVC-Banner 29/34 €/m² bleiben, ebenso alle übrigen bestehenden Preise. Jede Änderung wird einzeln vom Inhaber freigegeben.
+  - **Zurückgestellt:** Partnerverwaltung und interner KI-Assistent.
+  - **Abnahme-Korrekturen (15.12.2026):**
+    - „Ihr Vertragspartner bleiben wir“ ist auf Website-Seiten ersetzt durch „Ihr Ansprechpartner …“. Impressum, AGB und Angebote sind unverändert, bis der Anwalt geklärt hat, ob Vertragspartei oder Vermittler.
+    - Gewährleistung ohne pauschale Fristangabe, nur „Einzelheiten und Fristen regelt § 11 unserer AGB“.
+    - Keine Sätze, nach denen Masar selbst montiert („wir fahren zur Montage“), sondern „koordinieren … durch qualifizierte Partnerbetriebe“.
+    - Schalter `'vorschau' => true` in `kontakt-config.php` unterdrückt E-Mail, Telegram und IndexNow. Nur für Staging-Kopien, nie live setzen.
+  - **Referenz-Slideshow (Inhaber, 15.12.2026):** Titelbild von `referenzen.html` ist ein automatischer Bildwechsel (alle 5 s, Pause/Start, Vor/Zurück, Pfeiltasten, `prefers-reduced-motion` ohne Autoplay). Generator `tools/seo/referenz_slideshow.py` (Liste `OEFFENTLICH`), Skript `referenz-slideshow.js`. Nur Bilder mit dokumentierter Veröffentlichungsgrundlage in die öffentliche Liste; weitere Bilder erst nach bestätigter Freigabe aufnehmen. Keine Bibliothek, keine externen Dienste.
 - PVC-Banner-Städteseiten (Köln, Düsseldorf, Dortmund, Essen, Bochum) zu `pvc-banner-nrw.html`
   zusammengeführt (301 in `.htaccess`) – zu ähnlich (Doorway-Risiko). Keine neuen Städteseiten,
   die sich nur im Ortsnamen unterscheiden.
@@ -171,10 +240,29 @@ solche Festlegung im Bericht nennen.
   `referenzen_einbau.py` setzt das Projekt als erste Karte in jeden „Aus unserer Arbeit“-Block (Konstante `PROJEKT`, höchstens vier Karten). Nicht in der Navigation (nur
   Kontextlinks, Sitemap, llms.txt).
 
-- Projekt **Burger Eat** auf `referenzen.html` (02.12.2026, Inhaber: „stell sie auf die Website“, Kunde laut Inhaber einverstanden – gilt für die Website, Social Media gesondert fragen): Kasten `#ref-burger-eat` mit Kurzfilm `videos/leuchtkasten-speisekarte-burgereat.mp4` (19 s, hochkant: Druck, Rakel, Heißluft, fertiger Leuchtkasten; `referenzen_slides.py`), am Computer (ab 701 px) die Querformat-Fassung `…-quer.mp4` (16:9, gleicher Schnitt), auf dem Handy die hochkante, Fotos in den Strecken Leuchtreklame, Runde Leuchtlogos, Druck und Grafikdesign. Masar-Leistung dort: Speisekarte gestaltet, zwei Leuchtkästen und runder Leuchtausleger (Nasenschild) montiert, A3-Karten laminiert. Der große Schriftzug „BURGER EAT“ über dem Eingang ist **nicht** als eigene Arbeit bestätigt.
+- Projekt **Burger Eat** auf `referenzen.html` (02.12.2026, Inhaber: „stell sie auf die Website“, Kunde laut Inhaber einverstanden – gilt für die Website, Social Media gesondert fragen): Kasten `#ref-burger-eat` mit Kurzfilm `videos/leuchtkasten-speisekarte-burgereat.mp4` (19 s, hochkant: Druck, Rakel, Heißluft, fertiger Leuchtkasten; `referenzen_slides.py`), am Computer (ab 701 px) die Querformat-Fassung `…-quer.mp4` (16:9, gleicher Schnitt), auf dem Handy die hochkante, Fotos in den Strecken Leuchtreklame, Runde Leuchtlogos, Druck und Grafikdesign. Masar-Leistung dort: Speisekarte gestaltet und Projekt umgesetzt – zwei Leuchtkästen, runder Leuchtausleger (Nasenschild), laminierte A3-Karten (MASAR 2027, 14.12.2026: bis hier „montiert“; wer gedruckt, montiert und angeschlossen hat, ist nicht bestätigt – bis zur Antwort des Inhabers neutral formulieren, nicht „wir haben montiert“). Der große Schriftzug „BURGER EAT“ über dem Eingang ist **nicht** als eigene Arbeit bestätigt.
 
-- KI-Sichtbarkeit (27.11.2026, Inhaber: „Masar soll in der KI-Suche erscheinen, als Beispiel für Kunden“): Baseline und monatliche Messliste in `docs/ki-sichtbarkeit.md`. Befund: Markenname findet die Website nicht (Verwechslung mit „MASAR“ Bagdad); Technik gut, es fehlen Verzeichnisse, Kartenprofile und Bewertungen. Umgesetzt: „Auf einen Blick“ auf `ueber-uns.html`, `alternateName`/`slogan` im Schema der Startseite. Keine Garantien zur KI-Nennung zusagen. Maschinenlesbare Dateien (27.11.2026): `preise.md` und `llms-full.txt` aus `tools/seo/ki_dateien.py` (letzter Pipeline-Schritt, Verweise im `<head>` von Startseite/Leistungen/Über uns) – Preise nur in `llms.txt` pflegen, die Dateien entstehen daraus. Audit KI-Suche 27.11.2026 (`docs/ki-suche-audit-2026-11.md`): `tools/seo/entitaet.py` (ein Firmen-Datensatz: `#identity`, `#website`, `#inhaber`; Katalog-Preise in `LISTENPREISE` bei Preisänderung mitziehen), `tools/seo/vorschau.py` (max-snippet/-image-preview), IndexNow automatisch über `cron.php` (`inc/indexnow.php`), Messung mit `tools/seo/ki_logs.py` aus dem Server-Protokoll. Neue FAQ Startseite „Was kostet eine Werbeagentur in Berlin?“ (nur Listenpreise). Nicht umgesetzt (Versuchsstadium): Markdown per Accept-Header, WebMCP. Neue Profile (Karten-Link, Bing Places, Apple, LinkedIn) nach Anlage in `sameAs` der Startseite eintragen.
+- KI-Sichtbarkeit (27.11.2026, Inhaber: „Masar soll in der KI-Suche erscheinen, als Beispiel für Kunden“): Baseline und monatliche Messliste in `docs/ki-sichtbarkeit.md`. Befund: Markenname findet die Website nicht (Verwechslung mit „MASAR“ Bagdad); Technik gut, es fehlen Verzeichnisse, Kartenprofile und Bewertungen. Umgesetzt: „Auf einen Blick“ auf `ueber-uns.html`, `alternateName`/`slogan` im Schema der Startseite. Keine Garantien zur KI-Nennung zusagen. Maschinenlesbare Dateien (27.11.2026): `preise.md` und `llms-full.txt` aus `tools/seo/ki_dateien.py` (letzter Pipeline-Schritt, Verweise im `<head>` von Startseite/Leistungen/Über uns) – Preise seit 14.12.2026 (MASAR 2027) nur in `tools/preise/preisliste.json` pflegen, der Abschnitt „## Preise“ in `llms.txt` und `preise.md` entstehen daraus. Audit KI-Suche 27.11.2026 (`docs/ki-suche-audit-2026-11.md`): `tools/seo/entitaet.py` (ein Firmen-Datensatz: `#identity`, `#website`, `#inhaber`; Katalog-Preise kommen seit 14.12.2026 aus `preisliste.json`), `tools/seo/vorschau.py` (max-snippet/-image-preview), IndexNow automatisch über `cron.php` (`inc/indexnow.php`), Messung mit `tools/seo/ki_logs.py` aus dem Server-Protokoll. Neue FAQ Startseite „Was kostet eine Werbeagentur in Berlin?“ (nur Listenpreise). Nicht umgesetzt (Versuchsstadium): Markdown per Accept-Header, WebMCP. Neue Profile (Karten-Link, Bing Places, Apple, LinkedIn) nach Anlage in `sameAs` der Startseite eintragen.
 
+- MASAR 2027 (14.12.2026, Freigabe Deployment offen) – Seiten und Rechtstexte auf dem Branch `claude/masar-2027-transformation`:
+  - Startseite: H1 „Werbeagentur Berlin“ + freigegebene Headline, Hero-Text = freigegebene Beschreibung, Projektfoto Oscar Jacobson im Hero
+    (verlinkt die Projektseite, mobil sichtbar), darunter drei Einstiegskarten (Schnell-Anfrage, Produkt konfigurieren, Großprojekt /
+    mehrere Standorte), Vertrauensleiste nur mit belegten Fakten (keine Sterne, keine Zahlen), „Aus unseren Projekten“ (Oscar Jacobson,
+    Burger Eat nur mit bestätigtem Umfang), „So arbeiten wir“ in 5 Schritten mit Partnerkasten, Regionen-Block (Berlin & Brandenburg,
+    Hamburg, NRW, Dresden betreut aus Berlin). Anker `#messebau`, `#druck`, `#design`, `#web`, `#social` bleiben, neu `#foto-video`.
+  - Neue Seite `projekt-schaufensterfolie-hamburg.html` (Generator `tools/folien/projekt_hamburg_page.py`, in `build_all.py` nach
+    `store_eroeffnung`): Projektseite Oscar Jacobson, nur belegter Umfang, neutral formuliert, wer foliert hat; ohne Adresse/Gebäudename
+    („Kaufmannshaus“ überall entfernt).
+  - Neue Seite `werbeprojekte-filialisten.html` (Generator `tools/folien/filialisten_page.py`, nach `projekt_hamburg`): B2B-Seite für
+    Filialisten und Marken, Assistent mit `data-start="grossprojekt"`, keine Preise („Preis nach Angebot je Projekt“ + Links auf Startpreise).
+  - Beide neuen Seiten sind **nicht in der Navigation** (nur Kontextlinks, `sitemap.xml`, `llms.txt`, `llms-full.txt`); Titel und
+    Beschreibung in `tools/seo/snippets.py`.
+  - Rechtstexte: 31 von 32 vorbereiteten sachlichen Korrekturen in `impressum.html`/`datenschutz.html` angewendet (Leistungserbringung,
+    DDG/DSA, Abschnitt 6 Telefon ODER E-Mail, Telegram, Aufbewahrung, Partnerbetriebe), Footer-Link „Cookie-Einstellungen“
+    (`cookie-consent.js?v=4` und Datenschutz-Satz zum Widerruf nur zusammen veröffentlichen). **S7-WA** (WhatsApp nur auf Art. 6 Abs. 1
+    lit. b) und **R-11** (Google Drive/KI-Assistent mit Kundendaten) sind vorbereitet, aber **nicht angewendet** – Skripte in
+    `intern/masar-2027/LEGAL-DRAFTS/skripte/` (`apply_legal.py`, `apply_generators.py`), erst nach Freigabe. AGB und Widerrufsbelehrung
+    unverändert.
 - Website-Fragebogen für Neukunden (Inhaber, 07.12.2026: „wenn ich danach frage, gib ihn mir“): ausfüllbares PDF, 4 Seiten, mit Logo und Firmenname, **ohne Namen des Inhabers** – im Drive-Hauptordner „Masar_Fragebogen_Website_ausfuellbar_<Datum>.pdf“, Quelle `tools/angebot/privat/vorlagen/fragebogen.py` (im Drive unter „Arbeitsdateien“ als „Masar_Fragebogen_Quellen_<Datum>.zip“). Enthält Optionen, die noch keine dokumentierten Leistungen sind (Online-Shop, Kundenbereich mit Login, Preisrechner, Hosting) – vor dem Bewerben klären.
 
 ## Offen
@@ -184,6 +272,10 @@ solche Festlegung im Bericht nennen.
   (werden Privatfahrzeuge beklebt?); Navigation NRW-Seiten (Fensterfolie/Schaufenster/Webdesign auf NRW-Seiten zeigen).
 - Phase 3: Angebote/Rechnungen aus der Anfragen-Übersicht; Phase 4: automatische Erinnerungen.
 - Inhaber: `admin_pass_hash` und Telegram einrichten, E-Mail-Versand testen.
+- MASAR 2027 (14.12.2026, Freigabe Deployment offen): Freigabe der ganzen Umstellung vor dem Push nach `main`; Bestätigung, dass in
+  NRW/Hamburg unabhängige Partnerbetriebe arbeiten (keine Angestellten); wer bei Burger Eat und Oscar Jacobson gedruckt, foliert,
+  montiert und angeschlossen hat; die Sicherheits-Grenzwerte; S7-WA und R-11; nach dem Bereitstellen `cron_key` eintragen und
+  `/mail.php` (403/410), `/admin/login.php` (403/404), `/preise.md` (200) prüfen. Einzelfragen in den Berichten unter `intern/masar-2027/`.
 
 Kundennotizen (laufende Aufträge, Angebote) werden **nicht** hier, sondern privat geführt:
 **Google Doc „Masar – Kundenkartei (privat)“** im Google Drive des Inhabers (Ordner „MASAR WERBEAGENTUR / Kunden & Belege (privat)“, darin „Masar – Belege (privat)“; seit 09.11.2026). Fragt der Inhaber nach einem
