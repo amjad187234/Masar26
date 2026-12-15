@@ -4,7 +4,7 @@ FREIGABE NÖTIG (CLAUDE.md: „Größere Änderungen an URLs, Navigation oder no
 Vorschlag und Ist-Stand: intern/masar-2027/NAVIGATION-PROPOSAL.md (nicht im Repository).
 
 Desktop: Leistungen ▾ · Regionen ▾ · Filialisten & Marken · Referenzen ▾ · Über uns · Kostenlose Beratung · [Projekt anfragen]
-Mobil:   Home · Leistungen ▸ · Regionen ▸ · Filialisten & Marken · Branchen-Angebote · Referenzen & Projekte ▸ ·
+Mobil:   Home · Leistungen ▸ · Regionen ▸ · Filialisten & Marken · Branchen-Angebote · Projekte und Referenzen (ein Link) ·
          Kostenlose Beratung buchen · Über uns · Blog & Tipps (Gruppen als <details>, ohne zusätzliches Skript)
 
 Ersetzt nur die Linkliste <ul class="nav-links"> und die Links im Mobilmenü. Unverändert übernommen werden je Seite:
@@ -186,7 +186,7 @@ def desktop(url, reg, akt, cta_href, termin):
             + mega()
             + top('regionen', 'Regionen', '/einsatzgebiete.html', REGIONEN)
             + top('filialisten', *FILIALISTEN)
-            + top('referenzen', 'Referenzen', '/referenzen.html', REFERENZEN, spalten=1)
+            + top('referenzen', 'Referenzen', '/referenzen.html')
             + top('ueber', *UEBER)
             + top('termin', 'Kostenlose Beratung', termin)
             + f'      <li><a href="{html.escape(cta_href)}" class="nav-cta">Projekt anfragen</a></li>\n'
@@ -209,7 +209,7 @@ def mobil(url, reg, akt, termin, zeile, cta):
             + gruppe('regionen', 'Regionen', REGIONEN)
             + f'  {a(*FILIALISTEN, url)}\n'
             + f'  {a("Branchen-Angebote", "/angebote/", url)}\n'
-            + gruppe('referenzen', 'Referenzen & Projekte', REFERENZEN)
+            + f'  {a("Projekte und Referenzen", "/referenzen.html", url)}\n'
             + f'  {a("Kostenlose Beratung buchen", termin, url)}\n'
             + f'  {a(*UEBER, url)}\n'
             + f'  {a("Blog & Tipps", "/blog/", url)}\n'
