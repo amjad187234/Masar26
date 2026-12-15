@@ -89,3 +89,8 @@ form .kontakt-oder{font-size:12.5px;color:var(--muted,#5a7070);line-height:1.5;m
 .svc-icon svg,.qn-icon svg,.ov-icon svg,.qc-icon svg,.plat-icon svg,.prob-icon svg{width:26px!important;height:26px!important;margin:0!important;stroke:#fff;stroke-width:1.7;fill:none}
 a:hover>.qn-icon,.qn-card:hover .qn-icon,.svc-card:hover .svc-icon,a:hover .svc-icon{background:linear-gradient(135deg,#177567,#58d0bd);box-shadow:0 8px 20px rgba(23,117,103,.3);transform:translateY(-2px) scale(1.04)}
 @media (prefers-reduced-motion:reduce){.svc-icon,.qn-icon,.ov-icon,.qc-icon,.plat-icon,.prob-icon{transition:none}a:hover>.qn-icon,.qn-card:hover .qn-icon,a:hover .svc-icon{transform:none}}
+
+/* UX 2027 Icons (Reihen mit Icon und Text): runde Chips statt dünner Linienzeichen */
+[style*="background:var(--teal)"] .i-inline,.trust-item .i-inline,.cta-info .i-inline{box-sizing:content-box;width:1.1em;height:1.1em;padding:.42em;margin-right:.65em;border-radius:50%;background:#fff;color:#132e50;stroke:#132e50;stroke-width:1.9;vertical-align:middle;box-shadow:0 3px 8px rgba(19,46,80,.18)}
+.cta-info .i-inline{background:rgba(88,208,189,.16);color:#58d0bd;stroke:#58d0bd;box-shadow:none;border:1px solid rgba(88,208,189,.45)}
+[style*="background:var(--teal)"] span{line-height:1.3}
