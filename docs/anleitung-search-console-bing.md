@@ -20,9 +20,6 @@ Bestätigung, dass die Domain Ihnen gehört – das kann nur der Inhaber.
 7. Links im Menü **„Sitemaps“** → `sitemap.xml` eintragen → „Senden“. Status soll „Erfolgreich“ zeigen.
 8. Oben im Suchfeld **„URL-Prüfung“** nacheinander diese Adressen eingeben und jeweils „Indexierung beantragen“ klicken:
    - `https://masar-werbeagentur.de/`
-   - `https://masar-werbeagentur.de/advertising-agency-berlin.html`
-   - `https://masar-werbeagentur.de/werbeagentur-berlin-arabisch.html`
-   - `https://masar-werbeagentur.de/reklam-ajansi-berlin.html`
    - `https://masar-werbeagentur.de/website-handwerker-berlin.html`
 
 Danach einmal im Monat ansehen: **Leistung** (Suchanfragen, Klicks, Länder) und **Seiten** (was nicht indexiert ist und warum).
@@ -41,7 +38,7 @@ Die ersten Zahlen erscheinen nach zwei bis drei Tagen.
 ## Was danach zu melden ist
 
 Bitte kurz Bescheid geben, sobald beide Zugänge stehen. Dann lassen sich aus den Zahlen (Suchanfragen, Länder, Sprachen)
-die nächsten Schritte ableiten – zum Beispiel, ob die englische, arabische und türkische Seite gefunden werden.
+die nächsten Schritte ableiten.
 
 ## Sicherheit
 

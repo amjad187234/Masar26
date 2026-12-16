@@ -34,7 +34,6 @@ SCHRITTE = [
     ('hw_web', 'gen', 'folien/handwerker_web_page.py', 'website-handwerker-berlin.html'),
     ('store_eroeffnung', 'gen', 'folien/store_eroeffnung_page.py', 'schaufensterfolie-store-eroeffnung.html (aus der Saisonseite)'),
     ('projekt_hamburg', 'gen', 'folien/projekt_hamburg_page.py', 'projekt-schaufensterfolie-hamburg.html (Projektseite, aus der Store-Seite)'),
-    ('sprachen', 'gen', 'folien/sprachen_pages.py', 'Landingpages Englisch, Arabisch, Türkisch (aus der Store-Seite) + hreflang/Sprachauswahl Startseite'),
     ('filialisten', 'gen', 'folien/filialisten_page.py', 'werbeprojekte-filialisten.html (B2B-Seite Filialisten und Marken, aus der Store-Seite)'),
     ('gastro', 'gen', 'branchen/gastro_page.py', 'werbung-gastronomie-berlin.html (Branchenseite)'),
     ('genehmigung', 'gen', 'folien/genehmigung_page.py', 'genehmigungs-check.html (kostenloses Werkzeug)'),
