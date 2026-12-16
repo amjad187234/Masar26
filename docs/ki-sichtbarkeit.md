@@ -37,7 +37,7 @@ Reihenfolge nach Wirkung, Firmendaten überall exakt gleich (siehe Verzeichnis-A
 6. **LinkedIn-Unternehmensseite** und Instagram/Facebook mit identischen Daten; Profil-URLs danach in `sameAs` im Schema ergänzen.
 7. Echte Nennungen von Partnern und Kunden (z. B. Projektseiten, Partnerlisten).
 
-## Messmethode ab Dezember 2026 – Fragenkatalog mit 75 Fragen
+## Messmethode ab Dezember 2026 – Fragenkatalog mit 75 Fragen (seit 16.12.2026: 84)
 
 Die Liste mit 12 Fragen (unten, bis November 2026) reicht nicht aus. Seit 14.12.2026 gilt der Fragenkatalog
 `docs/ki-sichtbarkeit-fragen.csv` (Spalten `id, sprache, region, kategorie, frage, absicht`):

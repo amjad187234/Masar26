@@ -33,6 +33,24 @@ Langtext:
 MASAR – Full-Service-Werbeagentur für Design, Werbeprojekte und professionelle Projektkoordination. Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Masar Werbeagentur begleitet Unternehmen von der ersten Idee bis zur fertigen Werbelösung. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination. Die Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe. Leistungen: Firmen- und Praxisschilder, Leuchtreklame, Schaufenster- und Fahrzeugbeschriftung, Fensterfolien, Banner, Textildruck, Logo- und Webdesign, Social Media. Studio in Berlin-Wedding (einziger Standort); Projekte in Berlin und Brandenburg, in Nordrhein-Westfalen und Hamburg mit Partnerbetrieben vor Ort, keine Niederlassung. Festpreis nach Fotos oder Aufmaß. Beratung auf Deutsch, Englisch, Arabisch und Türkisch.
 ```
 
+Kurztexte in weiteren Sprachen (16.12.2026; Messung zeigt: für Anfragen auf Englisch, Arabisch und Türkisch nennen die Suchergebnisse keinen passenden Anbieter in Berlin).
+Inhalt wie der deutsche Kurztext, nichts hinzugefügt. Den türkischen Text vor dem Einsatz von einer Person mit Türkisch als Muttersprache gegenlesen lassen.
+
+Englisch:
+```
+Masar Werbeagentur, Berlin-Wedding: advice, design, planning and project coordination for signs, illuminated signage, window and vehicle lettering, print and web design. Production and installation by qualified partner companies. We speak German, English, Arabic and Turkish.
+```
+
+Arabisch:
+```
+وكالة مسار للدعاية والإعلان في برلين (Wedding): استشارة وتصميم وتخطيط وتنسيق المشاريع للّوحات واللوحات المضيئة وكتابة واجهات المحلات والسيارات والطباعة وتصميم المواقع. التصنيع والتركيب عن طريق شركات شريكة مؤهلة. نتحدث الألمانية والإنجليزية والعربية والتركية.
+```
+
+Türkisch:
+```
+Masar Werbeagentur, Berlin-Wedding: tabela, ışıklı reklam, vitrin ve araç yazıları, baskı ve web tasarımı için danışmanlık, tasarım, planlama ve proje koordinasyonu. Üretim ve montaj, yetkin partner firmalar tarafından yapılır. Almanca, İngilizce, Arapça ve Türkçe konuşuyoruz.
+```
+
 Vor dem Einfügen die Länge je Verzeichnis prüfen. Keine Garantien, keine Bewertungsversprechen, keine Partnernamen.
 
 ## Reihenfolge (wichtigste zuerst)
@@ -55,6 +73,9 @@ Vor dem Einfügen die Länge je Verzeichnis prüfen. Keine Garantien, keine Bewe
 | 14 | nebenan.de (Gewerbeprofil) | Nachbarschaft Wedding/Reinickendorf | ☐ |
 | 15 | Facebook-Seite + Instagram-Profil | Adresse, Telefon, Website-Link identisch eintragen | ☐ |
 | 16 | LinkedIn-Unternehmensseite | B2B, Praxen/Agenturen | ☐ |
+| 17 | kennstdueinen.de | in der Messung 14./16.12.2026 die häufigste Quelle für lokale Anbieter | ☐ |
+| 18 | sellwerk-Profil und goyellow | erscheinen in der Messung bei fast jeder Anbieterfrage; Eintrag prüfen oder anlegen | ☐ |
+| 19 | Clutch, Sortlist, DesignRush (kostenloses Profil) | Agenturlisten, die bei englischen Anfragen erscheinen; trennt Masar Berlin von der gleichnamigen Agentur in Bagdad | ☐ |
 
 ## Echte Links von Partnern (wertvoller als Verzeichnisse)
 
