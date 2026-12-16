@@ -130,3 +130,31 @@ Geratene Adressen wie `/kontakt`, `/impressum`, `/about` liefen ins Leere – se
 GPTBot-Bremse: nur bei Hostinger zu ändern; betrifft das Training, nicht die ChatGPT-Suche.
 Nächste Messung: Export „7 Tage“ etwa am 04.12.2026 und mit dieser Tabelle vergleichen.
 
+
+## Messung 16.12.2026 (nach dem Bereitstellen der neuen Website am 15./16.12.)
+
+Methode wie am 14.12.: Websuche über ein Werkzeug mit US-Index, je Frage ein Lauf, ohne Markenkontext – **kein** Ergebnis einer Verbraucher-KI
+(ChatGPT, Gemini, Perplexity, Copilot sind aus der Arbeitsumgebung nicht abfragbar). Die Live-Website war aus der Arbeitsumgebung nicht erreichbar;
+Statuscodes und Kopfzeilen wurden deshalb nicht geprüft.
+
+| Fragen | Sprache | Masar in den Quellen | Masar im Antworttext |
+|---|---|---|---|
+| 8 kaufnahe Fragen (Store-Eröffnung, Filialisten, Praxisschild, Sichtschutzfolie, Fahrzeugbeschriftung, Fotowand, Leuchtreklame, Wedding) | Deutsch | 0 | 0 |
+| 1 (Schilder/Schaufenster, englischsprachige Agentur) | Englisch | 0 | 0 |
+| 1 | Arabisch | 0 | 0 |
+| 1 | Türkisch | 0 | 0 |
+| 1 Kontrollfrage mit Markenname und Straße | Deutsch | 0 | 0 |
+
+Ergebnis: 0 von 12 (14.12.: 0 von 75). Zwei Tage nach dem Bereitstellen ist keine Wirkung zu erwarten.
+
+Befunde:
+1. Auch Markenname plus Straße findet die Website in diesem Index nicht – Indexierung in Google und Bing muss über Search Console und Bing Webmaster Tools geprüft werden.
+2. Die Antworten stützen sich weiter fast nur auf Verzeichnisse, Portale und Marktplätze; Betriebe erscheinen über ihr Verzeichnisprofil.
+3. Für Anfragen auf Englisch, Arabisch und Türkisch zu Schildern und Schaufenstern in Berlin nennen die Ergebnisse keinen passenden Anbieter – hier liegt die deutlichste Lücke.
+4. Im Repository keine widersprüchlichen Angaben mehr zu Montage, Standorten, Zahlung oder Sprachen (Suche über alle Seiten, llms.txt, preise.md).
+
+Crawler (offizielle Dokumentation, Stand 16.12.2026): OAI-SearchBot, Googlebot, Bingbot, PerplexityBot und Claude-SearchBot sind Such-Crawler; ChatGPT-User,
+Perplexity-User und Claude-User rufen Seiten auf Nutzeranfrage ab; GPTBot, ClaudeBot und Google-Extended betreffen das Training. Die `robots.txt` erlaubt alle
+und sperrt nur interne Pfade – keine Änderung.
+
+Nächste Messung: nach 30–60 Tagen, zusätzlich von Hand in den Verbraucher-Oberflächen (Inhaber).
