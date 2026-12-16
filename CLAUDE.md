@@ -268,6 +268,8 @@ solche Festlegung im Bericht nennen.
     unverändert.
 - Website-Fragebogen für Neukunden (Inhaber, 07.12.2026: „wenn ich danach frage, gib ihn mir“): ausfüllbares PDF, 4 Seiten, mit Logo und Firmenname, **ohne Namen des Inhabers** – im Drive-Hauptordner „Masar_Fragebogen_Website_ausfuellbar_<Datum>.pdf“, Quelle `tools/angebot/privat/vorlagen/fragebogen.py` (im Drive unter „Arbeitsdateien“ als „Masar_Fragebogen_Quellen_<Datum>.zip“). Enthält Optionen, die noch keine dokumentierten Leistungen sind (Online-Shop, Kundenbereich mit Login, Preisrechner, Hosting) – vor dem Bewerben klären.
 
+- Optimierung der Live-Website (Inhaber, 16.12.2026): Logo im Kopf 86 px (Handy 80 px); die dunkelblaue Kontaktleiste am unteren Rand ist auf allen Seiten ausgeblendet (`css/a11y-2027.css`, Regel `#stickyCta`) – nicht wieder einblenden; der WhatsApp-Knopf sitzt unten rechts. Startseite kompakter (weniger Abstand, kürzere Texte), Partnerhinweis dort in Kurzfassung (`'start'` in `tools/seo/partner_hinweis.py`), die ausführliche Zeile bleibt im Footer jeder Seite. Zahlungsangaben in FAQ, Schema und KI-Dateien folgen AGB § 5: Unternehmen 60 % Anzahlung / 40 % nach Lieferung bzw. Montage (7 Tage nach Schlussrechnung); Privatkunden laut Angebot, bei Werkverträgen keine automatische Vorauszahlung.
+
 ## Offen
 
 - Offen aus Audit (Freigabe/Entscheidung): Sticky-Leiste – „Angebot anfordern“ überall als Hauptknopf (statt Anruf);

@@ -17,7 +17,7 @@ Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Leistungen: Wer
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
-- Stand: 15.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
+- Stand: 16.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
 
 ## Einsatzgebiete – wo Masar Werbeagentur arbeitet
 
@@ -62,7 +62,7 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - Banner-Mindestpreis: 79 € / 89 €
 - Überall gleich: Logo-Design ab 490 €, Social-Media-Betreuung ab 490 €/Monat, LED-Neon für innen ab 249 €
 - Textildruck (nur Flex/Flock und DTF, Mindestbestellung 5 Stück, Preise je Stück): T-Shirt ab 15 €, Polo ab 22 €, Hoodie ab 35 €, Stofftasche ab 8 €, eigene Textilien ab 7 €/Motiv
-- Zahlung: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
+- Zahlung per Überweisung. Unternehmen: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage nach Schlussrechnung). Privatkunden: Zahlungstermine laut Angebot, bei Werkverträgen keine automatische Vorauszahlung (AGB § 5). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
 
 ## Inhalte der wichtigsten Seiten
 
@@ -78,7 +78,7 @@ URL: https://masar-werbeagentur.de/
 
 ### Werbeagentur Berlin – Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung.
 
-Ob kleines Schild oder komplettes Werbeprojekt – wir freuen uns auf Ihre Anfrage. Wir übernehmen Beratung, Gestaltung, Planung und Projektkoordination; Fertigung und Montage erfolgen durch qualifizierte Partnerbetriebe.
+Ob kleines Schild oder komplettes Werbeprojekt – wir freuen uns auf Ihre Anfrage. Sie sprechen direkt mit uns: Wir beraten, gestalten und koordinieren Ihr Projekt bis zur fertigen Werbung.
 
 - Kleine und große Aufträge willkommen
 
@@ -122,13 +122,13 @@ Schaufensterfolie Oscar Jacobson Schaufenster & Folien LivePhysio Vorher Aiyara 
 
 1 / 34
 
-Wer was ausführt: Wir sind eine Werbeagentur und kein Handwerksbetrieb: Wir beraten, gestalten, planen und koordinieren Ihr Projekt. Druck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin, die Montage übernehmen qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Anlagen und elektrische Anschlüsse führen in die Handwerksrolle eingetragene Fachbetriebe aus, Montagen mit Hubarbeitsbühne spezialisierte Partner. Ihr Ansprechpartner für das ganze Projekt bleiben wir. Mehr dazu
+Ihr Ansprechpartner: Von der Idee bis zur Übergabe sprechen Sie mit uns. Gefertigt und montiert wird von qualifizierten Partnerbetrieben, beleuchtete Anlagen und elektrische Anschlüsse von in die Handwerksrolle eingetragenen Fachbetrieben. Mehr dazu
 
 Anfrage-Assistent
 
 #### In wenigen Schritten zu Ihrem Angebot
 
-Beantworten Sie ein paar kurze Fragen – Sie sehen, was zu Ihrem Vorhaben passt, mit Preisrahmen, wo wir ihn nennen können. Ihre Anfrage schicken Sie dann direkt per WhatsApp oder E-Mail. Einen Überblick nach Branche finden Sie in unseren Branchen-Angeboten .
+Ein paar kurze Fragen, dann schicken Sie Ihre Anfrage per WhatsApp oder E-Mail. Überblick nach Branche: Branchen-Angebote .
 
 So arbeiten wir
 
@@ -140,11 +140,11 @@ So arbeiten wir
 
 - Planung & Freigabe Festpreis nach Fotos oder Aufmaß, Genehmigung und Termin geklärt. Produziert wird erst nach Ihrer Freigabe.
 
-- Fertigung & Montage Durch qualifizierte Partnerbetriebe: unsere Partnerwerkstatt in Berlin, Montagepartner vor Ort und für beleuchtete Anlagen eingetragene Fachbetriebe.
+- Fertigung & Montage Unsere Partnerbetriebe fertigen und montieren. Wir koordinieren Termin und Ablauf.
 
-- Übergabe Die fertige Werbung wird geliefert oder montiert. Die restlichen 40 % zahlen Sie erst danach.
+- Übergabe Die fertige Werbung wird geliefert oder montiert. Die Schlussrechnung kommt erst danach.
 
-Ein Ansprechpartner von Anfang bis Ende: Wir koordinieren alle Beteiligten – Sie sprechen nur mit uns.
+Ein Ansprechpartner von Anfang bis Ende – Sie sprechen nur mit uns.
 
 Häufige Fragen
 
@@ -192,7 +192,7 @@ Das hängt von der Leistung ab. Bei Masar gelten Startpreise (netto): Schilder a
 
 **Welche Zahlungsmöglichkeiten bieten Sie an? +**
 
-Per Banküberweisung: 60 % Anzahlung bei Auftrag, 40 % nach Lieferung bzw. Montage innerhalb von 7 Tagen.
+Per Banküberweisung. Für Unternehmen: 60 % Anzahlung bei Auftrag, 40 % nach Lieferung bzw. Montage, zahlbar innerhalb von 7 Tagen nach der Schlussrechnung. Für Privatkunden gelten die im Angebot genannten Zahlungstermine; bei Werkverträgen gibt es keine automatische Vorauszahlung. Einzelheiten stehen in unseren AGB (§ 5).
 
 Ihr Projekt. Unser Antrieb.
 
@@ -629,6 +629,8 @@ Häufige Fragen
 #### Ihre Fragen – unsere Antworten
 
 Alles Wichtige zu Preisen, Lieferzeiten, Dateiformaten und unseren Leistungen auf einen Blick.
+
+Wer was ausführt: Wir sind eine Werbeagentur und kein Handwerksbetrieb: Wir beraten, gestalten, planen und koordinieren Ihr Projekt. Druck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin, die Montage übernehmen qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Anlagen und elektrische Anschlüsse führen in die Handwerksrolle eingetragene Fachbetriebe aus, Montagen mit Hubarbeitsbühne spezialisierte Partner. Ihr Ansprechpartner für das ganze Projekt bleiben wir. Mehr dazu
 
 Druckdatei fertig? Prüfen Sie sie vorher mit unserem kostenlosen Druckdaten-Check – Auflösung, Beschnitt, Schriften und Farben in Sekunden, ohne Upload.
 
@@ -5492,7 +5494,7 @@ Schilder und Leuchtreklame liefern wir in der Regel 3 Wochen nach Freigabe des E
 
 **Wie bezahle ich? +**
 
-Per Überweisung. Nach Auftragserteilung sind 60 % Anzahlung fällig, mit der Produktion beginnen wir nach deren Eingang. Die restlichen 40 % zahlen Sie nach Lieferung bzw. Montage, innerhalb von 7 Tagen nach der Schlussrechnung. Einzelheiten stehen in unseren AGB .
+Per Überweisung. Für Unternehmen: Nach Auftragserteilung sind 60 % Anzahlung fällig, mit der Produktion beginnen wir nach deren Eingang. Die restlichen 40 % zahlen Sie nach Lieferung bzw. Montage, innerhalb von 7 Tagen nach der Schlussrechnung. Für Privatkunden gelten die im Angebot genannten Zahlungstermine; bei Werkverträgen gibt es keine automatische Vorauszahlung. Einzelheiten stehen in unseren AGB (§ 5).
 
 **In welchen Sprachen beraten Sie? +**
 

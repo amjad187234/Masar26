@@ -17,7 +17,7 @@ Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Leistungen: Wer
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
-- Stand: 15.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
+- Stand: 16.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
 
 ## Einsatzgebiete – wo Masar Werbeagentur arbeitet
 
@@ -62,7 +62,7 @@ Alle Preise netto zzgl. 19 % MwSt. (für Privatkunden weist die Website zusätzl
 - Banner-Mindestpreis: 79 € / 89 €
 - Überall gleich: Logo-Design ab 490 €, Social-Media-Betreuung ab 490 €/Monat, LED-Neon für innen ab 249 €
 - Textildruck (nur Flex/Flock und DTF, Mindestbestellung 5 Stück, Preise je Stück): T-Shirt ab 15 €, Polo ab 22 €, Hoodie ab 35 €, Stofftasche ab 8 €, eigene Textilien ab 7 €/Motiv
-- Zahlung: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
+- Zahlung per Überweisung. Unternehmen: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage nach Schlussrechnung). Privatkunden: Zahlungstermine laut Angebot, bei Werkverträgen keine automatische Vorauszahlung (AGB § 5). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
 
 ## Werbetechnik
 

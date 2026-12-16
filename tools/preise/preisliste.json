@@ -274,7 +274,7 @@
                "quelle": "CLAUDE.md Textildruck: nur Flex/Flock und DTF, kein Stick, Mindestbestellung 5 Stück"}
   },
   "bedingungen": [
-    "Zahlung: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame."
+    "Zahlung per Überweisung. Unternehmen: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage nach Schlussrechnung). Privatkunden: Zahlungstermine laut Angebot, bei Werkverträgen keine automatische Vorauszahlung (AGB § 5). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame."
   ],
   "archiv": [
     {"id": "leuchtbuchstaben", "status": "archiviert", "netto": {"berlin": 199, "nrw": 229}, "gueltig_bis": "2026-11-06", "quelle": "tools/seo/preise_2026_11.py (ersetzt am 07.11.2026)"},

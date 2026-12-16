@@ -28,7 +28,7 @@ Alle Preise netto zzgl. 19 % MwSt.; in Klammern der Bruttopreis inkl. 19 % MwSt.
 - Social-Media-Betreuung: ab 490 € netto pro Monat (583,10 € brutto) (überall gleich) – https://masar-werbeagentur.de/digital.html
 - LED-Neon für innen: ab 249 € netto (296,31 € brutto) (überall gleich) – https://masar-werbeagentur.de/leuchtreklame-berlin.html
 - Textildruck (nur Flex/Flock und DTF, Mindestbestellung 5 Stück, Preise je Stück): T-Shirt ab 15 € netto (17,85 € brutto), Polo ab 22 € netto (26,18 € brutto), Hoodie ab 35 € netto (41,65 € brutto), Stofftasche ab 8 € netto (9,52 € brutto), eigene Textilien ab 7 € netto je Motiv (8,33 € brutto) – https://masar-werbeagentur.de/textildruck-berlin.html
-- Zahlung: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
+- Zahlung per Überweisung. Unternehmen: 60 % Anzahlung, 40 % nach Lieferung/Montage (7 Tage nach Schlussrechnung). Privatkunden: Zahlungstermine laut Angebot, bei Werkverträgen keine automatische Vorauszahlung (AGB § 5). Lieferzeit rund 3 Wochen nach Freigabe und Anzahlung nur bei Schildern/Leuchtreklame.
 
 ## Hinweise
 

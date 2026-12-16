@@ -50,6 +50,10 @@ TEXT = {
                  'Gestaltung, Druckdaten und die Steuerung des Projekts liegen bei uns. Die Folien entstehen in unserer Partnerwerkstatt in Berlin; '
                  'Beschriftung und Folierung – Teilbeschriftungen ebenso wie Vollfolierungen – führen spezialisierte Partnerbetriebe '
                  'aus unserem Netzwerk aus. Ihr Ansprechpartner für das ganze Projekt bleiben wir.'),
+    # Startseite: kurze Fassung – die ausführliche Zeile steht im Footer jeder Seite (Inhaber, 16.12.2026: Wiederholungen reduzieren)
+    'start': ('<strong>Ihr Ansprechpartner:</strong> Von der Idee bis zur Übergabe sprechen Sie mit uns. Gefertigt und montiert wird '
+              'von qualifizierten Partnerbetrieben, beleuchtete Anlagen und elektrische Anschlüsse von in die Handwerksrolle '
+              'eingetragenen Fachbetrieben.'),
     'allg': ('<strong>Wer was ausführt:</strong> Wir sind eine Werbeagentur und kein Handwerksbetrieb: Wir beraten, gestalten, planen '
              'und koordinieren Ihr Projekt. Druck, Plott, Schilder und Folien fertigt unsere Partnerwerkstatt in Berlin, die Montage '
              'übernehmen qualifizierte Partnerbetriebe. Bau und Montage beleuchteter Anlagen und elektrische Anschlüsse führen in die '
@@ -79,6 +83,8 @@ def art_fuer(rel):
         return 'messe'
     if n.startswith(('fahrzeugbeschriftung-', 'lkw-beschriftung-')):
         return 'fahrzeug'
+    if rel == 'index.html':
+        return 'start'
     if n.startswith(('schilder-', 'werbeagentur-', 'werbetechnik-')) or n in (
             'index.html', 'leistungen.html', 'kanzleischild-berlin.html', 'praxisbeschilderung-berlin.html'):
         return 'allg'
