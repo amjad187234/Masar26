@@ -84,9 +84,9 @@ gruppe('Erlaubte Werte (Einstieg, Herkunft laut Kunde)');
 t('Einstieg: Anzeige → Schlüssel, Unbekanntes → leer',
   [anf_einstieg_key('Schnell-Anfrage'), anf_einstieg_key('Großprojekt / mehrere Standorte'), anf_einstieg_key('messestand-3d'), anf_einstieg_key('<script>')],
   ['schnell', 'grossprojekt', 'messestand-3d', '']);
-t('Herkunft: nur die 8 erlaubten Antworten', [anf_quelle_kunde_key('google'), anf_quelle_kunde_key('Persönliche Empfehlung'), anf_quelle_kunde_key('TikTok'), anf_quelle_kunde_key('')],
-  ['google', 'empfehlung', '', '']);
-t('Herkunft: genau 8 Antworten', count(ANF_QUELLEN_KUNDE), 8);
+t('Herkunft: nur die 12 erlaubten Antworten', [anf_quelle_kunde_key('google'), anf_quelle_kunde_key('Persönliche Empfehlung'), anf_quelle_kunde_key('TikTok'), anf_quelle_kunde_key(''), anf_quelle_kunde_key('perplexity'), anf_quelle_kunde_key('copilot'), anf_quelle_kunde_key('claude'), anf_quelle_kunde_key('gemini')],
+  ['google', 'empfehlung', '', '', 'perplexity', 'copilot', 'claude', 'gemini']);
+t('Herkunft: genau 12 Antworten', count(ANF_QUELLEN_KUNDE), 12);
 
 // ── 2. Status-Schlüssel ─────────────────────────────────────────────────────────────────────────────
 gruppe('Persönlicher Status-Schlüssel');

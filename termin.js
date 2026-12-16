@@ -21,8 +21,8 @@
   var TAGE = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
   var MON = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'];
   var STEPS = ['Art', 'Sprache', 'Termin', 'Kontakt'];
-  var QUELLEN = [['google', 'Google'], ['chatgpt', 'ChatGPT'], ['ki_andere', 'Gemini / Perplexity / andere KI'], ['social', 'Instagram / Facebook'],
-    ['empfehlung', 'Persönliche Empfehlung'], ['bestandskunde', 'Bestandskunde'], ['sonstiges', 'Sonstiges'], ['keine_angabe', 'Keine Angabe']];
+  var QUELLEN = [['google', 'Google'], ['chatgpt', 'ChatGPT'], ['gemini', 'Google Gemini / KI-Übersicht'], ['perplexity', 'Perplexity'], ['copilot', 'Microsoft Copilot'], ['claude', 'Claude'], ['ki_andere', 'Andere KI'],
+    ['social', 'Instagram / Facebook'], ['empfehlung', 'Persönliche Empfehlung'], ['bestandskunde', 'Bestandskunde'], ['sonstiges', 'Sonstiges'], ['keine_angabe', 'Keine Angabe']];
 
   var css = ''
     + '.tm{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--border,#e0eaea);border-radius:16px;padding:1.6rem;box-shadow:0 10px 30px rgba(19,46,80,.07);text-align:left;scroll-margin-top:96px}'

@@ -21,6 +21,8 @@ from collections import defaultdict, Counter
 from urllib.parse import urlparse, unquote
 
 ROOT = os.environ.get('MASAR_ROOT', os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
+SPRACHEN = ('de', 'en', 'ar', 'tr')   # Seiten in anderen Sprachen: tools/folien/sprachen_pages.py
+BASIS_URL = 'https://masar-werbeagentur.de'
 SITE = 'https://masar-werbeagentur.de'
 IDENTITY = SITE + '/#identity'
 # 301-Weiterleitungen aus .htaccess (Ziele gelten als vorhanden)
@@ -188,9 +190,25 @@ def main():
         # hreflang
         hl = {l.get('hreflang'): l.get('href') for l in p.links if l.get('hreflang')}
         if hl:
-            if set(hl) - {'de', 'x-default', 'de-DE'}: B('H', 'hreflang', rel, f'unerwartete hreflang {sorted(hl)}')
-            for k, v in hl.items():
-                if can and v != can[0]: B('F', 'hreflang', rel, f'hreflang {k} → {v} ≠ canonical')
+            sprachen = set(hl) - {'x-default', 'de-DE'}
+            if sprachen - set(SPRACHEN): B('H', 'hreflang', rel, f'unerwartete hreflang {sorted(hl)}')
+            if sprachen <= {'de'}:
+                # einsprachige Seite: de und x-default zeigen auf die eigene URL
+                for k, v in hl.items():
+                    if can and v != can[0]: B('F', 'hreflang', rel, f'hreflang {k} → {v} ≠ canonical')
+            else:
+                # Sprachgruppe (Dezember 2026: Startseite + Landingpages en/ar/tr): eigener Eintrag = canonical,
+                # jede andere Fassung muss es geben und dieselbe Gruppe nennen (Rückverweis)
+                m_l = re.search(r'<html[^>]*\blang="([a-z]{2})', s)
+                eigen = m_l.group(1) if m_l else ''
+                if can and hl.get(eigen) != can[0]: B('F', 'hreflang', rel, f'hreflang {eigen} fehlt oder ≠ canonical')
+                for k, v in hl.items():
+                    if k in ('x-default', eigen): continue
+                    ziel = v.replace(BASIS_URL, '').lstrip('/') or 'index.html'
+                    zp = os.path.join(ROOT, ziel)
+                    if not os.path.exists(zp): B('F', 'hreflang', rel, f'hreflang {k} → {v}: Seite fehlt'); continue
+                    zs = open(zp, encoding='utf-8').read()
+                    if not can or f'hreflang="{eigen}" href="{can[0]}"' not in zs: B('F', 'hreflang', rel, f'hreflang {k} → {v}: kein Rückverweis')
             if 'x-default' not in hl: B('H', 'hreflang', rel, 'hreflang ohne x-default')
         # Open Graph
         og = meta(p, 'og:image', 'property')
@@ -276,7 +294,7 @@ def main():
             if not re.search(r'\b(defer|async)\b|type="module"', m): B('H', 'blockierend', rel, f'Skript im Kopf ohne defer/async: {m[:80]}')
         css = re.findall(r'<link\b[^>]*rel="stylesheet"[^>]*>', kopf)
         if len(css) > 3: B('H', 'blockierend', rel, f'{len(css)} Stylesheets im Kopf')
-        if not re.search(r'<html[^>]*\blang="de', s): B('F', 'html-lang', rel, '<html lang="de"> fehlt')
+        if not re.search(r'<html[^>]*\blang="(?:%s)' % '|'.join(SPRACHEN), s): B('F', 'html-lang', rel, '<html lang="…"> fehlt oder unbekannte Sprache')
         if 'name="viewport"' not in kopf: B('F', 'viewport', rel, 'meta viewport fehlt')
         # Bilder
         for n, (a, zeile) in enumerate(p.imgs):

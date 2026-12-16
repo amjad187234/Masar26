@@ -135,8 +135,8 @@ const ANF_WERKZEUGE = ['konfigurator', 'genehmigung', 'druckcheck', 'messestand-
 const ANF_KANAELE = ['website-formular' => 'Website-Formular', 'whatsapp' => 'WhatsApp (über die Website gespeichert)', 'rueckruf' => 'Rückruf-Wunsch', 'termin' => 'Terminbuchung'];
 /** „Wie sind Sie auf uns aufmerksam geworden?“ – genau diese Antworten (freiwillig). */
 const ANF_QUELLEN_KUNDE = [
-    'google' => 'Google', 'chatgpt' => 'ChatGPT', 'ki_andere' => 'Gemini / Perplexity / andere KI', 'social' => 'Instagram / Facebook',
-    'empfehlung' => 'Persönliche Empfehlung', 'bestandskunde' => 'Bestandskunde', 'sonstiges' => 'Sonstiges', 'keine_angabe' => 'Keine Angabe',
+    'google' => 'Google', 'chatgpt' => 'ChatGPT', 'gemini' => 'Google Gemini / KI-Übersicht', 'perplexity' => 'Perplexity', 'copilot' => 'Microsoft Copilot', 'claude' => 'Claude', 'ki_andere' => 'Andere KI',
+    'social' => 'Instagram / Facebook', 'empfehlung' => 'Persönliche Empfehlung', 'bestandskunde' => 'Bestandskunde', 'sonstiges' => 'Sonstiges', 'keine_angabe' => 'Keine Angabe',
 ];
 /** Status, die einen Auftrag bedeuten (werden nicht nach 6 Monaten gelöscht). */
 const ANF_STATUS_AUFTRAG = ['auftrag', 'erledigt'];

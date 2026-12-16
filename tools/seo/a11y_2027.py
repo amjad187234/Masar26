@@ -42,7 +42,7 @@ def css_block():
 
 # Skripte mit Änderungen für Barrierefreiheit (Dezember 2026, Schlüssel a11y_perf) → Mindestversion
 SKRIPTE = {
-    'app.js': 4, 'fertig.js': 4, 'cookie-consent.js': 5, 'assistent.js': 17, 'termin.js': 13, 'status.js': 9,
+    'app.js': 4, 'fertig.js': 4, 'cookie-consent.js': 5, 'assistent.js': 18, 'termin.js': 14, 'status.js': 9,
     'genehmigung.js': 4, 'ki-demo.js': 8, 'konfigurator.js': 4, 'druckcheck.js': 4, 'form-guard.js': 4,
     'fab-offset.js': 3,
 }

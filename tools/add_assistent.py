@@ -65,8 +65,8 @@ def inject(f, start, nrw, ort, dry=False):
     return 'ok' + (' (wrap)' if wrap else ' (direkt)')
 
 # ─── Freiwillige Frage „Wie sind Sie auf uns aufmerksam geworden?“ in klassischen Formularen ───
-QUELLEN = [('google', 'Google'), ('chatgpt', 'ChatGPT'), ('ki_andere', 'Gemini / Perplexity / andere KI'), ('social', 'Instagram / Facebook'),
-           ('empfehlung', 'Persönliche Empfehlung'), ('bestandskunde', 'Bestandskunde'), ('sonstiges', 'Sonstiges'), ('keine_angabe', 'Keine Angabe')]
+QUELLEN = [('google', 'Google'), ('chatgpt', 'ChatGPT'), ('gemini', 'Google Gemini / KI-Übersicht'), ('perplexity', 'Perplexity'), ('copilot', 'Microsoft Copilot'), ('claude', 'Claude'), ('ki_andere', 'Andere KI'),
+           ('social', 'Instagram / Facebook'), ('empfehlung', 'Persönliche Empfehlung'), ('bestandskunde', 'Bestandskunde'), ('sonstiges', 'Sonstiges'), ('keine_angabe', 'Keine Angabe')]
 OHNE_ORDNER = {'.git', '.claude', 'node_modules', '__pycache__', 'intern', 'tools', 'admin', 'data', 'uploads', 'destadsmuur'}
 FORM_RE = re.compile(r'<form\b[^>]*action="/kontakt\.php"[^>]*>.*?</form>', re.S)
 
@@ -79,7 +79,10 @@ def quelle_block(klasse, fid, einzug):
 
 def quelle_in_form(form, fid):
     if 'name="quelle_kunde"' in form:
-        return form
+        # vorhandene Auswahl auf die aktuelle Liste bringen (16.12.2026: KI-Plattformen einzeln)
+        opts = ''.join(f'<option value="{k}">{html.escape(t)}</option>' for k, t in QUELLEN)
+        return re.sub(r'(<select id="[^"]*" name="quelle_kunde"><option value="">Bitte wählen \(optional\)</option>).*?(</select>)',
+                      lambda m: m.group(1) + opts + m.group(2), form, count=1, flags=re.S)
     klasse = 'mk-fg' if 'class="mk-fg' in form else 'fg'
     m = re.search(r'\n([ \t]*)<p class="consent-note"', form) or re.search(r'\n([ \t]*)<button\b[^>]*type="submit"', form)
     if not m:

@@ -91,8 +91,8 @@
   var WANN = ['So schnell wie möglich', 'In den nächsten Wochen', 'Erst mal Preis-Info'];
   var MAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   // „Wie sind Sie auf uns aufmerksam geworden?“ – freiwillig, Schlüssel wie ANF_QUELLEN_KUNDE (inc/anfragen.php)
-  var QUELLEN = [['google', 'Google'], ['chatgpt', 'ChatGPT'], ['ki_andere', 'Gemini / Perplexity / andere KI'], ['social', 'Instagram / Facebook'],
-    ['empfehlung', 'Persönliche Empfehlung'], ['bestandskunde', 'Bestandskunde'], ['sonstiges', 'Sonstiges'], ['keine_angabe', 'Keine Angabe']];
+  var QUELLEN = [['google', 'Google'], ['chatgpt', 'ChatGPT'], ['gemini', 'Google Gemini / KI-Übersicht'], ['perplexity', 'Perplexity'], ['copilot', 'Microsoft Copilot'], ['claude', 'Claude'], ['ki_andere', 'Andere KI'],
+    ['social', 'Instagram / Facebook'], ['empfehlung', 'Persönliche Empfehlung'], ['bestandskunde', 'Bestandskunde'], ['sonstiges', 'Sonstiges'], ['keine_angabe', 'Keine Angabe']];
   var TEL_ZEICHEN = /^[0-9+()\/. -]+$/;   // wie telefon_ok() in kontakt.php
 
   // Einstiege: [Schlüssel, Name, Erklärung, Symbol (Lucide)]

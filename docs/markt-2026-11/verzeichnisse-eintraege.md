@@ -53,7 +53,53 @@ Masar Werbeagentur, Berlin-Wedding: tabela, ışıklı reklam, vitrin ve araç y
 
 Vor dem Einfügen die Länge je Verzeichnis prüfen. Keine Garantien, keine Bewertungsversprechen, keine Partnernamen.
 
-## Reihenfolge (wichtigste zuerst)
+## Prioritätenliste mit direkten Links (Stand 16.12.2026)
+
+So vorgehen: zuerst im Verzeichnis nach „Masar Werbeagentur“ suchen. Gibt es schon einen Eintrag, diesen **übernehmen** und
+korrigieren – keinen zweiten anlegen. Immer nur den **kostenlosen Grundeintrag** wählen; Test- oder Startpakete, die sich
+automatisch in ein Abo verwandeln, nicht buchen. Am Telefon keine Verträge bestätigen und keine Bankdaten nennen.
+Spalte „Link“: „geprüft“ = Adresse am 16.12.2026 in der Suche als Eintragsseite des Anbieters gefunden; „Startseite“ = dort
+„Firma eintragen“ wählen (genaue Unterseite nicht geprüft). Kosten beim Anlegen selbst prüfen – Anbieter ändern ihre Pakete.
+
+### Stufe 1 – diese Woche (Karten und Suchmaschinen)
+
+| # | Eintrag | Link | Hinweis |
+|---|---|---|---|
+| 1 | Google Unternehmensprofil (vorhanden) | https://business.google.com/ | Leistungen, Fotos, Sprachen (Deutsch, Englisch, Arabisch, Türkisch) pflegen |
+| 2 | Bing Places for Business | https://www.bingplaces.com/ | „Import from Google Business Profile“ wählen – übernimmt die Daten |
+| 3 | Apple Business Connect | https://businessconnect.apple.com/ | mit Apple-Konto anmelden, Standort bestätigen |
+| 4 | Das Örtliche + Gelbe Seiten + Das Telefonbuch | https://www.dasoertliche.de/eintragsservice/ (geprüft) | ein kostenloses Firmenprofil für alle drei; nur der Inhaber darf eintragen |
+| 5 | Gelbe Seiten (falls einzeln nötig) | https://www.gelbeseiten.de/eintragsservice (geprüft) | **nur Grundeintrag**. Der „Starteintrag“ ist 3 Monate kostenlos und wird danach laut Anbieter zum Jahresabo (29,90 € je Monat) – nicht wählen |
+
+### Stufe 2 – in den nächsten zwei Wochen (Verzeichnisse und Bewertungen)
+
+| # | Eintrag | Link | Hinweis |
+|---|---|---|---|
+| 6 | KennstDuEinen | https://www.kennstdueinen.de/serviceProvider/registerForm (geprüft) | in unserer Messung die häufigste Quelle für lokale Anbieter |
+| 7 | golocal | https://golocal.de/unternehmen (geprüft) | vorhandenen Eintrag übernehmen oder neu anlegen |
+| 8 | 11880.com | https://www.11880.com/ (Startseite) | „Firma eintragen“; Schreibweise genau prüfen, kein Paket buchen |
+| 9 | Cylex | https://www.cylex.de/ (Startseite) | „Firma eintragen“; nur Basiseintrag |
+| 10 | Yelp für Unternehmen | https://biz.yelp.de/ | wird von Apple Karten mit ausgewertet; keine Anzeigen buchen |
+| 11 | meinestadt.de | https://www.meinestadt.de/ (Startseite) | Branchenbuch Berlin; kostenloser Eintrag nicht bestätigt – beim Anlegen prüfen |
+| 12 | ProvenExpert (kostenloses Profil) | https://www.provenexpert.com/de-de/ | Bewertungsprofil; nur echte Kunden, ohne Gegenleistung |
+| 13 | Trustpilot (kostenloses Profil) | https://de.business.trustpilot.com/ | Bewertungsprofil |
+
+### Stufe 3 – danach (B2B, Nachbarschaft, englische Agenturlisten)
+
+| # | Eintrag | Link | Hinweis |
+|---|---|---|---|
+| 14 | LinkedIn-Unternehmensseite | https://www.linkedin.com/company/setup/new/ | Name, Adresse, Website wie oben |
+| 15 | Facebook-Seite / Instagram | https://www.facebook.com/pages/create | vorhandene Profile: Adresse, Telefon und Website-Link angleichen |
+| 16 | wlw – Wer liefert was | https://www.wlw.de/ (Startseite) | B2B; ob das Basisprofil kostenlos ist, war in der Suche nicht zu bestätigen – vor dem Anlegen prüfen |
+| 17 | nebenan.de (Gewerbe) | https://nebenan.de/ (Startseite) | Kosten für Gewerbeprofile nicht bestätigt – erst prüfen, sonst auslassen |
+| 18 | Clutch | https://clutch.co/get-listed (geprüft) | kostenloses Profil laut Hilfeseite; Text auf Englisch (Kurztext oben) |
+| 19 | DesignRush | https://www.designrush.com/benefits (geprüft) | Formular „Get listed“; kostenloser Grundeintrag nur aus Drittquellen bekannt |
+| 20 | Sortlist | https://sortlist.com/apply (geprüft) | Seite bewirbt vor allem das Bezahlpaket (ab 129 € je Monat) – nur anlegen, wenn ein kostenloses Profil angeboten wird |
+
+Nach jedem neuen Profil: Adresse des Profils notieren und melden – sie wird in `sameAs` der Startseite eingetragen
+(`tools/seo/entitaet.py`). Erledigtes unten in der Tabelle abhaken.
+
+## Reihenfolge – Begründung und Abhakliste
 
 | # | Eintrag | Warum | Erledigt |
 |---|---|---|---|

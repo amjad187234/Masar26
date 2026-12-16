@@ -30,7 +30,8 @@ const SEK_STATUS_AR = ['neu' => 'جديد', 'kontakt' => 'تواصلنا', 'ange
 const SEK_EINSTIEG_AR = ['schnell' => 'طلب سريع', 'produkt' => 'تجهيز منتج', 'grossprojekt' => 'مشروع كبير', 'konfigurator' => 'الكونفيغوريتر',
                          'genehmigung' => 'فحص الترخيص', 'druckcheck' => 'فحص ملفات الطباعة', 'messestand-3d' => 'ستاند المعرض 3D',
                          'termin' => 'حجز موعد', 'formular' => 'الفورم العادي', '' => 'غير معروف (قديم)'];
-const SEK_QUELLE_AR = ['google' => 'Google', 'chatgpt' => 'ChatGPT', 'ki_andere' => 'Gemini/Perplexity/ذكاء اصطناعي تاني', 'social' => 'إنستغرام/فيسبوك',
+const SEK_QUELLE_AR = ['google' => 'Google', 'chatgpt' => 'ChatGPT', 'gemini' => 'Google Gemini', 'perplexity' => 'Perplexity', 'copilot' => 'Copilot', 'claude' => 'Claude',
+                       'ki_andere' => 'ذكاء اصطناعي تاني', 'social' => 'إنستغرام/فيسبوك',
                        'empfehlung' => 'توصية شخصية', 'bestandskunde' => 'زبون قديم', 'sonstiges' => 'غير شي', 'keine_angabe' => 'ما بدو يقول', '' => 'ما جاوب'];
 const SEK_REGION_AR = ['Berlin' => 'برلين', 'Brandenburg' => 'براندنبورغ', 'NRW' => 'NRW', 'Hamburg' => 'هامبورغ', 'Sonstige' => 'غير منطقة'];
 
