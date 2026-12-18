@@ -136,3 +136,12 @@
 | textilwirtschaft.de, fashionunited.de (Websuche) | In der Hamburger Innenstadt eröffnen 2025/2026 laufend neue Modegeschäfte, und weitere sind angekündigt. Konkrete Eröffnungen im Januar 2027 waren nicht zu finden. | Die Seite zur Store-Eröffnung bleibt das passende Angebot. Keine neue Seite. |
 | Websuche „Opening Soon entfernen, Logo bleibt“ | Händlerseiten erklären nur das Ablösen ganzer Folien. Dass Teile stehen bleiben können, beantwortet keine der gefundenen Seiten. | Siehe FAQ oben. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 18.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigener Einsatz dieser Woche (ohne Namen) | Eine Marke lieferte die Folie für ihre Filiale selbst. Am Montagetag passte sie nicht zur Montageseite: Für die Montage von innen hätte das Motiv gespiegelt geschnitten sein müssen. Folge waren eine Neubestellung und ein zweiter Termin. Die Seite zur Store-Eröffnung sagte nichts zu selbst gelieferter Folie. | `schaufensterfolie-store-eroeffnung.html` (Generator `tools/folien/store_eroeffnung_page.py`): neue FAQ „Unsere Zentrale liefert die Folie selbst – was müssen wir beachten?“ (Montageseite angeben, innen gespiegelt, Foto oder Datei vorab zur Prüfung; ohne Preis). |
+| myfolie.com, saxoprint.de (Websuche) | Händler erklären, dass Folie für die Innenverklebung gespiegelt produziert wird. Den Fall „Marke liefert, Monteur prüft vorab“ beantwortet keine der gefundenen Seiten. | Siehe FAQ oben. |
+| Websuche Glasversicherung und Folie | Ob eine Folie auf der Scheibe bei Glasbruch mitversichert ist, hängt vom Vertrag ab; eine allgemeine Aussage war nicht zu finden. | **Nur Vorschlag, nicht umgesetzt:** FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` – berührt Versicherungsfragen, deshalb erst nach Entscheidung des Inhabers. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

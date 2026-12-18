@@ -17,7 +17,7 @@ Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Leistungen: Wer
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
-- Stand: 16.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
+- Stand: 18.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
 
 ## Einsatzgebiete – wo Masar Werbeagentur arbeitet
 
@@ -2291,6 +2291,10 @@ Ja. Für befristete Einsätze verwenden wir Folien, die sich in der Regel ohne K
 **Können Teile der Beschriftung nach der Eröffnung bleiben?**
 
 Ja. Nach der Eröffnung nehmen wir nur ab, was weg soll – etwa „Opening Soon“ – und lassen zum Beispiel Logo oder Website-Adresse auf dem Glas. Sagen Sie uns vor dem Termin, welche Teile bleiben sollen. Überlegen Sie es sich später anders, lassen sich auch diese Teile wieder ablösen; das Entfernen übernehmen wir auf Wunsch.
+
+**Unsere Zentrale liefert die Folie selbst – was müssen wir beachten?**
+
+Entscheidend ist, auf welcher Seite der Scheibe geklebt wird. Für die Montage von innen muss das Motiv gespiegelt geschnitten sein, damit es von außen richtig zu lesen ist; für die Montage von außen bleibt es seitenrichtig. Geben Sie Ihrem Lieferanten die Montageseite bei der Bestellung mit an. Schicken Sie uns vor dem Termin ein Foto der gelieferten Folie oder die Datei – wir prüfen das vorab, damit am Montagetag nichts neu bestellt werden muss.
 
 **Können Sie die alte Beschriftung des Vormieters entfernen?**
 

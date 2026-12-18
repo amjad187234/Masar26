@@ -103,3 +103,11 @@
   - Ramadan-2027-Saisonseite (braucht Freigabe)
   - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
   - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
+
+## 18.12.2026 (Marketing-Runde)
+- `schaufensterfolie-store-eroeffnung.html` (über `tools/folien/store_eroeffnung_page.py`): neue FAQ „Unsere Zentrale liefert die Folie selbst – was müssen wir beachten?“ (sichtbar und im FAQPage-JSON-LD). Inhalt: Montageseite beim Lieferanten angeben, für innen gespiegelt, Foto oder Datei vorab zur Prüfung. Ohne Preis.
+- Vorschlag (nicht umgesetzt): FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` – Inhaber entscheidet.
+- Weiter offen:
+  - Ramadan-2027-Saisonseite (braucht Freigabe)
+  - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
+  - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
