@@ -145,3 +145,11 @@
 | myfolie.com, saxoprint.de (Websuche) | Händler erklären, dass Folie für die Innenverklebung gespiegelt produziert wird. Den Fall „Marke liefert, Monteur prüft vorab“ beantwortet keine der gefundenen Seiten. | Siehe FAQ oben. |
 | Websuche Glasversicherung und Folie | Ob eine Folie auf der Scheibe bei Glasbruch mitversichert ist, hängt vom Vertrag ab; eine allgemeine Aussage war nicht zu finden. | **Nur Vorschlag, nicht umgesetzt:** FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` – berührt Versicherungsfragen, deshalb erst nach Entscheidung des Inhabers. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 19.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigener Auftrag dieser Woche (ohne Namen) | Eine Fahrzeugbeschriftung auf dem Hof des Kunden steht im Dezember an. Der Termin hängt vom Wetter ab (trocken, kein Frost), und Fotos des Fahrzeugs von allen vier Seiten helfen bei der Vorbereitung. Die Berliner Fahrzeugseite sagte nichts zur Montage im Winter. | `fahrzeugbeschriftung-berlin.html`: neue FAQ „Kann ein Fahrzeug auch im Winter beschriftet werden?“ (trocken und frostfrei, Termin kurzfristig nach Wetter, Halle macht unabhängiger, Fotos vorab; ohne Preis und ohne Temperaturangabe). |
+| Kalender | Jahreswechsel: Betriebe melden zum Januar neue Fahrzeuge an. Die FAQ „Wir bekommen ein neues Fahrzeug – können Sie die Beschriftung schon vorbereiten?“ steht bereits auf der Seite. | Keine weitere Änderung. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

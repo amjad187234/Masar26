@@ -111,3 +111,11 @@
   - Ramadan-2027-Saisonseite (braucht Freigabe)
   - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
   - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
+
+## 19.12.2026 (Marketing-Runde)
+- `fahrzeugbeschriftung-berlin.html`: neue FAQ „Kann ein Fahrzeug auch im Winter beschriftet werden?“ (sichtbar und im FAQPage-JSON-LD, nach der Standzeit-FAQ). Inhalt: trocken und frostfrei, Termin draußen kurzfristig nach Wetter, Halle macht unabhängiger, Fotos von allen vier Seiten vorab. Ohne Preis, ohne Temperaturangabe.
+- Weiter offen:
+  - FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` (Inhaber entscheidet)
+  - Ramadan-2027-Saisonseite (braucht Freigabe)
+  - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
+  - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)

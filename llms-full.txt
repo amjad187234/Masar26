@@ -17,7 +17,7 @@ Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Leistungen: Wer
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
-- Stand: 18.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
+- Stand: 19.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
 
 ## Einsatzgebiete – wo Masar Werbeagentur arbeitet
 
@@ -2551,6 +2551,10 @@ Textilwäsche ja, ältere Bürstenanlagen besser nicht – sie greifen an den Fo
 **Wie lange steht mein Fahrzeug während der Beschriftung still?**
 
 Eine Teilbeschriftung ist deutlich schneller erledigt als eine Vollverklebung, bei der jedes Bauteil einzeln bezogen wird. Die konkrete Standzeit für Ihr Fahrzeug nennen wir Ihnen verbindlich mit dem Angebot. Bei Flotten stimmen wir die Reihenfolge so ab, dass Ihr Betrieb weiterläuft.
+
+**Kann ein Fahrzeug auch im Winter beschriftet werden?**
+
+Ja. Wichtig ist, dass die Fläche trocken und frostfrei ist, denn auf nassem oder vereistem Lack haftet die Folie nicht richtig. Montieren wir draußen auf Ihrem Hof, legen wir den Tag deshalb kurzfristig nach dem Wetter fest: kein Regen, kein Frost. Steht eine Halle oder Garage zur Verfügung, sind wir vom Wetter unabhängiger. Hilfreich sind vorab Fotos des Fahrzeugs von allen vier Seiten, dann prüfen wir Sicken, Griffe und Leisten schon vor dem Termin.
 
 **Lohnt sich Vollverklebung oder reicht eine Teilbeschriftung?**
 
