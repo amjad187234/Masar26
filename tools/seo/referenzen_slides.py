@@ -57,7 +57,14 @@ KATEGORIEN = [
         ('schaufensterbeschriftung-pflegedienst-berlin-01', 'Galileo, ambulanter Pflegedienst in Berlin: Logo und Firmenname am Fenster, Öffnungszeiten an der Tür', 'Weiße Fensterbeschriftung von Galileo, einem ambulanten Pflegedienst, in Berlin mit Logo, Firmenname und Öffnungszeiten an der Tür'),
         ('schaufensterbeschriftung-berlin-01', 'Kioskfront, vollflächig bedruckt', 'Vollflächig bedruckte Front eines Imbiss-Kiosks in Berlin'),
     ]),
-    ('fahrzeuge', 'Fahrzeuge', 'Teilbeschriftung bis Vollfolierung – vom Transporter bis zum Imbisswagen.', [
+    ('fahrzeuge', 'Fahrzeuge', 'Teilbeschriftung bis Vollfolierung – vom Kleinwagen über den Transporter bis zum Imbisswagen.', [
+        ('fahrzeugfolierung-pflegedienst-berlin-01', 'Spandovia Pflege, Berlin: Teilfolierung in mattem Blau und weiße Beschriftung mit Logo, Telefonnummer und Website', 'Roter Kleinwagen des ambulanten Pflegedienstes Spandovia Pflege: Heck, Dach und hintere Seite matt blau foliert, auf den Türen weißes Logo, Telefonnummer und Website'),
+        ('fahrzeugfolierung-pflegedienst-berlin-02', 'Spandovia Pflege: Heck in mattem Blau mit Logo und Telefonnummer', 'Heckansicht des Kleinwagens: matt blau foliert, links das weiße Logo von Spandovia Pflege, rechts die Telefonnummer; Kennzeichen unkenntlich gemacht'),
+        ('fahrzeugfolierung-pflegedienst-berlin-03', 'Spandovia Pflege: die Beifahrerseite, fertig beschriftet', 'Rechte Fahrzeugseite: vorn rot, hinten matt blau foliert, auf den Türen Logo, Telefonnummer und Website in Weiß'),
+        ('fahrzeugfolierung-pflegedienst-berlin-04', 'Die Beschriftung am Heck wird aufgezogen', 'Monteur zieht mit dem Rakel die Beschriftung auf das matt blau folierte Heck des Kleinwagens'),
+        ('fahrzeugfolierung-pflegedienst-berlin-05', 'Sauberer Übergang von Rot zu mattem Blau an Tür und Dach', 'Nahaufnahme der hinteren Tür: geschwungene Kante zwischen rotem Lack und matt blauer Folie, darunter Telefonnummer und Website in Weiß'),
+        ('fahrzeugfolierung-pflegedienst-berlin-06', 'Die blaue Folie wird auf die Seite aufgezogen', 'Matt blaue Folie liegt lose auf der hinteren Fahrzeugseite und wird Stück für Stück angelegt'),
+        ('fahrzeugfolierung-pflegedienst-berlin-07', 'Beschriftung mit Übertragungsfolie auf den Türen', 'Weiße Schriftzüge mit Übertragungsfolie auf Fahrer- und hinterer Tür des roten Kleinwagens, vor dem Abziehen'),
         ('fahrzeugbeschriftung-berlin-04', 'Transporter eines Bauunternehmens, fertig beschriftet', 'Komplett beschrifteter Transporter eines Bauunternehmens in Berlin'),
         ('fahrzeugbeschriftung-berlin-03', 'Seitenbeschriftung mit Leistungsübersicht', 'Fertige Fahrzeugbeschriftung mit Logo, Leistungsliste und Kontaktdaten auf einem Transporter'),
         ('fahrzeugbeschriftung-berlin-01', 'Folie wird auf die Schiebetür aufgezogen', 'Beschriftungsfolie wird auf die Schiebetür eines Transporters aufgezogen'),
