@@ -266,33 +266,13 @@ FAHRZEUGE = [
     ('fahrzeugbeschriftung-berlin-01', 'Beschriftungsfolie wird auf die Schiebetür eines Transporters aufgezogen', '50% 50%'),
     ('fahrzeugbeschriftung-berlin-02', 'Applikationsfolie wird von der frisch verklebten Fahrzeugbeschriftung abgezogen', '50% 50%'),
 ]
-INFO_FZ = {
-    'fahrzeugfolierung-pflegedienst-berlin-01': ('Spandovia Pflege', 'Teilfolierung & Beschriftung'),
-    'fahrzeugfolierung-pflegedienst-berlin-02': ('Spandovia Pflege', 'Heck'),
-    'fahrzeugfolierung-pflegedienst-berlin-03': ('Spandovia Pflege', 'Seitenbeschriftung'),
-    'fahrzeugfolierung-pflegedienst-berlin-05': ('Spandovia Pflege', 'Sauberer Übergang'),
-    'fahrzeugbeschriftung-berlin-04': ('Transporter eines Bauunternehmens', 'Fahrzeugbeschriftung'),
-    'fahrzeugbeschriftung-berlin-03': ('Transporter eines Bauunternehmens', 'Seitenbeschriftung'),
-    'fahrzeugfolierung-berlin-01': ('Imbisswagen', 'Vollfolierung'),
-    'fahrzeugfolierung-berlin-03': ('Imbisswagen', 'Rückwand mit Logo'),
-    'fahrzeugfolierung-berlin-02': ('Imbisswagen', 'Folierte Speisekarte'),
-    'fahrzeugfolierung-pflegedienst-berlin-06': ('Spandovia Pflege', 'Bei der Arbeit · Folie anlegen'),
-    'fahrzeugfolierung-pflegedienst-berlin-04': ('Spandovia Pflege', 'Bei der Arbeit · Beschriftung aufziehen'),
-    'fahrzeugfolierung-pflegedienst-berlin-07': ('Spandovia Pflege', 'Bei der Arbeit · Übertragungsfolie'),
-    'fahrzeugbeschriftung-berlin-01': ('Transporter', 'Bei der Arbeit · Folie aufziehen'),
-    'fahrzeugbeschriftung-berlin-02': ('Transporter', 'Bei der Arbeit · Folie abziehen'),
-}
 
 
 def einsetzen_fahrzeuge(s):
     """Fahrzeug-Slideshow zwischen den Markern slideshow-fahrzeuge erneuern (nur wenn die Seite die Marker hat)."""
     if AF not in s: return s
-    vorher = dict(INFO); INFO.update(INFO_FZ)
-    try:
-        blk = bauen(FAHRZEUGE, breit=True)
-    finally:
-        INFO.clear(); INFO.update(vorher)
-    blk = blk.replace(AH, AF).replace(ZH, ZF).replace('aria-label="Ausgewählte Projekte von Masar"', 'aria-label="Fahrzeugprojekte von Masar"')
+    blk = bauen(FAHRZEUGE, breit=False)
+    blk = blk.replace(A, AF).replace(Z, ZF).replace('aria-label="Ausgewählte Projekte von Masar"', 'aria-label="Fahrzeugprojekte von Masar"')
     s = re.sub(re.escape(AF) + r'.*?' + re.escape(ZF), lambda m: blk, s, count=1, flags=re.S)
     if 'id="rs-css"' in s: s = re.sub(r'<style id="rs-css">.*?</style>', lambda m: CSS, s, count=1, flags=re.S)
     else: s = s.replace('</head>', CSS + '\n</head>', 1)

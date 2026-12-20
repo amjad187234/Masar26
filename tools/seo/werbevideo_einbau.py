@@ -10,7 +10,6 @@ V = '2'   # nach neu gerenderten Videos erhöhen (Videos werden 6 Monate im Brow
 SEITEN = {
     'leuchtreklame-berlin.html': ('werbung-leuchtreklame-berlin', 'Leuchtreklame aus unseren Projekten', 'Fassadenanlagen, Leuchtausleger und Leuchtbuchstaben – geplant von uns, gebaut von eingetragenen Partnerbetrieben.', 'Video: Leuchtreklame-Projekte von Masar in Berlin'),
     'schaufensterbeschriftung-berlin.html': ('werbung-schaufenster-berlin', 'Schaufenster aus unseren Projekten', 'Beschriftung, Milchglas und bedruckte Folie – für Praxen, Fahrschulen, Pflegedienste und Läden.', 'Video: Schaufenster-Projekte von Masar in Berlin'),
-    'fahrzeugbeschriftung-berlin.html': ('werbung-fahrzeugbeschriftung-berlin', 'Fahrzeuge aus unseren Projekten', 'Vom Transporter mit Leistungsübersicht bis zur Vollfolierung eines Imbisswagens.', 'Video: Fahrzeugbeschriftungen von Masar in Berlin'),
 }
 SKRIPT = ('<script>(function(){var vs=document.querySelectorAll(".mv-v");if(!vs.length)return;'
           'var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;'
