@@ -248,6 +248,60 @@ def einsetzen_home(s, slides=None):
     return s
 
 
+# --- Slideshow nur mit Fahrzeugbildern (fahrzeugbeschriftung-berlin.html, Marker slideshow-fahrzeuge) ---
+AF, ZF = '<!-- slideshow-fahrzeuge:start -->', '<!-- slideshow-fahrzeuge:ende -->'
+FAHRZEUGE = [
+    ('fahrzeugfolierung-pflegedienst-berlin-01', 'Roter Kleinwagen von Spandovia Pflege mit matt blau foliertem Heck und weißer Beschriftung: Logo, Telefonnummer und Website', '50% 50%'),
+    ('fahrzeugfolierung-pflegedienst-berlin-02', 'Heck des Kleinwagens in mattem Blau mit weißem Logo von Spandovia Pflege und Telefonnummer, Kennzeichen unkenntlich gemacht', '50% 50%'),
+    ('fahrzeugfolierung-pflegedienst-berlin-03', 'Rechte Fahrzeugseite: vorn rot, hinten matt blau foliert, Logo, Telefonnummer und Website in Weiß auf den Türen', '50% 50%'),
+    ('fahrzeugfolierung-pflegedienst-berlin-05', 'Geschwungener Übergang von rotem Lack zu matt blauer Folie an Tür und Dach, darunter Telefonnummer und Website in Weiß', '50% 50%'),
+    ('fahrzeugbeschriftung-berlin-04', 'Weißer Transporter mit schwarzer Beschriftung: Firmenlogo, Leistungsliste und Kontaktdaten auf der Seitenwand', '50% 50%'),
+    ('fahrzeugbeschriftung-berlin-03', 'Fertige Fahrzeugbeschriftung mit Leistungsübersicht an der Seitenwand', '50% 50%'),
+    ('fahrzeugfolierung-berlin-01', 'Vollflächig folierter Imbisswagen für italienische Küche', '50% 50%'),
+    ('fahrzeugfolierung-berlin-03', 'Folierte Rückwand eines Imbisswagens mit Logo und Illustration', '50% 50%'),
+    ('fahrzeugfolierung-berlin-02', 'Auf die Klappe eines Imbisswagens folierte Speisekarte', '50% 50%'),
+    ('fahrzeugfolierung-pflegedienst-berlin-06', 'Matt blaue Folie wird auf die hintere Fahrzeugseite aufgezogen', '50% 50%'),
+    ('fahrzeugfolierung-pflegedienst-berlin-04', 'Monteur zieht mit dem Rakel die Beschriftung auf das matt blau folierte Heck', '50% 50%'),
+    ('fahrzeugfolierung-pflegedienst-berlin-07', 'Weiße Schriftzüge mit Übertragungsfolie auf den Türen des roten Kleinwagens, vor dem Abziehen', '50% 50%'),
+    ('fahrzeugbeschriftung-berlin-01', 'Beschriftungsfolie wird auf die Schiebetür eines Transporters aufgezogen', '50% 50%'),
+    ('fahrzeugbeschriftung-berlin-02', 'Applikationsfolie wird von der frisch verklebten Fahrzeugbeschriftung abgezogen', '50% 50%'),
+]
+INFO_FZ = {
+    'fahrzeugfolierung-pflegedienst-berlin-01': ('Spandovia Pflege', 'Teilfolierung & Beschriftung'),
+    'fahrzeugfolierung-pflegedienst-berlin-02': ('Spandovia Pflege', 'Heck'),
+    'fahrzeugfolierung-pflegedienst-berlin-03': ('Spandovia Pflege', 'Seitenbeschriftung'),
+    'fahrzeugfolierung-pflegedienst-berlin-05': ('Spandovia Pflege', 'Sauberer Übergang'),
+    'fahrzeugbeschriftung-berlin-04': ('Transporter eines Bauunternehmens', 'Fahrzeugbeschriftung'),
+    'fahrzeugbeschriftung-berlin-03': ('Transporter eines Bauunternehmens', 'Seitenbeschriftung'),
+    'fahrzeugfolierung-berlin-01': ('Imbisswagen', 'Vollfolierung'),
+    'fahrzeugfolierung-berlin-03': ('Imbisswagen', 'Rückwand mit Logo'),
+    'fahrzeugfolierung-berlin-02': ('Imbisswagen', 'Folierte Speisekarte'),
+    'fahrzeugfolierung-pflegedienst-berlin-06': ('Spandovia Pflege', 'Bei der Arbeit · Folie anlegen'),
+    'fahrzeugfolierung-pflegedienst-berlin-04': ('Spandovia Pflege', 'Bei der Arbeit · Beschriftung aufziehen'),
+    'fahrzeugfolierung-pflegedienst-berlin-07': ('Spandovia Pflege', 'Bei der Arbeit · Übertragungsfolie'),
+    'fahrzeugbeschriftung-berlin-01': ('Transporter', 'Bei der Arbeit · Folie aufziehen'),
+    'fahrzeugbeschriftung-berlin-02': ('Transporter', 'Bei der Arbeit · Folie abziehen'),
+}
+
+
+def einsetzen_fahrzeuge(s):
+    """Fahrzeug-Slideshow zwischen den Markern slideshow-fahrzeuge erneuern (nur wenn die Seite die Marker hat)."""
+    if AF not in s: return s
+    vorher = dict(INFO); INFO.update(INFO_FZ)
+    try:
+        blk = bauen(FAHRZEUGE, breit=True)
+    finally:
+        INFO.clear(); INFO.update(vorher)
+    blk = blk.replace(AH, AF).replace(ZH, ZF).replace('aria-label="Ausgewählte Projekte von Masar"', 'aria-label="Fahrzeugprojekte von Masar"')
+    s = re.sub(re.escape(AF) + r'.*?' + re.escape(ZF), lambda m: blk, s, count=1, flags=re.S)
+    if 'id="rs-css"' in s: s = re.sub(r'<style id="rs-css">.*?</style>', lambda m: CSS, s, count=1, flags=re.S)
+    else: s = s.replace('</head>', CSS + '\n</head>', 1)
+    if '/referenz-slideshow.js' not in s:
+        s = s.replace('<script src="/fab-offset.js', '<script src="/referenz-slideshow.js?v=6" defer></script>\n<script src="/fab-offset.js', 1)
+    s = re.sub(r'/referenz-slideshow\.js\?v=\d+', '/referenz-slideshow.js?v=6', s)
+    return s
+
+
 def main():
     p = os.path.join(ROOT, SEITE)
     s = open(p, encoding='utf-8').read()
@@ -257,6 +311,10 @@ def main():
     if os.path.exists(ph):
         t = open(ph, encoding='utf-8').read(); t2 = einsetzen_home(t)
         if t2 != t: open(ph, 'w', encoding='utf-8').write(t2)
+    pf = os.path.join(ROOT, 'fahrzeugbeschriftung-berlin.html')
+    if os.path.exists(pf):
+        f = open(pf, encoding='utf-8').read(); f2 = einsetzen_fahrzeuge(f)
+        if f2 != f: open(pf, 'w', encoding='utf-8').write(f2)
     print('Referenz-Slideshow:', len(OEFFENTLICH), 'Bilder', '(geändert)' if neu != s else '(unverändert)')
 
 
