@@ -13,7 +13,7 @@ A, Z = '<!-- slides:start -->', '<!-- slides:ende -->'
 
 # (Datei ohne .webp, Bildunterschrift, Alt-Text)
 KATEGORIEN = [
-    ('leuchtreklame', 'Leuchtreklame', 'Leuchtkästen, Leuchtbuchstaben und Ausleger – geplant, gestaltet und mit eingetragenen Partnerbetrieben umgesetzt.', [
+    ('leuchtreklame', 'Leuchtreklame', 'Leuchtkästen, Leuchtbuchstaben und Ausleger – geplant, gestaltet und fertig montiert.', [
         ('leuchtreklame-berlin-08', 'Sacher Barbershop, Berlin: Fassadenanlage am Eröffnungstag', 'Fassadenbeschriftung des Sacher Barbershops in Berlin am Eröffnungstag'),
         ('leuchtkasten-speisekarte-burgereat-01', 'Burger Eat: Leuchtkasten mit Speisekarte – von uns gestaltet und umgesetzt', 'Hochformatiger Leuchtkasten mit beleuchteter Speisekarte „Unsere Burger“ von Burger Eat, bei Dunkelheit eingeschaltet'),
         ('leuchtkasten-speisekarte-burgereat-02', 'Burger Eat: Leuchtkasten aus der Nähe, gut lesbar auch bei Dunkelheit', 'Nahaufnahme eines Leuchtkastens mit der Speisekarte „Unsere Burger – Rind & Chicken“ von Burger Eat'),
@@ -66,14 +66,14 @@ KATEGORIEN = [
         ('fahrzeugfolierung-berlin-02', 'Menütafel direkt auf die Klappe foliert', 'Auf den Imbisswagen folierte Speisekarte mit Preisen'),
         ('fahrzeugfolierung-berlin-03', 'Logo und Illustration auf der Rückseite', 'Folierte Rückwand eines Imbisswagens mit Logo und Illustration'),
     ]),
-    ('druck', 'Druck & Gastro-Werbung', 'Menütafeln, Kundenstopper, Blenden, Plakate und Fotowände – gedruckt in unserer Partnerwerkstatt.', [
+    ('druck', 'Druck & Gastro-Werbung', 'Menütafeln, Kundenstopper, Blenden, Plakate und Fotowände.', [
         ('fotowand-event-peec-berlin-01', 'Peec AI, Berlin: Fotowand für ein Event – 1,77 × 2,50 m, mit rundem Ausschnitt für Fotos, nach der Druckdatei des Kunden gedruckt, geliefert und vor Ort aufgebaut', 'Weiße, frei stehende Fotowand von Peec AI mit rundem Ausschnitt in der Mitte und der Zeile „Find what you’re searching for“, aufgestellt vor Holzhütten'),
         ('speisekarte-a3-laminiert-burgereat-01', 'Burger Eat: Speisekarten im Format A3 – von uns gestaltet, als laminierte Karten umgesetzt', 'Mehrere schwarze, laminierte Speisekarten im Format A3 mit Burgern, Hot Dogs, Extras und Dips, in der Hand gehalten'),
         ('menuetafel-imbiss-montiert-01', 'Imbiss in Berlin: Menütafel über der Theke, fertig montiert', 'Breite schwarze Menütafel mit Döner, Pasta, Pizza und Burger über der Theke eines Imbisses'),
         ('imbisswagen-menuetafeln-01', 'Imbisswagen: große Menütafel, Aufsteller und Blenden', 'Gelber Imbisswagen mit großer schwarzer Menütafel, zwei Aufstellern und bedruckten Blenden'),
         ('grossformatdruck-werkstatt-01', 'Imbisswagen: Blende im Großformatdruck', 'Großformatdrucker druckt eine Blende mit Logo und „Kalte Getränke“'),
     ]),
-    ('werkstatt', 'Aus der Fertigung', 'So entstehen die Arbeiten in unserer Partnerwerkstatt und bei unseren Partnerbetrieben – bevor sie an die Fassade kommen.', [
+    ('werkstatt', 'Aus der Fertigung', 'So entstehen die Arbeiten – bevor sie an die Fassade kommen.', [
         ('werkstatt-kaschieren-menuetafel-01', 'Menütafel für einen Imbiss: Druckfolie wird mit Heißluft und Rakel aufgezogen', 'Zwei Hände ziehen bedruckte Folie mit Heißluftföhn und Rakel auf eine schwarze Menütafel'),
         ('werkstatt-folie-aufziehen-menuetafel-01', 'Nassverklebung: Folie wird blasenfrei auf die Tafel gerakelt', 'Bedruckte Menütafel mit Seifenwasser, eine Hand rakelt die Folie glatt'),
         ('leuchtreklame-berlin-07', 'Leuchtbuchstaben, vor der Montage aufgebaut und geprüft', 'Blau leuchtende Profilbuchstaben für einen Barbershop beim Testlauf vor der Montage'),
@@ -250,7 +250,7 @@ def block():
               '<span class="vid-icon" aria-hidden="true"></span></a></figure>'
               '<div class="ref-fokus-t"><small>Aus der Arbeit · Burger Eat</small><h3>Vom Druck zum Leuchtkasten</h3>'
               '<p>Für Burger Eat haben wir die Speisekarte gestaltet und das Projekt umgesetzt: zwei Leuchtkästen am Eingang, ein runder Leuchtausleger an der Fassade und laminierte Karten im Format A3. '
-              f'Im Video: Druck in unserer Partnerwerkstatt, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten. {dauer("leuchtkasten-speisekarte-burgereat")} Sekunden.</p>'
+              f'Im Video: Druck, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten. {dauer("leuchtkasten-speisekarte-burgereat")} Sekunden.</p>'
               '<p><a href="#ref-leuchtreklame">Fotos vom Projekt ansehen ↓</a> · <a href="/leuchtreklame-berlin.html">Leuchtreklame in Berlin →</a></p></div></div>\n')
     return (f'{A}\n{CSS}\n{fokus}<div class="filters" role="navigation" aria-label="Zu einer Leistung springen">{nav}</div>\n'
             + '\n'.join(teile) + f'\n{JS}\n{Z}\n')

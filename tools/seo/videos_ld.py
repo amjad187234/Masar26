@@ -28,14 +28,14 @@ VIDEOS = {
     'leuchtkasten-speisekarte-burgereat.mp4': {
         'name': 'Vom Druck zum Leuchtkasten – Speisekarte für Burger Eat',
         'description': 'Für Burger Eat hat die Masar Werbeagentur die Speisekarte gestaltet und das Projekt umgesetzt: zwei Leuchtkästen '
-                       'am Eingang, ein runder Leuchtausleger an der Fassade und laminierte Karten im Format A3. Im Video: Druck in der '
-                       'Partnerwerkstatt, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten (Hochformat).',
+                       'am Eingang, ein runder Leuchtausleger an der Fassade und laminierte Karten im Format A3. Im Video: Druck, '
+                       'Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten (Hochformat).',
         'uploadDate': '2026-12-02', 'duration': 'PT19S'},
     'leuchtkasten-speisekarte-burgereat-quer.mp4': {
         'name': 'Vom Druck zum Leuchtkasten – Speisekarte für Burger Eat (Querformat)',
         'description': 'Für Burger Eat hat die Masar Werbeagentur die Speisekarte gestaltet und das Projekt umgesetzt: zwei Leuchtkästen '
-                       'am Eingang, ein runder Leuchtausleger an der Fassade und laminierte Karten im Format A3. Im Video: Druck in der '
-                       'Partnerwerkstatt, Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten (Querformat).',
+                       'am Eingang, ein runder Leuchtausleger an der Fassade und laminierte Karten im Format A3. Im Video: Druck, '
+                       'Aufziehen mit dem Rakel, Glätten mit Heißluft und der fertige Leuchtkasten (Querformat).',
         'uploadDate': '2026-12-02', 'duration': 'PT19S'},
     'anfrage-assistent-demo.mp4': {
         'name': 'Anfrage-Assistent von masar-werbeagentur.de – Bildschirmaufnahme',
