@@ -153,3 +153,12 @@
 | Eigener Auftrag dieser Woche (ohne Namen) | Eine Fahrzeugbeschriftung auf dem Hof des Kunden steht im Dezember an. Der Termin hängt vom Wetter ab (trocken, kein Frost), und Fotos des Fahrzeugs von allen vier Seiten helfen bei der Vorbereitung. Die Berliner Fahrzeugseite sagte nichts zur Montage im Winter. | `fahrzeugbeschriftung-berlin.html`: neue FAQ „Kann ein Fahrzeug auch im Winter beschriftet werden?“ (trocken und frostfrei, Termin kurzfristig nach Wetter, Halle macht unabhängiger, Fotos vorab; ohne Preis und ohne Temperaturangabe). |
 | Kalender | Jahreswechsel: Betriebe melden zum Januar neue Fahrzeuge an. Die FAQ „Wir bekommen ein neues Fahrzeug – können Sie die Beschriftung schon vorbereiten?“ steht bereits auf der Seite. | Keine weitere Änderung. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 21.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| textilwirtschaft.de, tagesspiegel.de (Websuche „Schaufenster Sale Januar Berlin“) | Berliner Modegeschäfte hängen zum Ausverkauf typischerweise rote Sale-Schilder in verschiedenen Größen; der klassische Winterschlussverkauf ist nach Berichten kein fester Termin mehr (Rechtslage nicht geprüft). Händler (z. B. myfolie.com) verkaufen fertige Sale-Aufkleber von der Stange. | Die Seite `schaufenster-weihnachten-black-friday.html` deckt „Sale nach den Feiertagen“ bereits ab (Aktionsfolie, Wechsel nach den Feiertagen, Anfrage im Dezember). Keine Änderung; kein neues Angebot ableitbar. |
+| Kalender | Grüne Woche 15.–24.01.2027: `messestand-berlin-2027.html` ist die passende Seite und nennt Grüne Woche, Fruit Logistica und ITB. | Keine Änderung. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
