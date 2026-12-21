@@ -119,3 +119,13 @@
   - Ramadan-2027-Saisonseite (braucht Freigabe)
   - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
   - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
+
+## 21.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Sale-Schaufenster nach den Feiertagen ist auf `schaufenster-weihnachten-black-friday.html` bereits abgedeckt; Grüne-Woche-Seite vorhanden. Keine Seitenänderung nötig – nichts erzwungen.
+- Prüfskripte unverändert grün (seo_check 0 Fehler, 0 Hinweise).
+- Weiter offen:
+  - FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` (Inhaber entscheidet)
+  - Ramadan-2027-Saisonseite (braucht Freigabe)
+  - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
+  - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
+
