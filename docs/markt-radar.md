@@ -162,3 +162,11 @@
 | Kalender | Grüne Woche 15.–24.01.2027: `messestand-berlin-2027.html` ist die passende Seite und nennt Grüne Woche, Fruit Logistica und ITB. | Keine Änderung. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
 
+## 22.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| gruenewoche.de, messen.de (Websuche) | Internationale Grüne Woche Berlin: 15.–24.01.2027, Messegelände Berlin. Laut Veranstalterseite ist der Aufbau bis 11.01.2027 abzuschließen (Bauabnahme); Messebauer arbeiten dort nach dem Technischen Regelwerk der Messe Berlin. Die Angaben zum Abbau waren im Suchtreffer widersprüchlich. | `messestand-berlin-2027.html` nennt Grüne Woche, Fruit Logistica und ITB bereits in Title und Beschreibung. Keine Seitenänderung: Aufbauzeiten und Regelwerk ändern sich je Messe und sollten nicht ohne Bestätigung beim Veranstalter auf die Seite. |
+| Eigene Seite | Das entfernte Video auf `fahrzeugbeschriftung-berlin.html` ist nirgends mehr verlinkt (kein VideoObject, kein Sitemap-Eintrag). Die Dateien liegen ungenutzt in `videos/`. | Keine Änderung nötig; Löschen entscheidet der Inhaber. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+

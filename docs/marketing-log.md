@@ -129,3 +129,12 @@
   - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
   - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
 
+## 22.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Grüne Woche 15.–24.01.2027 bestätigt, Messestand-Seite deckt sie ab. Keine Seitenänderung – nichts erzwungen.
+- Prüfung: Nach Entfernen des Video-Kästchens auf `fahrzeugbeschriftung-berlin.html` gibt es keine offenen Verweise auf das Video.
+- Weiter offen:
+  - FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` (Inhaber entscheidet)
+  - Ramadan-2027-Saisonseite (braucht Freigabe)
+  - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
+  - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
+
