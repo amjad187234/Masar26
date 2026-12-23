@@ -170,3 +170,11 @@
 | Eigene Seite | Das entfernte Video auf `fahrzeugbeschriftung-berlin.html` ist nirgends mehr verlinkt (kein VideoObject, kein Sitemap-Eintrag). Die Dateien liegen ungenutzt in `videos/`. | Keine Änderung nötig; Löschen entscheidet der Inhaber. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
 
+
+## 23.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigener Auftrag dieser Woche (ohne Namen) | Ein Handwerksbetrieb lässt einen QR-Code mit auf das Fahrzeug setzen (Seiten und Heck). Die Berliner Fahrzeugseite erwähnte QR-Codes nur als „klein = wird nicht gelesen“, sagte aber nicht, wann ein QR-Code sinnvoll ist. | `fahrzeugbeschriftung-berlin.html`: neue FAQ „Lohnt sich ein QR-Code auf dem Fahrzeug?“ (groß genug, am parkenden Fahrzeug lesbar, dunkel auf hell, ebene Fläche, Ziel = eigene Website, vorab mit dem Handy geprüft; ohne Preis und ohne Maßangabe). |
+| deutsche-handwerks-zeitung.de, qrcode-tiger.com (Websuche „QR-Code Fahrzeugbeschriftung“) | Ratgeber nennen „weniger ist mehr“, Kontrast und einen größeren Code bei größerem Abstand. Feste Maße speziell für Fahrzeuge waren nicht zu finden; ein Ratgeber verweist allgemein auf Vorgaben der StVZO für Aufkleber (nicht geprüft). | Keine Maß- und keine Rechtsaussage in der FAQ. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

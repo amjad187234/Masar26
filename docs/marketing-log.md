@@ -138,3 +138,12 @@
   - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
   - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
 
+
+## 23.12.2026 (Marketing-Runde)
+- `fahrzeugbeschriftung-berlin.html`: neue FAQ „Lohnt sich ein QR-Code auf dem Fahrzeug?“ (sichtbar und im FAQPage-JSON-LD, nach „Was gehört auf das Fahrzeug – und was nicht?“). Ohne Preis, ohne Maß- oder Rechtsaussage.
+- Prüfung: 390 px ohne Überlauf, Pipeline-Trockenlauf 0 Änderungen, `check_site.py` ohne Befunde, `seo_check.py` 0 Fehler, `tests/run.sh` 9 bestanden.
+- Weiter offen:
+  - FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` (Inhaber entscheidet)
+  - Ramadan-2027-Saisonseite (braucht Freigabe)
+  - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
+  - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)

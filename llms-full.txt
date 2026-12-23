@@ -17,7 +17,7 @@ Ein Ansprechpartner. Von der Idee bis zur fertigen Werbelösung. Leistungen: Wer
 - Sprachen: Deutsch, Englisch, Arabisch, Türkisch
 - Preise: alle genannten Preise netto zzgl. 19 % MwSt.; individuelle Projekte als Festpreis nach Fotos oder Aufmaß. In NRW gelten eigene, leicht höhere Preise; in Hamburg gelten dieselben Preise wie in NRW.
 - Maschinenlesbar: Preisliste als Text https://masar-werbeagentur.de/preise.md · alle Kerninhalte in einer Datei https://masar-werbeagentur.de/llms-full.txt
-- Stand: 20.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
+- Stand: 23.12.2026 (letzte inhaltliche Änderung der Website laut sitemap.xml); Preise Stand 07.11.2026
 
 ## Einsatzgebiete – wo Masar Werbeagentur arbeitet
 
@@ -2563,6 +2563,10 @@ Für die meisten Betriebe reicht die Teilbeschriftung. Ein sauber gesetzter Schr
 **Was gehört auf das Fahrzeug – und was nicht?**
 
 Drei Dinge: was Sie machen, wie man Sie erreicht, und ein Name, den man sich merkt. Leistungsauflistungen, mehrere Rufnummern und kleine QR-Codes werden im Vorbeifahren nicht gelesen. Die Telefonnummer gehört groß aufs Heck – dort steht der Interessent im Stau hinter Ihnen und hat Zeit, sie zu notieren.
+
+**Lohnt sich ein QR-Code auf dem Fahrzeug?**
+
+Ja, wenn er groß genug ist und dort sitzt, wo jemand stehen bleibt: am Heck oder an der Seite eines parkenden Fahrzeugs. Im Vorbeifahren scannt niemand. Wir setzen den Code dunkel auf hellen Grund und auf eine ebene Fläche, nicht über Sicken oder Türgriffe. Wichtig ist das Ziel: Der Code führt am besten auf Ihre Website, denn diese Adresse bleibt, auch wenn sich Angebote ändern. Vor der Fertigung prüfen wir den Code mit dem Handy. Die groß geschriebene Telefonnummer ersetzt er nicht.
 
 **Wir bekommen ein neues Fahrzeug – können Sie die Beschriftung schon vorbereiten?**
 
