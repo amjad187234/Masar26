@@ -178,3 +178,11 @@
 | Eigener Auftrag dieser Woche (ohne Namen) | Ein Handwerksbetrieb lässt einen QR-Code mit auf das Fahrzeug setzen (Seiten und Heck). Die Berliner Fahrzeugseite erwähnte QR-Codes nur als „klein = wird nicht gelesen“, sagte aber nicht, wann ein QR-Code sinnvoll ist. | `fahrzeugbeschriftung-berlin.html`: neue FAQ „Lohnt sich ein QR-Code auf dem Fahrzeug?“ (groß genug, am parkenden Fahrzeug lesbar, dunkel auf hell, ebene Fläche, Ziel = eigene Website, vorab mit dem Handy geprüft; ohne Preis und ohne Maßangabe). |
 | deutsche-handwerks-zeitung.de, qrcode-tiger.com (Websuche „QR-Code Fahrzeugbeschriftung“) | Ratgeber nennen „weniger ist mehr“, Kontrast und einen größeren Code bei größerem Abstand. Feste Maße speziell für Fahrzeuge waren nicht zu finden; ein Ratgeber verweist allgemein auf Vorgaben der StVZO für Aufkleber (nicht geprüft). | Keine Maß- und keine Rechtsaussage in der FAQ. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 24.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| medizinio.de, ecovis-kso.com (Websuche „Praxisschild Praxisübernahme Jahreswechsel“) | Ratgeber zur Praxisübernahme nennen das Praxisschild als Punkt des Inhaberwechsels (neuer Name, Sprechzeiten passend zu den gemeldeten Zeiten). Welche Angaben Pflicht sind, regeln die Berufsordnungen der Landesärztekammern – das wurde hier nicht an der Quelle geprüft. | `praxisbeschilderung-berlin.html` erwähnt den Inhaberwechsel bisher nicht. **Nur Vorschlag, nicht umgesetzt:** FAQ „Praxisübernahme – was ändert sich am Schild?“; berührt Berufsrecht, deshalb erst mit geprüfter Quelle (Berufsordnung der Ärztekammer Berlin) und Entscheidung des Inhabers. |
+| Kalender | 24.12.–01.01.: Feiertage, kaum Anfragen zu erwarten. Grüne Woche 15.–24.01.2027 ist auf `messestand-berlin-2027.html` abgedeckt. | Keine Änderung. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

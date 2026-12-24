@@ -147,3 +147,13 @@
   - Ramadan-2027-Saisonseite (braucht Freigabe)
   - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
   - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
+
+## 24.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Thema Praxisübernahme und Praxisschild gesichtet. Keine Seitenänderung – die passende FAQ berührt Berufsrecht und braucht eine geprüfte Quelle.
+- Prüfskripte unverändert grün.
+- Weiter offen:
+  - FAQ „Praxisübernahme – was ändert sich am Schild?“ auf `praxisbeschilderung-berlin.html` (Quelle prüfen, Inhaber entscheidet)
+  - FAQ „Angebot für die Versicherung nach Glasschaden“ auf `fensterfolie-berlin.html` (Inhaber entscheidet)
+  - Ramadan-2027-Saisonseite (braucht Freigabe)
+  - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
+  - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
