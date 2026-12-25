@@ -157,3 +157,8 @@
   - Ramadan-2027-Saisonseite (braucht Freigabe)
   - Hosting-FAQ auf `webdesign-berlin.html` (Inhaber entscheidet)
   - Leistungsaussage „Demontage alter Werbeanlagen“ (Inhaber entscheidet)
+
+## 25.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Valentinstag-Schaufenster ist auf der Saisonseite bereits abgedeckt. Keine Seitenänderung – nichts erzwungen.
+- Prüfskripte unverändert grün.
+- Weiter offen: wie am 24.12.2026 (Praxisübernahme-FAQ, Glasschaden-FAQ, Ramadan-2027-Seite, Hosting-FAQ, „Demontage alter Werbeanlagen“ – jeweils Entscheidung des Inhabers).

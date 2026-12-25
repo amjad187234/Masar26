@@ -186,3 +186,11 @@
 | medizinio.de, ecovis-kso.com (Websuche „Praxisschild Praxisübernahme Jahreswechsel“) | Ratgeber zur Praxisübernahme nennen das Praxisschild als Punkt des Inhaberwechsels (neuer Name, Sprechzeiten passend zu den gemeldeten Zeiten). Welche Angaben Pflicht sind, regeln die Berufsordnungen der Landesärztekammern – das wurde hier nicht an der Quelle geprüft. | `praxisbeschilderung-berlin.html` erwähnt den Inhaberwechsel bisher nicht. **Nur Vorschlag, nicht umgesetzt:** FAQ „Praxisübernahme – was ändert sich am Schild?“; berührt Berufsrecht, deshalb erst mit geprüfter Quelle (Berufsordnung der Ärztekammer Berlin) und Entscheidung des Inhabers. |
 | Kalender | 24.12.–01.01.: Feiertage, kaum Anfragen zu erwarten. Grüne Woche 15.–24.01.2027 ist auf `messestand-berlin-2027.html` abgedeckt. | Keine Änderung. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 25.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| shopify.com/de, apotheke-adhoc.de, textilwirtschaft.de (Websuche „Schaufenster Valentinstag 2027“) | Ratgeber empfehlen ein klares Thema statt überladener Fenster und Deko, die sich nach der Aktion leicht entfernen lässt. Für Folie zeigen die Treffer fast nur fertige Aufkleber von Marktplätzen; einen empfohlenen Zeitpunkt nennt keine Quelle. | `schaufenster-weihnachten-black-friday.html` beantwortet Valentinstag und Ostern bereits in einer FAQ (Valentinstag 2027 = Sonntag, 14.02.). Keine Änderung nötig. |
+| Kalender | Feiertage bis 01.01.; Grüne Woche 15.–24.01.2027 auf `messestand-berlin-2027.html` abgedeckt. | Keine Änderung. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
