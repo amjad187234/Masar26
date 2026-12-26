@@ -162,3 +162,8 @@
 - Marktbeobachtung (siehe `docs/markt-radar.md`): Valentinstag-Schaufenster ist auf der Saisonseite bereits abgedeckt. Keine Seitenänderung – nichts erzwungen.
 - Prüfskripte unverändert grün.
 - Weiter offen: wie am 24.12.2026 (Praxisübernahme-FAQ, Glasschaden-FAQ, Ramadan-2027-Seite, Hosting-FAQ, „Demontage alter Werbeanlagen“ – jeweils Entscheidung des Inhabers).
+
+## 26.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Jahreswechsel/Öffnungszeiten – auf den Schaufenster- und Fensterfolie-Seiten bereits abgedeckt. Keine Seitenänderung.
+- Prüfskripte unverändert grün.
+- Vorschlag (Entscheidung des Inhabers): FAQ „Öffnungszeiten später ändern – muss die ganze Beschriftung neu?“ auf `schaufensterbeschriftung-berlin.html`.

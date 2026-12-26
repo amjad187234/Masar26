@@ -194,3 +194,10 @@
 | shopify.com/de, apotheke-adhoc.de, textilwirtschaft.de (Websuche „Schaufenster Valentinstag 2027“) | Ratgeber empfehlen ein klares Thema statt überladener Fenster und Deko, die sich nach der Aktion leicht entfernen lässt. Für Folie zeigen die Treffer fast nur fertige Aufkleber von Marktplätzen; einen empfohlenen Zeitpunkt nennt keine Quelle. | `schaufenster-weihnachten-black-friday.html` beantwortet Valentinstag und Ostern bereits in einer FAQ (Valentinstag 2027 = Sonntag, 14.02.). Keine Änderung nötig. |
 | Kalender | Feiertage bis 01.01.; Grüne Woche 15.–24.01.2027 auf `messestand-berlin-2027.html` abgedeckt. | Keine Änderung. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 26.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| schnelle-online.info, visu.network, ihk.de/berlin (Websuche „Neujahr 2027 Öffnungszeiten Schild“) | Zum Jahreswechsel geht es bei den Treffern um Feiertags-Öffnungszeiten und Aushänge dazu (Neujahr 2027 = Freitag, 01.01.); eine Vorlagenseite empfiehlt, Wochentag, Uhrzeit und Wiedereröffnungsdatum groß zu setzen. Zu Firmenschild oder Schaufensterbeschriftung nach dem Jahreswechsel liefert die Suche nichts Eigenes. | Öffnungszeiten stehen bereits auf `schaufensterbeschriftung-berlin.html` und `fensterfolie-berlin.html`. Kein neuer Abschnitt nötig; eine FAQ „Öffnungszeiten später ändern“ wäre eine Leistungsaussage und bleibt Vorschlag. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
