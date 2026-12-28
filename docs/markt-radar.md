@@ -201,3 +201,10 @@
 |---|---|---|
 | schnelle-online.info, visu.network, ihk.de/berlin (Websuche „Neujahr 2027 Öffnungszeiten Schild“) | Zum Jahreswechsel geht es bei den Treffern um Feiertags-Öffnungszeiten und Aushänge dazu (Neujahr 2027 = Freitag, 01.01.); eine Vorlagenseite empfiehlt, Wochentag, Uhrzeit und Wiedereröffnungsdatum groß zu setzen. Zu Firmenschild oder Schaufensterbeschriftung nach dem Jahreswechsel liefert die Suche nichts Eigenes. | Öffnungszeiten stehen bereits auf `schaufensterbeschriftung-berlin.html` und `fensterfolie-berlin.html`. Kein neuer Abschnitt nötig; eine FAQ „Öffnungszeiten später ändern“ wäre eine Leistungsaussage und bleibt Vorschlag. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 28.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| visitberlin.de, messen.de, gruenewoche.de (Websuche „Grüne Woche 2027 Aussteller“) | Grüne Woche 15.–24.01.2027; laut Veranstalterseite endet der Aufbau am 11.01., Standabnahme am 14.01. Die Anmeldefrist für Aussteller ist seit August 2026 abgelaufen – wer jetzt sucht, braucht kurzfristig Messegrafik, Nachlieferung oder Hilfe beim Aufbau, keinen neuen Stand. | `messestand-berlin-2027.html` nennt Grüne Woche, Messegrafik, Auf- und Abbau und Nachlieferung bereits in Titel und Beschreibung und ist von `messebau-berlin.html` und `leistungen.html` verlinkt. Keine Änderung nötig. Aufbautermine des Veranstalters nicht übernommen (nur aus Suchtreffer, nicht selbst auf der Veranstalterseite gelesen). |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

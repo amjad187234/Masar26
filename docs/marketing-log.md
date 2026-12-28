@@ -167,3 +167,8 @@
 - Marktbeobachtung (siehe `docs/markt-radar.md`): Jahreswechsel/Öffnungszeiten – auf den Schaufenster- und Fensterfolie-Seiten bereits abgedeckt. Keine Seitenänderung.
 - Prüfskripte unverändert grün.
 - Vorschlag (Entscheidung des Inhabers): FAQ „Öffnungszeiten später ändern – muss die ganze Beschriftung neu?“ auf `schaufensterbeschriftung-berlin.html`.
+
+## 28.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Grüne Woche 15.–24.01.2027 – kurzfristiger Bedarf (Messegrafik, Nachlieferung) ist auf `messestand-berlin-2027.html` abgedeckt. Keine Seitenänderung.
+- Prüfskripte unverändert grün.
+- Am 27.12.2026 lief keine Runde.
