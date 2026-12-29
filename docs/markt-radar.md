@@ -208,3 +208,10 @@
 |---|---|---|
 | visitberlin.de, messen.de, gruenewoche.de (Websuche „Grüne Woche 2027 Aussteller“) | Grüne Woche 15.–24.01.2027; laut Veranstalterseite endet der Aufbau am 11.01., Standabnahme am 14.01. Die Anmeldefrist für Aussteller ist seit August 2026 abgelaufen – wer jetzt sucht, braucht kurzfristig Messegrafik, Nachlieferung oder Hilfe beim Aufbau, keinen neuen Stand. | `messestand-berlin-2027.html` nennt Grüne Woche, Messegrafik, Auf- und Abbau und Nachlieferung bereits in Titel und Beschreibung und ist von `messebau-berlin.html` und `leistungen.html` verlinkt. Keine Änderung nötig. Aufbautermine des Veranstalters nicht übernommen (nur aus Suchtreffer, nicht selbst auf der Veranstalterseite gelesen). |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 29.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| monsterdealz.de, sparwelt.de, evz.de (Websuche „Winterschlussverkauf 2027“) | Kein gesetzlicher Termin mehr (freiwillig seit der UWG-Reform 2004); üblich ist der letzte Montag im Januar, 2027 der 25.01. Händler starten teils früher und rabattieren über mehrere Wochen. | `schaufenster-weihnachten-black-friday.html` beantwortet „Wann beginnt der Winterschlussverkauf 2027?“ bereits mit dem 25.01. und ist von elf Seiten verlinkt (u. a. Startseite, Schaufensterbeschriftung Berlin/NRW, Foliendruck). Keine Änderung nötig. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |

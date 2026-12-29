@@ -172,3 +172,7 @@
 - Marktbeobachtung (siehe `docs/markt-radar.md`): Grüne Woche 15.–24.01.2027 – kurzfristiger Bedarf (Messegrafik, Nachlieferung) ist auf `messestand-berlin-2027.html` abgedeckt. Keine Seitenänderung.
 - Prüfskripte unverändert grün.
 - Am 27.12.2026 lief keine Runde.
+
+## 29.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Winterschlussverkauf 2027 (üblich ab 25.01.) ist auf der Saisonseite abgedeckt und gut verlinkt. Keine Seitenänderung.
+- Prüfskripte unverändert grün.
