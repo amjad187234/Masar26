@@ -176,3 +176,8 @@
 ## 29.12.2026 (Marketing-Runde)
 - Marktbeobachtung (siehe `docs/markt-radar.md`): Winterschlussverkauf 2027 (üblich ab 25.01.) ist auf der Saisonseite abgedeckt und gut verlinkt. Keine Seitenänderung.
 - Prüfskripte unverändert grün.
+
+## 30.12.2026 (Marketing-Runde)
+- Marktbeobachtung (siehe `docs/markt-radar.md`): Frage „Ist ein Firmenschild Pflicht?“ zum Jahresbeginn. Keine Seitenänderung – Rechtsaussage erst nach Prüfung am Gesetzestext.
+- Prüfskripte unverändert grün.
+- Vorschlag (Entscheidung des Inhabers): FAQ „Ist ein Firmenschild am Geschäft Pflicht?“ auf den Schilder-Seiten, mit Quelle und Hinweis auf Sonderfälle.

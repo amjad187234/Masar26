@@ -215,3 +215,10 @@
 |---|---|---|
 | monsterdealz.de, sparwelt.de, evz.de (Websuche „Winterschlussverkauf 2027“) | Kein gesetzlicher Termin mehr (freiwillig seit der UWG-Reform 2004); üblich ist der letzte Montag im Januar, 2027 der 25.01. Händler starten teils früher und rabattieren über mehrere Wochen. | `schaufenster-weihnachten-black-friday.html` beantwortet „Wann beginnt der Winterschlussverkauf 2027?“ bereits mit dem 25.01. und ist von elf Seiten verlinkt (u. a. Startseite, Schaufensterbeschriftung Berlin/NRW, Foliendruck). Keine Änderung nötig. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 30.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| it-recht-kanzlei.de (Beitrag „Ladengeschäft: Pflichtangaben“), dejure.org (GewO-Übersicht) – Websuche „Firmenschild Pflicht § 15a GewO“ | Laut Fachbeitrag wurde § 15a GewO (Namensangabe an offenen Verkaufsstellen) 2009 gestrichen; eine allgemeine bundesrechtliche Pflicht zum Firmenschild am Laden gibt es demnach nicht mehr, branchenspezifische Pflichten bleiben möglich. Gründer suchen zum Jahresbeginn nach „Firmenschild Pflicht“. | Die Schilder-Seiten haben dazu keine FAQ. Nicht umgesetzt: nur ein Sekundärbeitrag aus einem Suchtreffer, Gesetzestext nicht selbst gelesen, Sonderfälle (Branchen, Landesrecht) offen. Vorschlag für eine FAQ nach Prüfung am Gesetzestext. |
+| Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
