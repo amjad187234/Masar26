@@ -181,3 +181,10 @@
 - Marktbeobachtung (siehe `docs/markt-radar.md`): Frage „Ist ein Firmenschild Pflicht?“ zum Jahresbeginn. Keine Seitenänderung – Rechtsaussage erst nach Prüfung am Gesetzestext.
 - Prüfskripte unverändert grün.
 - Vorschlag (Entscheidung des Inhabers): FAQ „Ist ein Firmenschild am Geschäft Pflicht?“ auf den Schilder-Seiten, mit Quelle und Hinweis auf Sonderfälle.
+
+## 31.12.2026 (Marketing-Runde)
+- Prüfung zum Jahreswechsel (siehe `docs/markt-radar.md`): Footer „© 2026“ auf 170 Seiten, zwei Ratgeber-Titel mit „2026“. Keine Seitenänderung.
+- Prüfskripte unverändert grün.
+- Vorschläge (Entscheidung des Inhabers):
+  - Footer-Jahr auf 2027 über ein kleines Werkzeug `tools/seo/jahr.py` (feste Jahreszahl, in `build_all.py`).
+  - Die beiden Ratgeber inhaltlich prüfen und danach den Titel auf 2027 stellen.

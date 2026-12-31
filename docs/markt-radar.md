@@ -222,3 +222,9 @@
 |---|---|---|
 | it-recht-kanzlei.de (Beitrag „Ladengeschäft: Pflichtangaben“), dejure.org (GewO-Übersicht) – Websuche „Firmenschild Pflicht § 15a GewO“ | Laut Fachbeitrag wurde § 15a GewO (Namensangabe an offenen Verkaufsstellen) 2009 gestrichen; eine allgemeine bundesrechtliche Pflicht zum Firmenschild am Laden gibt es demnach nicht mehr, branchenspezifische Pflichten bleiben möglich. Gründer suchen zum Jahresbeginn nach „Firmenschild Pflicht“. | Die Schilder-Seiten haben dazu keine FAQ. Nicht umgesetzt: nur ein Sekundärbeitrag aus einem Suchtreffer, Gesetzestext nicht selbst gelesen, Sonderfälle (Branchen, Landesrecht) offen. Vorschlag für eine FAQ nach Prüfung am Gesetzestext. |
 | Google Ads Transparency / Meta Ad Library | aus dem Container nicht erreichbar (unverändert) | – |
+
+## 31.12.2026
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Seiten (Prüfung zum Jahreswechsel, keine Websuche in dieser Runde) | 170 Seiten tragen im Footer „© 2026“; zwei Ratgeber haben die Jahreszahl im Titel: `blog/aussenwerbung-berlin-ratgeber.html` („… (2026)“) und `blog/fahrzeugbeschriftung-kosten-berlin.html` („… Kosten 2026 …“). Kein H1 mit 2026. Die Seiten zu Messen und Saison nennen bereits 2027. | Nicht umgesetzt: Die Footer-Zeile wird von keinem Werkzeug gepflegt (Änderung an 170 Dateien, seitenweit), und ein Titel mit „2027“ setzt voraus, dass Kosten- und Genehmigungsangaben der beiden Ratgeber vorher geprüft sind. Vorschlag siehe Log. |
