@@ -1,7 +1,7 @@
 # Masar Werbeagentur – Projektgedächtnis
 
 Website masar-werbeagentur.de: statisches HTML + PHP, Hosting Hostinger.
-**Dieses Repository ist öffentlich** – keine Kundendaten, Angebote mit Namen, Stempel,
+**Dieses Repository ist seit 01.01.2027 privat** (vorher öffentlich; der Inhaber hat die Sichtbarkeit auf GitHub selbst umgestellt). Die Regel bleibt trotzdem: keine Kundendaten, Angebote mit Namen, Stempel,
 Unterschriften, Passwörter oder Tokens committen. `kontakt-config.php` liegt nur auf dem Server.
 
 ## Arbeitsweise

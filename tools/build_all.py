@@ -69,6 +69,7 @@ SCHRITTE = [
     ('marke', 'post', 'seo/marke.py', 'Farben nach Markenleitfaden + Claim'),
     ('umbruch', 'post', 'seo/umbruch.py', 'Ohne Brotkrumen-Leiste und Silbentrennung'),
     ('a11y_2027', 'post', 'seo/a11y_2027.py', 'Barrierefreiheit 2027 (Fokus, Sticky-Leiste, Kontraste, Bewegung, Skript-Versionen)'),
+    ('jahr', 'post', 'seo/jahr.py', 'Jahreszahl in der Urheberzeile des Footers (© 2027)'),
     ('vorschau', 'post', 'seo/vorschau.py', 'Vorschau-Rechte: volle Auszüge und große Bilder in Suche und KI-Antworten'),
     ('entitaet', 'post', 'seo/entitaet.py', 'Firmenangaben im JSON-LD widerspruchsfrei (eine @id, ein Datensatz)'),
     ('videos_ld', 'post', 'seo/videos_ld.py', 'VideoObject für Projekt- und Erklärvideos (nur mit Vorschaubild)'),
