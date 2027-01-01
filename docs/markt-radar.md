@@ -228,3 +228,10 @@
 | Quelle | Erkenntnis | Folgerung für die Website |
 |---|---|---|
 | Eigene Seiten (Prüfung zum Jahreswechsel, keine Websuche in dieser Runde) | 170 Seiten tragen im Footer „© 2026“; zwei Ratgeber haben die Jahreszahl im Titel: `blog/aussenwerbung-berlin-ratgeber.html` („… (2026)“) und `blog/fahrzeugbeschriftung-kosten-berlin.html` („… Kosten 2026 …“). Kein H1 mit 2026. Die Seiten zu Messen und Saison nennen bereits 2027. | Nicht umgesetzt: Die Footer-Zeile wird von keinem Werkzeug gepflegt (Änderung an 170 Dateien, seitenweit), und ein Titel mit „2027“ setzt voraus, dass Kosten- und Genehmigungsangaben der beiden Ratgeber vorher geprüft sind. Vorschlag siehe Log. |
+
+## 01.01.2027
+
+| Quelle | Erkenntnis | Folgerung für die Website |
+|---|---|---|
+| Eigene Seiten (Jahreswechsel) | `blog/fahrzeugbeschriftung-kosten-berlin.html` trug „2026“ in Titel, Überschrift und Beschreibung. Inhalt geprüft: Preise sind die unveränderten Listenpreise (290 € Teilbeschriftung) und die bestehenden Ratgeberpreise, keine Fristen oder Rechtsangaben mit Jahresbezug. | Umgesetzt: Jahr auf 2027 gestellt (siehe Log). |
+| gesetze-im-internet.de (GewO § 15a), gesetze.berlin.de (BauO Bln § 61) | Beide Primärquellen waren aus dem Container nicht lesbar (Serverfehler 503 bzw. Host nicht erreichbar); dejure.org und buzer.de sind gesperrt. | Nicht umgesetzt: FAQ „Ist ein Firmenschild am Geschäft Pflicht?“ und das Jahr im Titel von `blog/aussenwerbung-berlin-ratgeber.html` (enthält Angaben zu § 61 BauO Bln, die für 2027 am Gesetzestext zu prüfen sind). Bleibt offen, bis die Quellen erreichbar sind. |

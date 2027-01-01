@@ -188,3 +188,8 @@
 - Vorschläge (Entscheidung des Inhabers):
   - Footer-Jahr auf 2027 über ein kleines Werkzeug `tools/seo/jahr.py` (feste Jahreszahl, in `build_all.py`).
   - Die beiden Ratgeber inhaltlich prüfen und danach den Titel auf 2027 stellen.
+
+## 01.01.2027 (Marketing-Runde)
+- Vorab am 01.01.2027 (Auftrag des Inhabers): Footer-Jahr „© 2027“ auf 170 Seiten über das neue Werkzeug `tools/seo/jahr.py` (Pipeline), `CLAUDE.md`: Repository seit 01.01.2027 privat.
+- `blog/fahrzeugbeschriftung-kosten-berlin.html`: Jahr 2026 → 2027 in Titel, og:title, twitter:title, JSON-LD (headline, description), Rubrikzeile und Überschrift „Die Preisübersicht 2027“. Inhalt vorher geprüft (nur Listen- und bestehende Ratgeberpreise, keine Rechts- oder Fristangaben). Dazu die Verweise auf den Artikel in `blog/index.html`, `blog/werbetechnik-trends-2026.html`, `blog/werbung-handwerker.html`, `blog/fahrzeugbeschriftung-pflegedienst.html`, `blog/schaufensterbeschriftung-tipps.html` und `tools/seo/keywords.json`. Unverändert: Veröffentlichungsdatum „September 2026“ und og:image:alt (das Vorschaubild zeigt noch 2026).
+- Offen: Vorschaubild (OG-Karte) des Artikels mit 2027 neu erzeugen; `blog/aussenwerbung-berlin-ratgeber.html` (Jahr im Titel) und FAQ „Firmenschild Pflicht“ – beides erst nach Prüfung am Gesetzestext, die Quellen waren heute nicht erreichbar.
