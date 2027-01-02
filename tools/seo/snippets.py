@@ -85,7 +85,7 @@ S = {
    'Werbung für Fahrschulen: Fahrschulwagen, Schaufenster, TikTok und Preisaushang – und was Fahrlehrergesetz und DV-FahrlG zu Schild und Preisen sagen.'),
  'blog/fahrzeugbeschriftung-pflegedienst.html': ('Fahrzeugbeschriftung Pflegedienst: 7 Tipps & Kosten',
    'Fahrzeugbeschriftung für ambulante Pflegedienste: was aufs Auto gehört, wie Recruiting auf dem Heck funktioniert, Leasing, Diskretion und Kosten.'),
- 'blog/aussenwerbung-berlin-ratgeber.html': ('Außenwerbung Berlin: Genehmigung & Kosten (2026)',
+ 'blog/aussenwerbung-berlin-ratgeber.html': ('Außenwerbung Berlin: Genehmigung & Kosten (2027)',
    'Bis 1 m², am eigenen Geschäft bis 2,5 m², ist Werbung in Berlin verfahrensfrei. Was darüber gilt, wer entscheidet und was Folie oder LED-Schrift kostet.'),
  'blog/sonnenschutzfolie-schaufenster.html': ('Sonnenschutzfolie fürs Schaufenster: UV-Schutz für Ware',
    'Ausgebleichte Ware im Schaufenster? Wie Sonnenschutz- und UV-Folie Verkaufsräume kühler halten und Ware schützen – ohne dass das Schaufenster dunkel wirkt.'),
